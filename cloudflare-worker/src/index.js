@@ -91,7 +91,7 @@ function buildMimeMessage({ fromName, fromEmail, replyToName, replyToEmail, toEm
   const safeFromName = sanitizeHeader(fromName, 80) || "Plotkai Website";
   const safeReplyName = sanitizeHeader(replyToName, 80);
   const safeSubject = sanitizeHeader(subject, 200);
-  const messageId = `<${crypto.randomUUID()}@${fromEmail.split("@")[1] || "plotkai.in"}>`;
+  const messageId = `<${crypto.randomUUID()}@${fromEmail.split("@")[1] || "mail.plotkai.in"}>`;
   const dateHeader = new Date().toUTCString();
 
   const replyToHeader = safeReplyName
@@ -202,7 +202,7 @@ function formatTicketEmail(payload, request) {
 }
 
 async function sendViaEmailBinding(env, ticket) {
-  const fromEmail = env.FROM_EMAIL || "noreply@plotkai.in";
+  const fromEmail = env.FROM_EMAIL || "noreply@mail.plotkai.in";
   const fromName = env.FROM_NAME || "Plotkai Website";
   const toEmail = env.TO_EMAIL || "support@plotkaiinteractive.zohodesk.in";
 
@@ -221,7 +221,7 @@ async function sendViaEmailBinding(env, ticket) {
 }
 
 async function sendViaResend(env, ticket) {
-  const fromEmail = env.FROM_EMAIL || "noreply@plotkai.in";
+  const fromEmail = env.FROM_EMAIL || "noreply@mail.plotkai.in";
   const fromName = env.FROM_NAME || "Plotkai Website";
   const toEmail = env.TO_EMAIL || "support@plotkaiinteractive.zohodesk.in";
 

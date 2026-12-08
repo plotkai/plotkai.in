@@ -34,7 +34,7 @@ npx wrangler deploy
    - Add secret `TURNSTILE_SECRET_KEY` = your Turnstile Secret Key.
    - Add variables:
      - `TO_EMAIL` = `support@plotkaiinteractive.zohodesk.in`
-     - `FROM_EMAIL` = `noreply@plotkai.in`
+     - `FROM_EMAIL` = `noreply@mail.plotkai.in` (must be on your Cloudflare Email Routing domain/subdomain)
      - `FROM_NAME` = `Plotkai Website`
      - `ALLOWED_ORIGINS` = `https://plotkai.in,https://www.plotkai.in,http://localhost:1313`
 5. (Optional) Add a custom route or custom domain such as `https://api.plotkai.in/contact` or use your `*.workers.dev` URL.

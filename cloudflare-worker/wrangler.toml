@@ -13,7 +13,7 @@ destination_address = "support@plotkaiinteractive.zohodesk.in"
 
 [vars]
 TO_EMAIL = "support@plotkaiinteractive.zohodesk.in"
-FROM_EMAIL = "noreply@plotkai.in"
+FROM_EMAIL = "noreply@mail.plotkai.in"
 FROM_NAME = "Plotkai Website"
 ALLOWED_ORIGINS = "https://plotkai.in,https://www.plotkai.in,http://localhost:1313,http://127.0.0.1:1313"
 
