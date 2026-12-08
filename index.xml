@@ -392,80 +392,81 @@ We&amp;rsquo;re here to change that by helping startups, creators, and organizat
 
  checkReachability();
 })();
-&lt;/script&gt;</description></item><item><title>Contact Us</title><link>https://plotkai.in/contact/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://plotkai.in/contact/</guid><description>&lt;p&gt;
- &lt;img src="" style="width: 120%; transform: rotate(-1deg); margin-left: -50px;"&gt;
-&lt;/p&gt;
-&lt;p&gt;
- Hello! 
- &lt;br/&gt;Drop a mail to us on &lt;a href="mailto:contact@plotkai.in"&gt;contact@plotkai.in&lt;/a&gt;
-&lt;/p&gt;
-&lt;div style="text-align: left; margin: 20px 0;"&gt;
- &lt;a href="tel:+919044399422" class="features" style="display: inline-block;"&gt;
- Call on Mobile
- &lt;/a&gt;
- &lt;a href="https://api.whatsapp.com/send/?phone=919044399422&amp;text&amp;type=phone_number&amp;app_absent=0" class="features" style="display: inline-block;"&gt;
- Connect on Whatsapp
- &lt;/a&gt;
-&lt;/div&gt;
-&lt;h2&gt;Or schedule a meeting with us&lt;/h2&gt;
-&lt;iframe src="https://calendar.zoho.in/eventreqForm/zz0802123007425a6b041703bdfd7206149f4079a5fa5c0db027667ad2f3d6d4c19eec9120d303b52cc8df807e51b44f039ac4c3f4?theme=7&amp;l=en&amp;tz=Asia/Kolkata" title="Schedule appointment for contact"frameBorder="0" scrolling="no" marginWidth="0" border="0px" marginHeight="0"height="350px" width="100%" allowTransparency="true" align="center"/&gt;&lt;/iframe&gt;
-&lt;h2&gt;Or go Social &lt;/h2&gt;
-&lt;style&gt;
- .social-icons {
- display: flex;
- align-items: left;
- gap: 24px;
- flex-wrap: wrap;
- margin-top: 12px;
- justify-content: left;
- }
- .social-icons a {
- display: inline-flex;
- align-items: center;
- justify-content: center;
- transition: opacity 0.2s ease;
- }
- .social-icons a:hover {
- opacity: 0.55;
- }
- .social-icons svg {
- width: 40px;
- height: 40px;
- fill: #000;
- }
-&lt;/style&gt;
-&lt;div class="social-icons"&gt;
- &lt;!-- LinkedIn --&gt;
- &lt;a href="https://www.linkedin.com/company/plotkai-interactive/" target="_blank" rel="noopener" aria-label="LinkedIn"&gt;
- &lt;svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"&gt;
- &lt;path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" /&gt;
+&lt;/script&gt;</description></item><item><title>Contact Us</title><link>https://plotkai.in/contact/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://plotkai.in/contact/</guid><description>&lt;p&gt;Tell us what you are building — whether it is a greenfield MVP, an AI-integrated product, or scaling cloud infrastructure. Every inquiry creates a direct ticket with our engineering team.&lt;/p&gt;
+&lt;div class="contact-form-card" id="contact-form-wrapper"
+ data-worker-url="https://plotkai-contact-worker.plotkai.workers.dev"
+ data-turnstile-sitekey=""&gt;
+
+ &lt;form id="plotkai-contact-form" class="space-y-4" novalidate&gt;
+ 
+ &lt;div style="position:absolute;left:-9999px;opacity:0;pointer-events:none;" aria-hidden="true"&gt;
+ &lt;label for="contact-website"&gt;Website&lt;/label&gt;
+ &lt;input type="text" id="contact-website" name="website" tabindex="-1" autocomplete="off"&gt;
+ &lt;/div&gt;
+
+ &lt;div class="grid grid-cols-1 sm:grid-cols-2 gap-4"&gt;
+ &lt;div&gt;
+ &lt;label class="cf-label" for="contact-name"&gt;Your Name *&lt;/label&gt;
+ &lt;input type="text" id="contact-name" name="name" class="cf-input" placeholder="e.g. Aarav Mehta" required&gt;
+ &lt;/div&gt;
+ &lt;div&gt;
+ &lt;label class="cf-label" for="contact-email"&gt;Work Email *&lt;/label&gt;
+ &lt;input type="email" id="contact-email" name="email" class="cf-input" placeholder="e.g. aarav@startup.io" required&gt;
+ &lt;/div&gt;
+ &lt;/div&gt;
+
+ &lt;div class="grid grid-cols-1 sm:grid-cols-2 gap-4"&gt;
+ &lt;div&gt;
+ &lt;label class="cf-label" for="contact-company"&gt;Startup / Company&lt;/label&gt;
+ &lt;input type="text" id="contact-company" name="company" class="cf-input" placeholder="e.g. Acme Labs"&gt;
+ &lt;/div&gt;
+ &lt;div&gt;
+ &lt;label class="cf-label" for="contact-phone"&gt;Phone / WhatsApp&lt;/label&gt;
+ &lt;input type="tel" id="contact-phone" name="phone" class="cf-input" placeholder="e.g. +91 98765 43210"&gt;
+ &lt;/div&gt;
+ &lt;/div&gt;
+
+ &lt;div&gt;
+ &lt;label class="cf-label" for="contact-subject"&gt;What are you building?&lt;/label&gt;
+ &lt;select id="contact-subject" name="subject" class="cf-input"&gt;
+ &lt;option value="MVP &amp; Product Engineering"&gt;MVP &amp;amp; Product Engineering&lt;/option&gt;
+ &lt;option value="AI &amp; Agentic Systems"&gt;AI &amp;amp; Agentic Systems&lt;/option&gt;
+ &lt;option value="Cloud Architecture &amp; FinOps"&gt;Cloud Architecture &amp;amp; FinOps&lt;/option&gt;
+ &lt;option value="Platform Engineering &amp; SRE"&gt;Platform Engineering &amp;amp; SRE&lt;/option&gt;
+ &lt;option value="Technical Advisory / Audit"&gt;Technical Advisory / Architecture Audit&lt;/option&gt;
+ &lt;option value="General Inquiry"&gt;General Inquiry&lt;/option&gt;
+ &lt;/select&gt;
+ &lt;/div&gt;
+
+ &lt;div&gt;
+ &lt;label class="cf-label" for="contact-message"&gt;Project Details *&lt;/label&gt;
+ &lt;textarea id="contact-message" name="message" rows="4" class="cf-input" placeholder="Tell us about your product stage, timeline, and engineering goals..." required&gt;&lt;/textarea&gt;
+ &lt;/div&gt;
+
+ &lt;div id="contact-form-status" class="hidden rounded-xl p-3.5 text-sm font-medium"&gt;&lt;/div&gt;
+
+ &lt;div class="pt-2 flex flex-wrap items-center gap-4"&gt;
+ &lt;button type="submit" id="contact-submit-btn" class="btn-primary"&gt;
+ &lt;span id="contact-submit-label"&gt;Send Message&lt;/span&gt;
+ &lt;svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"&gt;
+ &lt;line x1="22" y1="2" x2="11" y2="13"&gt;&lt;/line&gt;
+ &lt;polygon points="22 2 15 22 11 13 2 9 22 2"&gt;&lt;/polygon&gt;
  &lt;/svg&gt;
- &lt;/a&gt;
- &lt;!-- Instagram --&gt;
- &lt;a href="https://www.instagram.com/plotkai" target="_blank" rel="noopener" aria-label="Instagram"&gt;
- &lt;svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"&gt;
- &lt;path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 1 0 0-12.324zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405a1.441 1.441 0 1 1-2.882 0 1.441 1.441 0 0 1 2.882 0z" /&gt;
+ &lt;/button&gt;
+ &lt;span class="text-xs text-white/50"&gt;Routes directly to our engineering desk &amp;middot; Typical reply &amp;lt; 24h&lt;/span&gt;
+ &lt;/div&gt;
+ &lt;/form&gt;
+
+ &lt;div id="contact-form-success" class="hidden text-center py-8"&gt;
+ &lt;div class="w-14 h-14 mx-auto mb-4 rounded-full bg-emerald-500/15 border border-emerald-400/30 flex items-center justify-center text-emerald-400"&gt;
+ &lt;svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"&gt;
+ &lt;polyline points="20 6 9 17 4 12"&gt;&lt;/polyline&gt;
  &lt;/svg&gt;
- &lt;/a&gt;
- &lt;!-- Facebook --&gt;
- &lt;a href="https://www.facebook.com/plotkai.in" target="_blank" rel="noopener" aria-label="Facebook"&gt;
- &lt;svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"&gt;
- &lt;path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" /&gt;
- &lt;/svg&gt;
- &lt;/a&gt;
- &lt;!-- X / Twitter --&gt;
- &lt;a href="https://x.com/plotkai_in" target="_blank" rel="noopener" aria-label="X"&gt;
- &lt;svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"&gt;
- &lt;path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" /&gt;
- &lt;/svg&gt;
- &lt;/a&gt;
- &lt;!-- Phone --&gt;
- &lt;!-- &lt;a href="tel:+919044399422" aria-label="Phone"&gt;
- &lt;svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"&gt;
- &lt;path d="M6.62 10.79c1.44 2.83 3.76 5.15 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" /&gt;
- &lt;/svg&gt;
- &lt;/a&gt; --&gt;
-&lt;/div&gt;</description></item><item><title>Employee Login</title><link>https://plotkai.in/login/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://plotkai.in/login/</guid><description>&lt;div class="login-container" id="login-gate"&gt;
+ &lt;/div&gt;
+ &lt;h3 class="text-2xl font-bold text-white mb-2"&gt;Inquiry Received&lt;/h3&gt;
+ &lt;p class="text-sm text-white/70 max-w-md mx-auto mb-6"&gt;
+ Thanks! Your message has been logged with our engineering desk (&lt;span class="text-white"&gt;support@plotkaiinteractive.zohodesk.in&lt;/span&gt;). We will reply to your email shortly.
+ &lt;/p&gt;</description></item><item><title>Employee Login</title><link>https://plotkai.in/login/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://plotkai.in/login/</guid><description>&lt;div class="login-container" id="login-gate"&gt;
  &lt;div id="check-loader" style="text-align: center;"&gt;
  &lt;div class="spinner"&gt;&lt;/div&gt;
  &lt;p style="margin-top: 15px; color: #666; font-size: 14px;"&gt;Connecting to Plotkai...&lt;/p&gt;
@@ -475,231 +476,13 @@ We&amp;rsquo;re here to change that by helping startups, creators, and organizat
  &lt;/div&gt;
  &lt;/div&gt;
  &lt;div class="login-card sleep-card" id="sleep-message" style="display: none;"&gt;
- &lt;div class="sleep-icon"&gt;🚧&lt;/div&gt;
- &lt;h2 class="sleep-title"&gt;Our Servers Are Down For Maintainance&lt;/h2&gt;
- &lt;p class="sleep-subtitle"&gt;The dashboard is currently not available.&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;
+ &lt;div class="sleep-icon" aria-hidden="true"&gt;🔒&lt;/div&gt;
+ &lt;h2 class="sleep-title"&gt;User Not on Company Network&lt;/h2&gt;
+ &lt;p class="sleep-subtitle"&gt;Internal access is restricted to the Plotkai corporate network.&lt;/p&gt;
  &lt;div class="sleep-divider"&gt;&lt;/div&gt;
  &lt;p class="sleep-body"&gt;
- Come back later, we'll be ready for you.
- &lt;/p&gt;
- &lt;div class="sleep-clock" id="sleep-clock"&gt;&lt;/div&gt;
- &lt;p class="sleep-hint"&gt;Need urgent help? Reach us at &lt;a href="mailto:contact@plotkai.in"&gt;contact@plotkai.in&lt;/a&gt;&lt;/p&gt;
- &lt;/div&gt;
-&lt;/div&gt;
-&lt;style&gt;
-.login-container {
- display: flex;
- justify-content: center;
- align-items: center;
- min-height: 55vh;
- padding: 40px 20px;
-}
-
-.sleep-card {
- width: 100%;
- max-width: 480px;
- border: 1.5px solid rgba(255, 255, 255, 0.1);
- border-radius: 16px;
- padding: 50px 40px;
- background: rgba(255, 255, 255, 0.04);
- backdrop-filter: blur(12px);
- -webkit-backdrop-filter: blur(12px);
- box-shadow: 0 8px 40px rgba(0, 0, 0, 0.35);
- text-align: center;
- animation: fadeInUp 0.6s ease-out;
-}
-
-@keyframes fadeInUp {
- from {
- opacity: 0;
- transform: translateY(20px);
- }
- to {
- opacity: 1;
- transform: translateY(0);
- }
-}
-
-.sleep-icon {
- font-size: 64px;
- margin-bottom: 10px;
- animation: float 3s ease-in-out infinite;
-}
-
-@keyframes float {
- 0%, 100% { transform: translateY(0); }
- 50% { transform: translateY(-10px); }
-}
-
-.sleep-title {
- font-family: 'PT Serif Caption', serif !important;
- font-size: 28px !important;
- color: #ffffff !important;
- margin: 10px 0 8px 0 !important;
-}
-
-.sleep-subtitle {
- font-size: 15px !important;
- color: rgba(255, 255, 255, 0.6) !important;
- margin: 0 0 20px 0 !important;
-}
-
-.sleep-subtitle strong {
- color: #daa520;
- font-weight: 900;
-}
-
-.sleep-divider {
- width: 60px;
- height: 3px;
- background: linear-gradient(90deg, #daa520, #ff7f50);
- border-radius: 3px;
- margin: 0 auto 20px auto;
-}
-
-.sleep-body {
- font-size: 16px !important;
- line-height: 1.7 !important;
- color: rgba(255, 255, 255, 0.65) !important;
- margin: 0 0 25px 0 !important;
-}
-
-.sleep-clock {
- font-family: 'Courier New', monospace;
- font-size: 22px;
- font-weight: bold;
- color: #daa520;
- background: rgba(218, 165, 32, 0.08);
- display: inline-block;
- padding: 10px 22px;
- border-radius: 8px;
- margin-bottom: 20px;
- letter-spacing: 2px;
- border: 1px solid rgba(218, 165, 32, 0.25);
-}
-
-.sleep-hint {
- font-size: 13px !important;
- color: rgba(255, 255, 255, 0.4) !important;
- margin: 0 !important;
-}
-
-.sleep-hint a {
- color: #ff7f50 !important;
- font-weight: 700;
- border: none !important;
-}
-
-.sleep-hint a:hover {
- background: none !important;
- opacity: 0.8;
-}
-
-.spinner {
- width: 40px;
- height: 40px;
- border: 3px solid rgba(255, 255, 255, 0.1);
- border-top: 3px solid #daa520;
- border-radius: 50%;
- animation: spin 1s linear infinite;
- margin: 0 auto;
-}
-
-@keyframes spin {
- 0% { transform: rotate(0deg); }
- 100% { transform: rotate(360deg); }
-}
-&lt;/style&gt;
-&lt;script&gt;
-(function() {
- var sleepMessage = document.getElementById('sleep-message');
- var loader = document.getElementById('check-loader');
- var override = document.getElementById('manual-override');
-
- function updateClock() {
- var now = new Date();
- var utc = now.getTime() + now.getTimezoneOffset() * 60000;
- var ist = new Date(utc + 5.5 * 3600000);
- var h = ist.getHours().toString().padStart(2, '0');
- var m = ist.getMinutes().toString().padStart(2, '0');
- var s = ist.getSeconds().toString().padStart(2, '0');
- var el = document.getElementById('sleep-clock');
- if (el) el.textContent = h + ':' + m + ':' + s + ' IST';
- }
-
- function showSleep() {
- if (loader) loader.style.display = 'none';
- if (sleepMessage) {
- sleepMessage.style.display = 'block';
- updateClock();
- setInterval(updateClock, 1000);
- }
- }
-
- function verifyWithImage(testUrl) {
- // We use the "Image Trick" with a known Authentik static asset.
- // Cloudflare 530/1033 errors return HTML/Text, which triggers img.onerror.
- var img = new Image();
- var timeout = setTimeout(function() {
- console.log('Image check timed out. Showing manual override.');
- if (override) override.style.display = 'block';
- }, 4000);
-
- img.onload = function() {
- clearTimeout(timeout);
- console.log('Authentik asset verified. Redirecting...');
- window.location.href = 'https://home.plotkai.in';
- };
-
- img.onerror = function() {
- clearTimeout(timeout);
- console.log('Asset load failed. This usually means Cloudflare 530/1033.');
- showSleep();
- };
-
- var assetPath = '/static/dist/assets/icons/icon_left_brand.svg';
- img.src = testUrl.replace(/\/$/, '') + assetPath + '?v=' + Date.now();
- }
-
- async function checkReachability() {
- var testUrl = 'https://auth.plotkai.in';
-
- // Show override link if it takes too long
- setTimeout(function() {
- if (loader &amp;&amp; loader.style.display !== 'none' &amp;&amp; override) {
- override.style.display = 'block';
- }
- }, 3500);
-
- try {
- var controller = new AbortController();
- var timeout = setTimeout(function() { controller.abort(); }, 7000);
- 
- // 1. Try a standard fetch to detect specific status codes if CORS is allowed
- var response = await fetch(testUrl, { 
- mode: 'cors', 
- signal: controller.signal,
- cache: 'no-store' 
- });
- 
- var text = await response.text();
- clearTimeout(timeout);
-
- if (response.status === 530 || text.includes('1033')) {
- showSleep();
- } else {
- window.location.href = 'https://home.plotkai.in';
- }
- } catch (err) {
- clearTimeout(timeout);
- // 2. If fetch fails (CORS block or network error), fallback to Image trick for production
- verifyWithImage(testUrl);
- }
- }
-
- checkReachability();
-})();
-&lt;/script&gt;</description></item><item><title>Our Methodology</title><link>https://plotkai.in/our-methodology/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://plotkai.in/our-methodology/</guid><description>&lt;style&gt;
+ Please connect to the company VPN or an authorized Plotkai network and refresh this page to continue.
+ &lt;/p&gt;</description></item><item><title>Our Methodology</title><link>https://plotkai.in/our-methodology/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://plotkai.in/our-methodology/</guid><description>&lt;style&gt;
  /* Override global reveal animations on this page for instant loading */
  .reveal {
  opacity: 1 !important;
@@ -1267,236 +1050,271 @@ We deploy secure, scalable architectures leveraging enterprise-grade Google Clou
  {
  "offerings": [
  {
- "id": "mobile_app",
- "title": "Mobile App Development",
- "description": "High-performance Android &amp; iOS apps tailored for local markets.",
+ "id": "mvp_engineering",
+ "title": "MVP &amp; Product Engineering",
+ "description": "Zero-to-one web, mobile, and SaaS platforms engineered for startup speed and scale.",
  "questions": [
  {
  "id": "m1",
- "text": "Which platform is your priority?",
+ "text": "What stage is your startup currently in?",
  "options": [
  {
- "label": "Android (Recommended for Tier 2)",
- "value": "android",
+ "label": "Pre-Seed / Idea to First Launch",
+ "value": "pre_seed_mvp",
  "weight": 1
  },
  {
- "label": "Both Android &amp; iOS",
- "value": "cross_platform",
+ "label": "Seed / Re-architecting for Scale",
+ "value": "seed_scale",
  "weight": 2
+ },
+ {
+ "label": "Growth / High-Throughput Product",
+ "value": "growth_product",
+ "weight": 3
  }
  ]
  },
  {
  "id": "m2",
- "text": "Will your app involve on-ground operations (like delivery or physical skill sessions)?",
+ "text": "Which target platforms do you need?",
  "options": [
  {
- "label": "Yes, involves physical locations/staff",
- "value": "field_ops",
- "weight": 3
+ "label": "Web SaaS / Full-Stack Application",
+ "value": "web_saas",
+ "weight": 1
  },
  {
- "label": "No, it is purely digital",
- "value": "pure_digital",
- "weight": 1
+ "label": "Mobile App (iOS &amp; Android)",
+ "value": "mobile_cross_platform",
+ "weight": 2
+ },
+ {
+ "label": "Unified Web + Mobile Ecosystem",
+ "value": "web_plus_mobile",
+ "weight": 3
  }
  ]
  },
  {
  "id": "m3",
- "text": "Do you need an integrated payment gateway for online collections?",
+ "text": "Do you need integrated billing, auth, or multi-tenant architecture?",
  "options": [
  {
- "label": "Yes, enable online payments",
- "value": "pg_integration",
+ "label": "Yes, SaaS subscriptions &amp; multi-tenancy",
+ "value": "saas_billing_rbac",
+ "weight": 3
+ },
+ {
+ "label": "Standard auth &amp; payment gateway",
+ "value": "standard_auth_pg",
  "weight": 2
  },
  {
- "label": "No, manual/cash payments only",
- "value": "manual_pay",
- "weight": 0
+ "label": "Core MVP without payments first",
+ "value": "mvp_core",
+ "weight": 1
  }
  ]
  },
  {
  "id": "m4",
- "text": "Do you need dedicated Sales and Marketing support to launch?",
+ "text": "What is your target launch timeline?",
  "options": [
  {
- "label": "Yes, help me get my first 100 users",
- "value": "marketing_support",
+ "label": "Rapid Prototype (2-4 weeks)",
+ "value": "timeline_2_4w",
  "weight": 3
  },
  {
- "label": "No, I will handle marketing",
- "value": "self_market",
- "weight": 0
- }
- ]
- }
- ]
- },
- {
- "id": "ecommerce",
- "title": "E-commerce Solution",
- "description": "A complete storefront to move your local business online.",
- "questions": [
- {
- "id": "e1",
- "text": "How many products do you plan to list?",
- "options": [
- {
- "label": "1-50 (Small Boutique)",
- "value": "small_scale",
- "weight": 1
- },
- {
- "label": "500+ (Large Inventory)",
- "value": "large_scale",
- "weight": 3
- }
- ]
- },
- {
- "id": "e2",
- "text": "Do you require on-ground logistics and delivery tracking?",
- "options": [
- {
- "label": "Yes, track my delivery team",
- "value": "logistics_tracking",
- "weight": 3
- },
- {
- "label": "No, standard shipping only",
- "value": "std_shipping",
- "weight": 1
- }
- ]
- },
- {
- "id": "e3",
- "text": "Do you want Plotkai to manage your digital marketing and cataloging?",
- "options": [
- {
- "label": "Yes, provide full marketing support",
- "value": "full_mkt_pack",
- "weight": 3
- },
- {
- "label": "No, I just need the software",
- "value": "software_only",
- "weight": 0
- }
- ]
- }
- ]
- },
- {
- "id": "ai_solution",
- "title": "AI &amp; Automation Solution",
- "description": "Smart automation to reduce manual work and improve decision making.",
- "questions": [
- {
- "id": "a1",
- "text": "What is the primary goal for AI?",
- "options": [
- {
- "label": "Customer Support (Chatbots)",
- "value": "ai_chatbot",
+ "label": "Production MVP (4-8 weeks)",
+ "value": "timeline_4_8w",
  "weight": 2
  },
  {
- "label": "Business Strategy &amp; Automated Reports",
- "value": "ai_strategy",
+ "label": "Dedicated Engineering Pod (Ongoing)",
+ "value": "ongoing_pod",
+ "weight": 3
+ }
+ ]
+ }
+ ]
+ },
+ {
+ "id": "ai_engineering",
+ "title": "AI &amp; Agentic Systems",
+ "description": "Production LLM workflows, RAG pipelines, and autonomous AI integrations built into your product.",
+ "questions": [
+ {
+ "id": "a1",
+ "text": "What AI capability are you shipping?",
+ "options": [
+ {
+ "label": "AI Copilots, RAG &amp; Domain Search",
+ "value": "ai_rag_copilot",
+ "weight": 2
+ },
+ {
+ "label": "Autonomous Agents &amp; Workflow Automation",
+ "value": "agentic_automation",
+ "weight": 3
+ },
+ {
+ "label": "Document / Vision / Predictive ML Pipeline",
+ "value": "ml_vision_pipeline",
  "weight": 3
  }
  ]
  },
  {
  "id": "a2",
- "text": "Will the AI interact with on-ground data (like scanning physical bills or tracking staff)?",
+ "text": "What are your latency, privacy, and compliance needs?",
  "options": [
  {
- "label": "Yes, involves physical data/operations",
- "value": "vision_ocr",
- "weight": 3
+ "label": "Managed LLM APIs (Fastest Time-to-Market)",
+ "value": "managed_llm",
+ "weight": 1
  },
  {
- "label": "No, digital data only",
- "value": "text_only",
- "weight": 1
+ "label": "VPC / Private Model &amp; Strict Data Isolation",
+ "value": "private_vpc_ai",
+ "weight": 3
  }
  ]
  },
  {
  "id": "a3",
- "text": "Do you need a payment gateway for subscription-based AI services?",
+ "text": "Do you need evals, guardrails, and token cost optimization?",
  "options": [
  {
- "label": "Yes, recurring billing needed",
- "value": "subscription_pg",
- "weight": 2
+ "label": "Yes, production observability &amp; FinOps controls",
+ "value": "ai_evals_finops",
+ "weight": 3
  },
  {
- "label": "No",
- "value": "no_pg",
- "weight": 0
+ "label": "Lightweight starter integration",
+ "value": "ai_starter",
+ "weight": 1
  }
  ]
  }
  ]
  },
  {
- "id": "it_solution",
- "title": "Office &amp; IT Solutions",
- "description": "Automate your office tasks and save on expensive monthly software fees.",
+ "id": "cloud_finops",
+ "title": "Cloud Architecture &amp; FinOps",
+ "description": "Resilient AWS/GCP/Cloudflare architectures engineered for 99.9%+ uptime and lean burn.",
  "questions": [
  {
- "id": "it1",
- "text": "What is the primary goal for IT Solution?",
+ "id": "c1",
+ "text": "What is your primary cloud objective?",
  "options": [
  {
- "label": "Staff Attendance &amp; Payroll",
- "value": "ai_chatbot",
+ "label": "New Cloud-Native Foundation (AWS / GCP / Edge)",
+ "value": "greenfield_cloud",
  "weight": 2
  },
  {
- "label": "Customer Records &amp; Billing",
- "value": "ai_strategy",
+ "label": "Slash Cloud Burn (FinOps &amp; Optimization)",
+ "value": "finops_cost_cut",
+ "weight": 3
+ },
+ {
+ "label": "Zero-Downtime Migration / App Modernization",
+ "value": "cloud_migration",
  "weight": 3
  }
  ]
  },
  {
- "id": "it2",
- "text": "Where should your data be stored?",
+ "id": "c2",
+ "text": "What is your preferred runtime model?",
  "options": [
  {
- "label": "Local Server (Privacy Focused)",
- "value": "self_hosted",
+ "label": "Serverless / Edge-First (Minimal Ops)",
+ "value": "serverless_edge",
+ "weight": 1
+ },
+ {
+ "label": "Containers / Kubernetes (EKS / GKE / Cloud Run)",
+ "value": "containers_k8s",
+ "weight": 3
+ }
+ ]
+ },
+ {
+ "id": "c3",
+ "text": "Do you need security hardening &amp; compliance readiness?",
+ "options": [
+ {
+ "label": "Yes (IAM, WAF, SOC2 / Zero-Trust posture)",
+ "value": "security_hardening",
  "weight": 3
  },
  {
- "label": "Cloud Storage (Access Anywhere)",
- "value": "cloud_saas",
+ "label": "Standard production security baseline",
+ "value": "standard_security",
+ "weight": 1
+ }
+ ]
+ }
+ ]
+ },
+ {
+ "id": "platform_sre",
+ "title": "Platform Engineering &amp; SRE",
+ "description": "CI/CD automation, observability stacks, and reliability engineering so your team ships fearlessly.",
+ "questions": [
+ {
+ "id": "p1",
+ "text": "Where is your biggest engineering bottleneck?",
+ "options": [
+ {
+ "label": "Slow / Fragile CI/CD &amp; Release Pipelines",
+ "value": "cicd_automation",
+ "weight": 2
+ },
+ {
+ "label": "Blind Spots (Metrics, Traces, Alerting)",
+ "value": "observability_stack",
+ "weight": 2
+ },
+ {
+ "label": "Production Incidents, Scaling &amp; Latency",
+ "value": "sre_reliability",
+ "weight": 3
+ }
+ ]
+ },
+ {
+ "id": "p2",
+ "text": "How is your infrastructure currently managed?",
+ "options": [
+ {
+ "label": "Manual Console Setup (Need Terraform / IaC)",
+ "value": "adopt_iac",
+ "weight": 3
+ },
+ {
+ "label": "Existing IaC / GitOps (Needs Hardening)",
+ "value": "harden_gitops",
  "weight": 2
  }
  ]
  },
  {
- "id": "it3",
- "text": "Do you need a payment gateway for subscription-based IT services?",
+ "id": "p3",
+ "text": "What level of ongoing SRE engagement do you need?",
  "options": [
  {
- "label": "Yes, recurring billing needed",
- "value": "subscription_pg",
- "weight": 2
+ "label": "One-Time Architecture Audit &amp; Sprint",
+ "value": "audit_sprint",
+ "weight": 1
  },
  {
- "label": "No",
- "value": "no_pg",
- "weight": 0
+ "label": "Embedded Platform &amp; SRE Partner",
+ "value": "embedded_sre",
+ "weight": 3
  }
  ]
  }
@@ -1504,10 +1322,13 @@ We deploy secure, scalable architectures leveraging enterprise-grade Google Clou
  }
  ]
 }
+
 &lt;/div&gt;
 
 
-&lt;div class="spa-container card"&gt;
+&lt;div class="spa-container card" id="roadmap-spa"
+ data-worker-url="https://plotkai-contact-worker.plotkai.workers.dev"
+ data-turnstile-sitekey=""&gt;
  
  &lt;div class="spa-header" id="spa-header" style="display: none;"&gt;
  &lt;div class="progress-bar-container"&gt;
@@ -2023,11 +1844,16 @@ document.addEventListener("DOMContentLoaded", () =&gt; {
  };
 
  
+ const spaRoot = document.getElementById("roadmap-spa");
+ const workerUrl = spaRoot ? (spaRoot.getAttribute("data-worker-url") || "") : "";
+ const turnstileSiteKey = spaRoot ? (spaRoot.getAttribute("data-turnstile-sitekey") || "") : "";
  const header = document.getElementById("spa-header");
  const fill = document.getElementById("progress-bar-fill");
  const progressText = document.getElementById("progress-text");
  const backBtn = document.getElementById("back-btn");
  const stepContainer = document.getElementById("step-container");
+ let turnstileToken = "";
+ let turnstileWidgetId = null;
 
  
  function transitionTo(renderFn) {
@@ -2121,12 +1947,7 @@ document.addEventListener("DOMContentLoaded", () =&gt; {
  
  &lt;div class="relative w-full h-80 md:h-[380px] overflow-hidden bg-gradient-to-br from-brand-dark to-black flex items-center justify-center border-b border-white/5"&gt;
  
- &lt;img 
- src="https://plotkai.in/img/team/utkarsh_110.png" 
- alt="Utkarsh Chaudhary" 
- class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 z-10"
- onerror="this.style.display='none';"
- /&gt;
+ &lt;img src="https://plotkai.in/img/team/utkarsh_11_hu_f46b43000b9fc304.webp" alt="Utkarsh Chaudhary" width="800" height="1000" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 z-10"loading="lazy" decoding="async" onerror="this.style.display=&amp;#39;none&amp;#39;;"&gt;
  
  
  
