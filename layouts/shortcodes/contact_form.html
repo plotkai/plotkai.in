@@ -1,0 +1,279 @@
+{{- $workerUrl := site.Params.contactWorkerUrl | default "" -}}
+{{- $turnstileKey := site.Params.turnstileSiteKey | default "" -}}
+
+<div class="contact-form-card" id="contact-form-wrapper"
+  data-worker-url="{{ $workerUrl }}"
+  data-turnstile-sitekey="{{ $turnstileKey }}">
+
+  <form id="plotkai-contact-form" class="space-y-4" novalidate>
+    <!-- Honeypot anti-spam field -->
+    <div style="position:absolute;left:-9999px;opacity:0;pointer-events:none;" aria-hidden="true">
+      <label for="contact-website">Website</label>
+      <input type="text" id="contact-website" name="website" tabindex="-1" autocomplete="off">
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <div>
+        <label class="cf-label" for="contact-name">Your Name *</label>
+        <input type="text" id="contact-name" name="name" class="cf-input" placeholder="e.g. Aarav Mehta" required>
+      </div>
+      <div>
+        <label class="cf-label" for="contact-email">Work Email *</label>
+        <input type="email" id="contact-email" name="email" class="cf-input" placeholder="e.g. aarav@startup.io" required>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <div>
+        <label class="cf-label" for="contact-company">Startup / Company</label>
+        <input type="text" id="contact-company" name="company" class="cf-input" placeholder="e.g. Acme Labs">
+      </div>
+      <div>
+        <label class="cf-label" for="contact-phone">Phone / WhatsApp</label>
+        <input type="tel" id="contact-phone" name="phone" class="cf-input" placeholder="e.g. +91 98765 43210">
+      </div>
+    </div>
+
+    <div>
+      <label class="cf-label" for="contact-subject">What are you building?</label>
+      <select id="contact-subject" name="subject" class="cf-input">
+        <option value="MVP & Product Engineering">MVP &amp; Product Engineering</option>
+        <option value="AI & Agentic Systems">AI &amp; Agentic Systems</option>
+        <option value="Cloud Architecture & FinOps">Cloud Architecture &amp; FinOps</option>
+        <option value="Platform Engineering & SRE">Platform Engineering &amp; SRE</option>
+        <option value="Technical Advisory / Audit">Technical Advisory / Architecture Audit</option>
+        <option value="General Inquiry">General Inquiry</option>
+      </select>
+    </div>
+
+    <div>
+      <label class="cf-label" for="contact-message">Project Details *</label>
+      <textarea id="contact-message" name="message" rows="4" class="cf-input" placeholder="Tell us about your product stage, timeline, and engineering goals..." required></textarea>
+    </div>
+
+    {{- if $turnstileKey }}
+    <div class="pt-1">
+      <div id="contact-turnstile"></div>
+    </div>
+    {{- end }}
+
+    <div id="contact-form-status" class="hidden rounded-xl p-3.5 text-sm font-medium"></div>
+
+    <div class="pt-2 flex flex-wrap items-center gap-4">
+      <button type="submit" id="contact-submit-btn" class="btn-primary">
+        <span id="contact-submit-label">Send Message</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+      </button>
+      <span class="text-xs text-white/50">Routes directly to our engineering desk &middot; Typical reply &lt; 24h</span>
+    </div>
+  </form>
+
+  <div id="contact-form-success" class="hidden text-center py-8">
+    <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-emerald-500/15 border border-emerald-400/30 flex items-center justify-center text-emerald-400">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="20 6 9 17 4 12"></polyline>
+      </svg>
+    </div>
+    <h3 class="text-2xl font-bold text-white mb-2">Inquiry Received</h3>
+    <p class="text-sm text-white/70 max-w-md mx-auto mb-6">
+      Thanks! Your message has been logged with our engineering desk (<span class="text-white">support@plotkaiinteractive.zohodesk.in</span>). We will reply to your email shortly.
+    </p>
+    <div class="flex flex-wrap gap-3 justify-center">
+      <a href="#schedule" class="btn-secondary">Schedule a Free Consultation</a>
+      <button type="button" id="contact-reset-btn" class="btn-outline">Send Another Message</button>
+    </div>
+  </div>
+</div>
+
+<style>
+.contact-form-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 28px;
+  margin: 20px 0 36px;
+}
+.cf-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.65);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 6px;
+}
+.cf-input {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  padding: 11px 14px;
+  color: #ffffff;
+  font-size: 14px;
+  font-family: inherit;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+.cf-input option {
+  background: #0e262b;
+  color: #ffffff;
+}
+.cf-input::placeholder {
+  color: rgba(255, 255, 255, 0.3);
+}
+.cf-input:focus {
+  outline: none;
+  border-color: #008080;
+  background: rgba(255, 255, 255, 0.07);
+}
+</style>
+
+{{- if $turnstileKey }}
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+{{- end }}
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var wrapper = document.getElementById("contact-form-wrapper");
+  var form = document.getElementById("plotkai-contact-form");
+  var successBox = document.getElementById("contact-form-success");
+  var statusBox = document.getElementById("contact-form-status");
+  var submitBtn = document.getElementById("contact-submit-btn");
+  var submitLabel = document.getElementById("contact-submit-label");
+  var resetBtn = document.getElementById("contact-reset-btn");
+  if (!wrapper || !form) return;
+
+  var workerUrl = wrapper.getAttribute("data-worker-url") || "";
+  var siteKey = wrapper.getAttribute("data-turnstile-sitekey") || "";
+  var turnstileToken = "";
+  var widgetId = null;
+
+  function showStatus(msg, isError) {
+    statusBox.textContent = msg;
+    statusBox.className = "rounded-xl p-3.5 text-sm font-medium " + (
+      isError
+        ? "bg-red-500/15 border border-red-400/30 text-red-200"
+        : "bg-emerald-500/15 border border-emerald-400/30 text-emerald-200"
+    );
+  }
+
+  function clearStatus() {
+    statusBox.className = "hidden";
+    statusBox.textContent = "";
+  }
+
+  function initTurnstile() {
+    if (!siteKey) return;
+    var el = document.getElementById("contact-turnstile");
+    if (!el) return;
+    if (window.turnstile) {
+      widgetId = window.turnstile.render(el, {
+        sitekey: siteKey,
+        theme: "dark",
+        callback: function (token) { turnstileToken = token; },
+        "expired-callback": function () { turnstileToken = ""; },
+        "error-callback": function () { turnstileToken = ""; }
+      });
+    } else {
+      setTimeout(initTurnstile, 200);
+    }
+  }
+  initTurnstile();
+
+  form.addEventListener("submit", async function (e) {
+    e.preventDefault();
+    clearStatus();
+
+    var name = document.getElementById("contact-name").value.trim();
+    var email = document.getElementById("contact-email").value.trim();
+    var company = document.getElementById("contact-company").value.trim();
+    var phone = document.getElementById("contact-phone").value.trim();
+    var subject = document.getElementById("contact-subject").value;
+    var message = document.getElementById("contact-message").value.trim();
+    var website = document.getElementById("contact-website").value;
+
+    if (!name || name.length < 2) {
+      showStatus("Please enter your name.", true);
+      document.getElementById("contact-name").focus();
+      return;
+    }
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+      showStatus("Please enter a valid work email address.", true);
+      document.getElementById("contact-email").focus();
+      return;
+    }
+    if (!message) {
+      showStatus("Please share a few details about what you are building.", true);
+      document.getElementById("contact-message").focus();
+      return;
+    }
+    if (siteKey && !turnstileToken) {
+      showStatus("Please complete the CAPTCHA verification above.", true);
+      return;
+    }
+
+    if (!workerUrl) {
+      window.location.href = "mailto:support@plotkaiinteractive.zohodesk.in?subject=" +
+        encodeURIComponent("[Contact Form] " + subject + " - " + name) +
+        "&body=" + encodeURIComponent("Name: " + name + "\nEmail: " + email + "\nCompany: " + company + "\nPhone: " + phone + "\n\n" + message);
+      return;
+    }
+
+    submitBtn.disabled = true;
+    submitBtn.style.opacity = "0.7";
+    submitLabel.textContent = "Sending...";
+
+    try {
+      var res = await fetch(workerUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          source: "contact",
+          name: name,
+          email: email,
+          company: company,
+          phone: phone,
+          subject: subject,
+          message: message,
+          website: website,
+          turnstileToken: turnstileToken,
+          pageUrl: window.location.href
+        })
+      });
+
+      var data = await res.json().catch(function () { return {}; });
+      if (!res.ok || !data.ok) {
+        throw new Error(data.error || "Unable to send your message right now.");
+      }
+
+      form.classList.add("hidden");
+      successBox.classList.remove("hidden");
+    } catch (err) {
+      showStatus(err.message || "Submission failed. Please try again or email contact@plotkai.in.", true);
+      if (window.turnstile && widgetId !== null) {
+        window.turnstile.reset(widgetId);
+        turnstileToken = "";
+      }
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.style.opacity = "1";
+      submitLabel.textContent = "Send Message";
+    }
+  });
+
+  if (resetBtn) {
+    resetBtn.addEventListener("click", function () {
+      form.reset();
+      clearStatus();
+      successBox.classList.add("hidden");
+      form.classList.remove("hidden");
+      if (window.turnstile && widgetId !== null) {
+        window.turnstile.reset(widgetId);
+        turnstileToken = "";
+      }
+    });
+  }
+});
+</script>

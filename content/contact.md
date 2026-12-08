@@ -1,40 +1,39 @@
 ---
 title: "Contact Us"
 url: "/contact/"
-badge: "Company Info"
+badge: "Let's Talk"
+description: "Start a startup engineering conversation with Plotkai Interactive or schedule a free consultation."
 ---
 
-<p>
-  <img src="" style="width: 120%; transform: rotate(-1deg); margin-left: -50px;">
-</p>
-<p>
-  Hello! 
-  <br/>Drop a mail to us on <a href="mailto:contact@plotkai.in">contact@plotkai.in</a>
-</p>
+Tell us what you are building — whether it is a greenfield MVP, an AI-integrated product, or scaling cloud infrastructure. Every inquiry creates a direct ticket with our engineering team.
 
-<div style="text-align: left; margin: 20px 0;">
-  <a href="tel:+919044399422" class="features" style="display: inline-block;">
+{{< contact_form >}}
+
+<h2 id="schedule">Schedule a Free Consultation</h2>
+<p>Prefer a live technical discovery call? Pick a slot directly on our calendar below.</p>
+<iframe src="https://calendar.zoho.in/eventreqForm/zz0802123007425a6b041703bdfd7206149f4079a5fa5c0db027667ad2f3d6d4c19eec9120d303b52cc8df807e51b44f039ac4c3f4?theme=7&l=en&tz=Asia/Kolkata" title="Schedule appointment for contact" loading="lazy" frameBorder="0" scrolling="no" marginWidth="0" marginHeight="0" height="380px" width="100%" allowTransparency="true"></iframe>
+
+<h2>Direct Channels</h2>
+<p>Reach us directly at <a href="mailto:contact@plotkai.in">contact@plotkai.in</a> or connect instantly:</p>
+
+<div style="text-align: left; margin: 16px 0 32px; display: flex; gap: 12px; flex-wrap: wrap;">
+  <a href="tel:+919044399422" class="features">
     Call on Mobile
   </a>
-    <a href="https://api.whatsapp.com/send/?phone=919044399422&text&type=phone_number&app_absent=0" class="features" style="display: inline-block;">
-    Connect on Whatsapp
+  <a href="https://api.whatsapp.com/send/?phone=919044399422&text&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="features">
+    Connect on WhatsApp
   </a>
 </div>
 
-
-
-<h2>Or schedule a meeting with us</h2>
-<iframe src="https://calendar.zoho.in/eventreqForm/zz0802123007425a6b041703bdfd7206149f4079a5fa5c0db027667ad2f3d6d4c19eec9120d303b52cc8df807e51b44f039ac4c3f4?theme=7&l=en&tz=Asia/Kolkata" title="Schedule appointment for contact"frameBorder="0" scrolling="no" marginWidth="0" border="0px" marginHeight="0"height="350px" width="100%" allowTransparency="true" align="center"/></iframe>
-
-<h2>Or go Social </h2>
+<h2>Follow Us</h2>
 <style>
   .social-icons {
     display: flex;
-    align-items: left;
+    align-items: center;
     gap: 24px;
     flex-wrap: wrap;
     margin-top: 12px;
-    justify-content: left;
+    justify-content: flex-start;
   }
   .social-icons a {
     display: inline-flex;
@@ -43,12 +42,11 @@ badge: "Company Info"
     transition: opacity 0.2s ease;
   }
   .social-icons a:hover {
-    opacity: 0.55;
+    opacity: 0.7;
   }
   .social-icons svg {
-    width: 40px;
-    height: 40px;
-    fill: #000;
+    width: 36px;
+    height: 36px;
   }
 </style>
 <div class="social-icons">
@@ -76,10 +74,4 @@ badge: "Company Info"
       <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" />
     </svg>
   </a>
-  <!-- Phone -->
-  <!-- <a href="tel:+919044399422" aria-label="Phone">
-    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-      <path d="M6.62 10.79c1.44 2.83 3.76 5.15 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
-    </svg>
-  </a> -->
 </div>

@@ -58,7 +58,7 @@ Keep an eye on your and family's cash flow and ensure you all are saving towards
 
 **Built for trust, not attention.**
 
-Obliquity is designed for private portfolio monitoring. Your data stays yours, with end-to-end security and no sharing.
+Vealth.in is designed for private portfolio monitoring. Your data stays yours, with end-to-end security and no sharing.
 
 - Private by default
 - No ads

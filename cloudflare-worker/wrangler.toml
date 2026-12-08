@@ -1,0 +1,24 @@
+name = "plotkai-contact-worker"
+main = "src/index.js"
+compatibility_date = "2025-05-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Cloudflare Email Routing binding -> sends directly to Zoho Desk ticket email.
+# Prerequisite in Cloudflare Dashboard:
+#   Email -> Email Routing -> Destination addresses -> Add & verify:
+#   support@plotkaiinteractive.zohodesk.in
+[[send_email]]
+name = "SEND_EMAIL"
+destination_address = "support@plotkaiinteractive.zohodesk.in"
+
+[vars]
+TO_EMAIL = "support@plotkaiinteractive.zohodesk.in"
+FROM_EMAIL = "noreply@plotkai.in"
+FROM_NAME = "Plotkai Website"
+ALLOWED_ORIGINS = "https://plotkai.in,https://www.plotkai.in,http://localhost:1313,http://127.0.0.1:1313"
+
+# Required secret (set via `npx wrangler secret put TURNSTILE_SECRET_KEY` or Cloudflare Dashboard):
+#   TURNSTILE_SECRET_KEY
+#
+# Optional fallback secret if you prefer Resend HTTP API instead of Cloudflare Email Routing:
+#   RESEND_API_KEY

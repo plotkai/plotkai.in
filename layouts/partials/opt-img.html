@@ -1,0 +1,36 @@
+{{- $src := .src -}}
+{{- $alt := .alt | default "" -}}
+{{- $class := .class | default "" -}}
+{{- $style := .style | default "" -}}
+{{- $width := .width | default 1000 -}}
+{{- $loading := .loading | default "lazy" -}}
+{{- $fetchpriority := .fetchpriority | default "" -}}
+{{- $onerror := .onerror | default "" -}}
+
+{{- $rendered := false -}}
+{{- if and $src (hasPrefix $src "/") (not (strings.HasSuffix $src ".svg")) (not (strings.HasSuffix $src ".ico")) -}}
+  {{- $resPath := strings.TrimPrefix "/" $src -}}
+  {{- with resources.Get $resPath -}}
+    {{- $targetW := $width -}}
+    {{- if lt .Width $targetW -}}
+      {{- $targetW = .Width -}}
+    {{- end -}}
+    {{- $webp := .Resize (printf "%dx webp q82" $targetW) -}}
+    <img src="{{ $webp.RelPermalink }}" alt="{{ $alt }}" width="{{ $webp.Width }}" height="{{ $webp.Height }}"
+      {{- with $class }} class="{{ . }}"{{ end -}}
+      {{- with $style }} style="{{ . | safeCSS }}"{{ end -}}
+      loading="{{ $loading }}" decoding="async"
+      {{- with $fetchpriority }} fetchpriority="{{ . }}"{{ end -}}
+      {{- with $onerror }} onerror="{{ . | safeJS }}"{{ end -}}>
+    {{- $rendered = true -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if not $rendered -}}
+<img src="{{ $src }}" alt="{{ $alt }}"
+  {{- with $class }} class="{{ . }}"{{ end -}}
+  {{- with $style }} style="{{ . | safeCSS }}"{{ end -}}
+  loading="{{ $loading }}" decoding="async"
+  {{- with $fetchpriority }} fetchpriority="{{ . }}"{{ end -}}
+  {{- with $onerror }} onerror="{{ . | safeJS }}"{{ end -}}>
+{{- end -}}

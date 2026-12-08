@@ -23,7 +23,7 @@
 
   {{ if .Params.featuredImage }}
   <div class="featured-image reveal">
-    <img src="{{ .Params.featuredImage }}" alt="{{ .Title }}">
+    {{ partial "opt-img.html" (dict "src" .Params.featuredImage "alt" .Title "width" 1080 "loading" "eager") }}
     {{ with .Params.featuredImageCaption }}<span class="image-caption">{{ . }}</span>{{ end }}
   </div>
   {{ end }}

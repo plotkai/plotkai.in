@@ -26,12 +26,7 @@
       <!-- Top Half: Wide centered photo / banner -->
       <div class="relative w-full h-80 md:h-[380px] overflow-hidden bg-gradient-to-br from-brand-dark to-black flex items-center justify-center border-b border-white/5">
         {{ if .photo }}
-        <img 
-          src="{{ .photo }}" 
-          alt="{{ .name }}" 
-          class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 z-10"
-          onerror="this.style.display='none';"
-        />
+        {{ partial "opt-img.html" (dict "src" .photo "alt" .name "width" 800 "loading" "lazy" "class" "absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 z-10" "onerror" "this.style.display='none';") }}
         {{ end }}
         
         <!-- Initials fallback inside wide centered banner -->

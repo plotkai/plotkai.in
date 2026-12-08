@@ -2,7 +2,7 @@
 title: "Employee Login"
 url: "/login/"
 badge: "Company Info"
-description: "Sign in to your Plotkai Interactive client dashboard."
+description: "Employee access portal for Plotkai Interactive."
 ---
 
 <div class="login-container" id="login-gate">
@@ -15,15 +15,15 @@ description: "Sign in to your Plotkai Interactive client dashboard."
     </div>
   </div>
   <div class="login-card sleep-card" id="sleep-message" style="display: none;">
-    <div class="sleep-icon">🚧</div>
-    <h2 class="sleep-title">Our Servers Are Down For Maintainance</h2>
-    <p class="sleep-subtitle">The dashboard is currently not available.<strong></strong></p>
+    <div class="sleep-icon" aria-hidden="true">🔒</div>
+    <h2 class="sleep-title">User Not on Company Network</h2>
+    <p class="sleep-subtitle">Internal access is restricted to the Plotkai corporate network.</p>
     <div class="sleep-divider"></div>
     <p class="sleep-body">
-      Come back later, we'll be ready for you.
+      Please connect to the company VPN or an authorized Plotkai network and refresh this page to continue.
     </p>
     <div class="sleep-clock" id="sleep-clock"></div>
-    <p class="sleep-hint">Need urgent help? Reach us at <a href="mailto:contact@plotkai.in">contact@plotkai.in</a></p>
+    <p class="sleep-hint">Need access assistance? Reach IT &amp; Engineering at <a href="mailto:contact@plotkai.in">contact@plotkai.in</a></p>
   </div>
 </div>
 

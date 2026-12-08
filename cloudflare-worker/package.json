@@ -1,0 +1,10 @@
+{
+  "name": "plotkai-contact-worker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloudflare Worker for Plotkai contact & growth roadmap forms -> Zoho Desk",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  }
+}

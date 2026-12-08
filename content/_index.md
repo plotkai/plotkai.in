@@ -43,13 +43,7 @@ description: "The Product Tech Partner for Ambitious Startups"
           <path d="M5 12h14M12 5l7 7-7 7" />
         </svg>
       </a>
-      <a href="/services/" class="btn-outline" id="hero-cta-secondary">
-        Explore Our Services
-      </a>
-      <a href="/products/" class="btn-outline" id="hero-cta-secondary">
-        Explore Our Products
-      </a>
-      <a href="/contact/" class="btn-secondary" id="hero-cta-tertiary">
+      <a href="/contact/#schedule" class="btn-outline" id="hero-cta-secondary">
         Schedule a Free Consultation
       </a>
     </div>
@@ -93,12 +87,12 @@ description: "The Product Tech Partner for Ambitious Startups"
         <div class="stat-label">Years in the Field</div>
       </div>
       <div class="stat-card reveal reveal-delay-2">
-        <div class="stat-num">5+</div>
-        <div class="stat-label">Startups Scaled</div>
+        <div class="stat-num">Weeks</div>
+        <div class="stat-label">Idea to Production MVP</div>
       </div>
       <div class="stat-card reveal reveal-delay-3">
-        <div class="stat-num">10x</div>
-        <div class="stat-label">Avg Growth Delivered</div>
+        <div class="stat-num">FinOps</div>
+        <div class="stat-label">Cost-Optimized Scale</div>
       </div>
     </div>
   </div>
@@ -436,7 +430,7 @@ description: "The Product Tech Partner for Ambitious Startups"
       </div>
     </div>
     <div style="display:flex;justify-content:center;align-items: center;">
-      <a href="/our-methodology/" class="btn-secondary" id="hero-cta-tertiary">
+      <a href="/our-methodology/" class="btn-secondary" id="process-cta">
         See Detailed Process Workflow
       </a>
     </div>
@@ -522,15 +516,14 @@ description: "The Product Tech Partner for Ambitious Startups"
         Yours could start here — with us. Let's talk about what you're building and how we can make it exceptional.
       </p>
       <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
-        <a href="/contact/" class="btn-primary" id="cta-contact">
-          Start a Conversation
+        <a href="/start-project/" class="btn-primary" id="cta-start-building">
+          Start Building
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
             stroke-linecap="round" stroke-linejoin="round">
             <path d="M5 12h14M12 5l7 7-7 7" />
           </svg>
         </a>
-        <a href="/case-studies/" class="btn-outline" id="cta-showcase">View Case Studies</a>
-        <a href="/products/" class="btn-outline" id="cta-products">Our Products</a>
+        <a href="/contact/#schedule" class="btn-outline" id="cta-consultation">Schedule a Free Consultation</a>
       </div>
     </div>
   </div>

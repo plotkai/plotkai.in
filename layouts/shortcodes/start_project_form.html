@@ -1,3 +1,5 @@
+{{- $workerUrl := site.Params.contactWorkerUrl | default "" -}}
+{{- $turnstileKey := site.Params.turnstileSiteKey | default "" -}}
 {{ $json := readFile "content/start-project.json" }}
 
 <!-- Dynamic JSON Loader -->
@@ -6,7 +8,9 @@
 </div>
 
 
-<div class="spa-container card">
+<div class="spa-container card" id="roadmap-spa"
+  data-worker-url="{{ $workerUrl }}"
+  data-turnstile-sitekey="{{ $turnstileKey }}">
   <!-- Progress Header -->
   <div class="spa-header" id="spa-header" style="display: none;">
     <div class="progress-bar-container">
@@ -522,11 +526,16 @@ document.addEventListener("DOMContentLoaded", () => {
   };
 
   // Cache DOM
+  const spaRoot = document.getElementById("roadmap-spa");
+  const workerUrl = spaRoot ? (spaRoot.getAttribute("data-worker-url") || "") : "";
+  const turnstileSiteKey = spaRoot ? (spaRoot.getAttribute("data-turnstile-sitekey") || "") : "";
   const header = document.getElementById("spa-header");
   const fill = document.getElementById("progress-bar-fill");
   const progressText = document.getElementById("progress-text");
   const backBtn = document.getElementById("back-btn");
   const stepContainer = document.getElementById("step-container");
+  let turnstileToken = "";
+  let turnstileWidgetId = null;
 
   // 3. Navigation Helpers
   function transitionTo(renderFn) {
@@ -680,6 +689,24 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // 7. Render: Screen 3 - Summary & Personalized Form
+  function renderTurnstileWidget() {
+    if (!turnstileSiteKey) return;
+    const target = document.getElementById("roadmap-turnstile");
+    if (!target) return;
+    turnstileToken = "";
+    if (window.turnstile) {
+      turnstileWidgetId = window.turnstile.render(target, {
+        sitekey: turnstileSiteKey,
+        theme: "dark",
+        callback: (token) => { turnstileToken = token; },
+        "expired-callback": () => { turnstileToken = ""; },
+        "error-callback": () => { turnstileToken = ""; }
+      });
+    } else {
+      setTimeout(renderTurnstileWidget, 200);
+    }
+  }
+
   function renderSummary() {
     updateProgress();
     const offering = getActiveOffering();
@@ -695,11 +722,15 @@ document.addEventListener("DOMContentLoaded", () => {
       `;
     }).join("");
 
+    const turnstileBlock = turnstileSiteKey
+      ? `<div style="display:flex;justify-content:center;margin:8px 0 16px;"><div id="roadmap-turnstile"></div></div>`
+      : "";
+
     stepContainer.innerHTML = `
       <div class="summary-view">
         <div class="summary-header">
           <h2>Your Growth Roadmap Configuration</h2>
-          <p>Please review your responses below, add your details, and build your specialized growth roadmap.</p>
+          <p>Review your technical configuration, enter your details below, and send it to our engineering desk.</p>
         </div>
         
         <div class="summary-grid">
@@ -710,96 +741,183 @@ document.addEventListener("DOMContentLoaded", () => {
           ${summaryHtml}
         </div>
 
-        <div class="personalization-form">
-          <div class="form-group">
-            <label class="form-label" for="user-name">Your Name</label>
-            <input type="text" id="user-name" class="form-input" placeholder="e.g. Rahul Sharma" required />
+        <form id="roadmap-submit-form" novalidate>
+          <!-- Honeypot anti-spam field -->
+          <div style="position:absolute;left:-9999px;opacity:0;pointer-events:none;" aria-hidden="true">
+            <input type="text" id="user-website" name="website" tabindex="-1" autocomplete="off" />
           </div>
-          <div class="form-group">
-            <label class="form-label" for="user-company">Company Name</label>
-            <input type="text" id="user-company" class="form-input" placeholder="e.g. Plotkai Logistics" />
-          </div>
-          <div class="form-group full-width">
-            <label class="form-label" for="user-contact">Contact Details (Email/Phone)</label>
-            <input type="text" id="user-contact" class="form-input" placeholder="e.g. rahul@example.com or +91 98765 43210" required />
-          </div>
-          <div class="form-group full-width">
-            <label class="form-label" for="user-note">Additional Project Notes (Optional)</label>
-            <input type="text" id="user-note" class="form-input" placeholder="e.g. Need quick prototype in 3 weeks" />
-          </div>
-        </div>
 
-        <div class="action-btn-container">
-          <button class="cta-large-btn" id="submit-form-btn">
-            <span>Build My Growth Roadmap</span>
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
-          </button>
-        </div>
+          <div class="personalization-form">
+            <div class="form-group">
+              <label class="form-label" for="user-name">Your Name *</label>
+              <input type="text" id="user-name" class="form-input" placeholder="e.g. Aarav Mehta" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="user-email">Work Email *</label>
+              <input type="email" id="user-email" class="form-input" placeholder="e.g. aarav@startup.io" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="user-company">Startup / Company</label>
+              <input type="text" id="user-company" class="form-input" placeholder="e.g. Plotkai Labs" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="user-phone">Phone / WhatsApp (Optional)</label>
+              <input type="tel" id="user-phone" class="form-input" placeholder="e.g. +91 98765 43210" />
+            </div>
+            <div class="form-group full-width">
+              <label class="form-label" for="user-note">Project Context &amp; Timeline (Optional)</label>
+              <input type="text" id="user-note" class="form-input" placeholder="e.g. Launching seed MVP in 4 weeks, need architecture + build" />
+            </div>
+          </div>
+
+          ${turnstileBlock}
+
+          <div id="roadmap-error-box" style="display:none;margin-bottom:16px;padding:12px 16px;border-radius:10px;background:rgba(220,38,38,0.14);border:1px solid rgba(248,113,113,0.35);color:#fecaca;font-size:13.5px;text-align:center;"></div>
+
+          <div class="action-btn-container" style="flex-direction:column;align-items:center;gap:12px;">
+            <button type="submit" class="cta-large-btn" id="submit-form-btn">
+              <span id="submit-btn-text">Build My Growth Roadmap</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+            <a href="/contact/#schedule" style="font-size:13px;color:rgba(255,255,255,0.55);text-decoration:underline;">Or schedule a free consultation directly</a>
+          </div>
+        </form>
       </div>
     `;
 
-    // Click handler for submit
-    document.getElementById("submit-form-btn").addEventListener("click", () => {
+    renderTurnstileWidget();
+
+    document.getElementById("roadmap-submit-form").addEventListener("submit", (e) => {
+      e.preventDefault();
       handleSubmit();
     });
   }
 
-  // 8. Handle Form Submit (Mailto generation)
-  function handleSubmit() {
+  function showRoadmapError(msg) {
+    const box = document.getElementById("roadmap-error-box");
+    if (!box) return;
+    box.textContent = msg;
+    box.style.display = "block";
+  }
+
+  function renderSuccess(nameVal, offeringTitle) {
+    header.style.display = "none";
+    stepContainer.innerHTML = `
+      <div style="text-align:center;padding:24px 8px;">
+        <div style="width:58px;height:58px;margin:0 auto 18px;border-radius:50%;background:rgba(16,185,129,0.14);border:1px solid rgba(52,211,153,0.35);display:flex;align-items:center;justify-content:center;color:#34d399;">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        </div>
+        <h2 style="font-size:26px;font-weight:800;color:#ffffff;margin-bottom:10px;">Growth Roadmap Request Received</h2>
+        <p style="font-size:15px;color:rgba(255,255,255,0.7);max-width:500px;margin:0 auto 24px;line-height:1.65;">
+          Thanks, <strong style="color:#fff;">${nameVal}</strong>! Your configuration for <strong style="color:var(--coral);">${offeringTitle}</strong> has been logged with our engineering team. Expect a tailored architecture &amp; delivery roadmap in your inbox within 24 hours.
+        </p>
+        <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+          <a href="/contact/#schedule" class="btn-secondary">Schedule a Free Consultation</a>
+          <button type="button" id="restart-wizard-btn" class="btn-outline">Start Another Roadmap</button>
+        </div>
+      </div>
+    `;
+    document.getElementById("restart-wizard-btn").addEventListener("click", () => {
+      transitionTo(renderOfferingSelection);
+    });
+  }
+
+  // 8. Handle Form Submit (Cloudflare Worker -> Zoho Desk)
+  async function handleSubmit() {
     const nameInput = document.getElementById("user-name");
-    const contactInput = document.getElementById("user-contact");
+    const emailInput = document.getElementById("user-email");
     const companyVal = document.getElementById("user-company").value.trim();
+    const phoneVal = document.getElementById("user-phone").value.trim();
     const noteVal = document.getElementById("user-note").value.trim();
+    const websiteVal = document.getElementById("user-website").value;
+    const submitBtn = document.getElementById("submit-form-btn");
+    const submitText = document.getElementById("submit-btn-text");
+    const errBox = document.getElementById("roadmap-error-box");
+    if (errBox) errBox.style.display = "none";
 
     const nameVal = nameInput.value.trim();
-    const contactVal = contactInput.value.trim();
+    const emailVal = emailInput.value.trim();
 
-    // Custom browser validation alerts
-    if (!nameVal) {
+    nameInput.style.borderColor = "";
+    emailInput.style.borderColor = "";
+
+    if (!nameVal || nameVal.length < 2) {
       nameInput.focus();
       nameInput.style.borderColor = "var(--crimson)";
+      showRoadmapError("Please enter your name.");
       return;
     }
-    if (!contactVal) {
-      contactInput.focus();
-      contactInput.style.borderColor = "var(--crimson)";
+    if (!emailVal || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(emailVal)) {
+      emailInput.focus();
+      emailInput.style.borderColor = "var(--crimson)";
+      showRoadmapError("Please enter a valid work email address.");
+      return;
+    }
+    if (turnstileSiteKey && !turnstileToken) {
+      showRoadmapError("Please complete the CAPTCHA verification before submitting.");
       return;
     }
 
     const offering = getActiveOffering();
     const questions = getActiveQuestions();
-
-    // Prepare email body
-    let body = `Hi Plotkai Team,\n\n`;
-    body += `I would like to request a custom Growth Roadmap for my project based on the following configurations:\n\n`;
-    body += `--------------------------------------------------\n`;
-    body += `🚀 SELECTED SOLUTION: ${offering.title}\n`;
-    body += `--------------------------------------------------\n\n`;
-
-    questions.forEach((q, idx) => {
+    const answersList = questions.map((q) => {
       const ans = state.answers[q.id] || { label: "Not answered", value: "n/a" };
-      body += `${idx + 1}. ${q.text}\n`;
-      body += `   👉 ${ans.label} (${ans.value})\n\n`;
+      return {
+        id: q.id,
+        question: q.text,
+        answer: ans.label,
+        value: ans.value
+      };
     });
 
-    body += `--------------------------------------------------\n`;
-    body += `👤 PROSPECT DETAILS:\n`;
-    body += `--------------------------------------------------\n`;
-    body += `Name: ${nameVal}\n`;
-    body += `Company: ${companyVal ? companyVal : 'N/A'}\n`;
-    body += `Contact (Email/Phone): ${contactVal}\n`;
-    if (noteVal) {
-      body += `Additional Notes: ${noteVal}\n`;
+    if (!workerUrl) {
+      const subject = `Growth Roadmap Inquiry: ${offering.title} - ${nameVal}`;
+      let body = `Name: ${nameVal}\nEmail: ${emailVal}\nCompany: ${companyVal || "N/A"}\nPhone: ${phoneVal || "N/A"}\nSolution: ${offering.title}\n\n`;
+      answersList.forEach((a, i) => { body += `${i + 1}. ${a.question}\n   ${a.answer}\n`; });
+      if (noteVal) body += `\nNotes: ${noteVal}\n`;
+      window.location.href = `mailto:support@plotkaiinteractive.zohodesk.in?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      return;
     }
-    body += `\n`;
-    body += `Looking forward to launching this with you!\n\n`;
-    body += `Best regards,\n`;
-    body += `${nameVal}`;
 
-    const subject = `Growth Roadmap Inquiry: ${offering.title} - ${nameVal}`;
-    const mailtoUrl = `mailto:contact@plotkai.in?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    
-    window.location.href = mailtoUrl;
+    submitBtn.disabled = true;
+    submitBtn.style.opacity = "0.7";
+    submitText.textContent = "Submitting Roadmap...";
+
+    try {
+      const res = await fetch(workerUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          source: "roadmap",
+          name: nameVal,
+          email: emailVal,
+          company: companyVal,
+          phone: phoneVal,
+          offering: offering.title,
+          answers: answersList,
+          notes: noteVal,
+          website: websiteVal,
+          turnstileToken: turnstileToken,
+          pageUrl: window.location.href
+        })
+      });
+
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || !data.ok) {
+        throw new Error(data.error || "Unable to submit right now.");
+      }
+
+      transitionTo(() => renderSuccess(nameVal, offering.title));
+    } catch (err) {
+      showRoadmapError(err.message || "Submission failed. Please try again or email contact@plotkai.in.");
+      if (window.turnstile && turnstileWidgetId !== null) {
+        window.turnstile.reset(turnstileWidgetId);
+        turnstileToken = "";
+      }
+      submitBtn.disabled = false;
+      submitBtn.style.opacity = "1";
+      submitText.textContent = "Build My Growth Roadmap";
+    }
   }
 
   // 9. Back Button Handler
@@ -843,3 +961,6 @@ document.addEventListener("DOMContentLoaded", () => {
   renderOfferingSelection();
 });
 </script>
+{{- if $turnstileKey }}
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+{{- end }}
