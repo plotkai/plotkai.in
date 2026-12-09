@@ -179,23 +179,6 @@ description: "The Product Tech Partner for Ambitious Startups"
           layer.
         </p>
       </div>
-      <!-- Card 5 -->
-      <div class="card reveal reveal-delay-1" id="feature-india">
-        <div
-          style="width:48px;height:48px;background:rgba(255,127,80,0.12);border:1px solid rgba(255,127,80,0.25);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff7f50" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="10" />
-            <line x1="2" y1="12" x2="22" y2="12" />
-            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-          </svg>
-        </div>
-        <h3 style="font-size:20px;font-weight:700;margin-bottom:10px;">Built in India, Trusted Worldwide</h3>
-        <p style="font-size:15px;color:rgba(255,255,255,0.6);line-height:1.7;margin:0;">
-          Proudly founded in India, we build for a global stage. Our roots keep us grounded & affordable — our code
-          travels everywhere.
-        </p>
-      </div>
     </div>
   </div>
 </section>
