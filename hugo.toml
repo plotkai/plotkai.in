@@ -226,10 +226,16 @@ unsafe = true
 [[menu.main]]
   identifier = "contact"
   name = "Contact Us"
-  url = "/contact/"
   weight = 90
 
 # Child menu items under Contact Us
+[[menu.main]]
+  name = "Contact Us"
+  url = "/contact/"
+  parent = "contact"
+  pre = "mail"
+  weight = 5
+
 [[menu.main]]
   name = "Free Consultation"
   url = "/free-consultation/"
