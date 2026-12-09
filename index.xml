@@ -863,13 +863,13 @@ top: 0;
 left: 0;
 height: 100%;
 width: 4px;
-background: linear-gradient(180deg, var(--teal, #daa520), var(--coral, #ff7f50));
+background: linear-gradient(180deg, var(--teal, #14b8a6), var(--coral, #ff7f50));
 opacity: 0;
 transition: opacity 0.3s ease;
 }
 .partner-card:hover {
 transform: translateX(6px);
-border-color: rgba(218, 165, 32, 0.35);
+border-color: rgba(20, 184, 166, 0.4);
 box-shadow: 0 12px 30px rgba(0, 128, 128, 0.12);
 background: rgba(255, 255, 255, 0.04);
 }
@@ -929,9 +929,9 @@ font-size: 11px;
 font-weight: 700;
 text-transform: uppercase;
 letter-spacing: 0.06em;
-color: var(--teal, #daa520);
-background: rgba(218, 165, 32, 0.08);
-border: 1px solid rgba(218, 165, 32, 0.2);
+color: var(--teal, #14b8a6);
+background: rgba(20, 184, 166, 0.1);
+border: 1px solid rgba(20, 184, 166, 0.25);
 border-radius: 50px;
 line-height: 1;
 }
@@ -1068,7 +1068,7 @@ gap: 10px !important;
 &lt;div class="partner-card"&gt;
 &lt;div class="partner-top-section"&gt;
 &lt;div class="partner-logo-box"&gt;
-&lt;img class="partner-logo" src="https://plotkai.in/img/Google_for_Startups_logo.png" alt="Google Cloud for Startups Logo" /&gt;
+&lt;img class="partner-logo" src="https://plotkai.in/img/Google_for_Startups_logo.png" alt="Google Cloud for Startups Logo" loading="lazy" decoding="async" /&gt;
 &lt;/div&gt;
 &lt;div class="partner-info"&gt;
 &lt;div class="partner-header"&gt;
@@ -1573,10 +1573,10 @@ We deploy secure, scalable architectures leveraging enterprise-grade Google Clou
 }
 
 .offering-select-card:hover {
- border-color: rgba(218, 165, 32, 0.45);
+ border-color: rgba(20, 184, 166, 0.45);
  background: rgba(255, 255, 255, 0.06);
  transform: translateY(-4px);
- box-shadow: 0 10px 25px rgba(218, 165, 32, 0.08);
+ box-shadow: 0 10px 25px rgba(0, 128, 128, 0.14);
 }
 
 .offering-select-card:hover h3 {
@@ -1645,7 +1645,7 @@ We deploy secure, scalable architectures leveraging enterprise-grade Google Clou
 
  
 .option-pill:hover {
- border-color: rgba(218, 165, 32, 0.35);
+ border-color: rgba(20, 184, 166, 0.4);
  background: rgba(255, 255, 255, 0.06);
  transform: translateY(-1px);
 }
@@ -1653,7 +1653,7 @@ We deploy secure, scalable architectures leveraging enterprise-grade Google Clou
 .option-pill:hover .option-badge {
  border-color: var(--teal);
  color: var(--teal);
- background: rgba(218, 165, 32, 0.1);
+ background: rgba(20, 184, 166, 0.12);
 }
 
 .option-pill:hover .option-label {
@@ -1818,7 +1818,7 @@ We deploy secure, scalable architectures leveraging enterprise-grade Google Clou
  outline: none;
  border-color: var(--teal);
  background: rgba(255, 255, 255, 0.06);
- box-shadow: 0 0 10px rgba(218, 165, 32, 0.15);
+ box-shadow: 0 0 10px rgba(20, 184, 166, 0.2);
 }
 
 .action-btn-container {
