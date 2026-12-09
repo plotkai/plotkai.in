@@ -55,32 +55,60 @@ function jsonResponse(data, status, corsHeaders) {
 }
 
 async function verifyTurnstile(token, ip, secretKey) {
-  if (!token) {
+  const cleanToken = String(token || "").trim();
+  const cleanSecret = String(secretKey || "").trim();
+
+  if (!cleanToken) {
     return { success: false, error: "Please complete the CAPTCHA verification." };
   }
+  if (!cleanSecret) {
+    return { success: false, error: "Server CAPTCHA secret is not configured." };
+  }
 
-  const formData = new FormData();
-  formData.append("secret", secretKey);
-  formData.append("response", token);
+  const payload = {
+    secret: cleanSecret,
+    response: cleanToken,
+  };
   if (ip) {
-    formData.append("remoteip", ip);
+    payload.remoteip = ip;
   }
 
   const res = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
     method: "POST",
-    body: formData,
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify(payload),
   });
 
-  if (!res.ok) {
-    return { success: false, error: "Unable to verify CAPTCHA right now." };
+  let outcome = null;
+  try {
+    outcome = await res.json();
+  } catch {
+    outcome = null;
   }
 
-  const outcome = await res.json();
-  if (!outcome.success) {
+  if (!res.ok) {
+    const codes = outcome && Array.isArray(outcome["error-codes"]) ? outcome["error-codes"] : [];
+    console.error("Turnstile siteverify HTTP error:", res.status, codes);
     return {
       success: false,
-      error: "CAPTCHA verification failed. Please retry.",
-      codes: outcome["error-codes"] || [],
+      error: codes.length
+        ? `CAPTCHA verification failed (${codes.join(", ")}).`
+        : `Unable to verify CAPTCHA right now (HTTP ${res.status}).`,
+      codes,
+    };
+  }
+
+  if (!outcome || !outcome.success) {
+    const codes = outcome && Array.isArray(outcome["error-codes"]) ? outcome["error-codes"] : [];
+    console.error("Turnstile verification rejected:", codes);
+    return {
+      success: false,
+      error: codes.length
+        ? `CAPTCHA verification failed (${codes.join(", ")}). Please retry.`
+        : "CAPTCHA verification failed. Please retry.",
+      codes,
     };
   }
 
