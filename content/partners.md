@@ -37,13 +37,13 @@ top: 0;
 left: 0;
 height: 100%;
 width: 4px;
-background: linear-gradient(180deg, var(--teal, #daa520), var(--coral, #ff7f50));
+background: linear-gradient(180deg, var(--teal, #14b8a6), var(--coral, #ff7f50));
 opacity: 0;
 transition: opacity 0.3s ease;
 }
 .partner-card:hover {
 transform: translateX(6px);
-border-color: rgba(218, 165, 32, 0.35);
+border-color: rgba(20, 184, 166, 0.4);
 box-shadow: 0 12px 30px rgba(0, 128, 128, 0.12);
 background: rgba(255, 255, 255, 0.04);
 }
@@ -103,9 +103,9 @@ font-size: 11px;
 font-weight: 700;
 text-transform: uppercase;
 letter-spacing: 0.06em;
-color: var(--teal, #daa520);
-background: rgba(218, 165, 32, 0.08);
-border: 1px solid rgba(218, 165, 32, 0.2);
+color: var(--teal, #14b8a6);
+background: rgba(20, 184, 166, 0.1);
+border: 1px solid rgba(20, 184, 166, 0.25);
 border-radius: 50px;
 line-height: 1;
 }
@@ -244,7 +244,7 @@ gap: 10px !important;
 <div class="partner-card">
 <div class="partner-top-section">
 <div class="partner-logo-box">
-<img class="partner-logo" src="/img/Google_for_Startups_logo.png" alt="Google Cloud for Startups Logo" />
+<img class="partner-logo" src="/img/Google_for_Startups_logo.png" alt="Google Cloud for Startups Logo" loading="lazy" decoding="async" />
 </div>
 <div class="partner-info">
 <div class="partner-header">
@@ -272,7 +272,7 @@ Explore GCP Ecosystem <span>→</span>
 <div class="partner-card">
 <div class="partner-top-section">
 <div class="partner-logo-box">
-<img class="partner-logo" src="/img/cloudflare.png" alt="Cloudflare Logo" />
+<img class="partner-logo" src="/img/cloudflare.png" alt="Cloudflare Logo" loading="lazy" decoding="async" />
 </div>
 <div class="partner-info">
 <div class="partner-header">
@@ -300,7 +300,7 @@ Learn about Edge Security <span>→</span>
 <div class="partner-card">
 <div class="partner-top-section">
 <div class="partner-logo-box">
-<img class="partner-logo" src="/img/dandb.png" alt="Dun & Bradstreet Logo" />
+<img class="partner-logo" src="/img/dandb.png" alt="Dun & Bradstreet Logo" loading="lazy" decoding="async" />
 </div>
 <div class="partner-info">
 <div class="partner-header">
@@ -332,7 +332,7 @@ Verify B2B Registry <span>→</span>
 <div class="partner-card">
 <div class="partner-top-section">
 <div class="partner-logo-box">
-<img class="partner-logo" src="/img/yoganistha.png" alt="Yognishtha Logo" style="border-radius: 8px;" />
+<img class="partner-logo" src="/img/yoganistha.png" alt="Yognishtha Logo" loading="lazy" decoding="async" style="border-radius: 8px;" />
 </div>
 <div class="partner-info">
 <div class="partner-header">
@@ -346,9 +346,9 @@ We architected a premium digital portal with zero-cost hosting to scale their we
 </div>
 <div class="partner-bottom-section">
 <ul class="partner-features">
-<li>Custom static engine integration</li>
-<li>Automated free-tier GCP pipeline</li>
-<li>Scalability with $0 hosting cost</li>
+<li>Zero-ops static &amp; serverless pipeline</li>
+<li>Automated GCP Cloud Run CI/CD</li>
+<li>Sub-second edge delivery &amp; lean compute</li>
 </ul>
 <a class="partner-action-link" href="https://yognishtha.in/" target="_blank">
 Visit Yognishtha Platform <span>→</span>

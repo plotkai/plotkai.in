@@ -392,20 +392,20 @@ description: "The Product Tech Partner for Ambitious Startups"
 
       .card-gold .process-flow-num {
         color: var(--teal);
-        border: 1px solid rgba(218, 165, 32, 0.2);
-        background: rgba(218, 165, 32, 0.05);
+        border: 1px solid rgba(20, 184, 166, 0.25);
+        background: rgba(20, 184, 166, 0.08);
       }
 
       .card-gold:hover {
-        border-color: rgba(218, 165, 32, 0.35);
-        box-shadow: 0 10px 30px rgba(218, 165, 32, 0.08);
+        border-color: rgba(20, 184, 166, 0.4);
+        box-shadow: 0 10px 30px rgba(20, 184, 166, 0.1);
       }
 
       .card-gold:hover .process-flow-num {
         background: var(--teal);
         color: var(--dark-surface);
         border-color: var(--teal);
-        box-shadow: 0 0 15px rgba(218, 165, 32, 0.4);
+        box-shadow: 0 0 15px rgba(20, 184, 166, 0.4);
       }
 
       .card-coral .process-flow-num {

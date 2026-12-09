@@ -53,14 +53,21 @@
         {{- $card_tags = $card_tags | append (lower .) -}}
       {{- end -}}
     {{- end -}}
-    <a href="{{ .RelPermalink }}" class="blog-card reveal transition-all duration-500" id="post-{{ .File.UniqueID }}" data-tags="{{ delimit $card_tags "," }}">
-      <div class="meta">
-        <span>{{ .Date.Format "Jan 2, 2006" }}</span>
-        {{ with .Params.category }}<span>{{ . }}</span>{{ end }}
-        {{ with .Params.readTime }}<span>{{ . }}</span>{{ end }}
+    <a href="{{ .RelPermalink }}" class="blog-card reveal transition-all duration-500 flex flex-col sm:flex-row gap-5 items-start" id="post-{{ .File.UniqueID }}" data-tags="{{ delimit $card_tags "," }}">
+      {{ if .Params.featuredImage }}
+      <div class="w-full sm:w-40 h-28 rounded-xl overflow-hidden bg-black/30 border border-white/10 flex-shrink-0">
+        {{ partial "opt-img.html" (dict "src" .Params.featuredImage "alt" .Title "width" 400 "loading" "lazy" "class" "w-full h-full object-cover") }}
       </div>
-      <h2>{{ .Title }}</h2>
-      <p>{{ .Params.excerpt }}</p>
+      {{ end }}
+      <div class="flex-1 min-w-0">
+        <div class="meta">
+          <span>{{ .Date.Format "Jan 2, 2006" }}</span>
+          {{ with .Params.category }}<span>{{ . }}</span>{{ end }}
+          {{ with .Params.readTime }}<span>{{ . }}</span>{{ end }}
+        </div>
+        <h2>{{ .Title }}</h2>
+        <p>{{ .Params.excerpt }}</p>
+      </div>
     </a>
     {{ end }}
 

@@ -1,15 +1,14 @@
 {{ define "bodyclass" }}inner-page{{ end }}
 {{ define "main" }}
-<div class="blog-list-page">
-  <div class="reveal" style="margin-bottom:12px;">
-    <span class="badge">{{ .Params.badge | default "Information" }}</span>
+<div class="max-w-7xl mx-auto px-6 py-16">
+  <div class="reveal mb-3">
+    <span class="badge">{{ .Params.badge | default "Case Studies" }}</span>
   </div>
-  <h1 class="reveal"
-    style="font-size:clamp(32px,5vw,54px);font-weight:900;line-height:1.1;margin:16px 0 8px;font-family:'Space Grotesk',sans-serif;background:linear-gradient(135deg,#fff 0%,rgba(255,255,255,0.7) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">
+  <h1 class="reveal text-4xl md:text-5xl lg:text-6xl font-black font-space tracking-tight mb-4 bg-gradient-to-r from-white via-white to-white/70 bg-clip-text text-transparent">
     {{ .Title }}
   </h1>
   <div class="divider reveal"></div>
-  <p class="reveal" style="font-size:18px;color:rgba(255,255,255,0.55);margin-bottom:24px;line-height:1.6;">
+  <p class="reveal text-lg md:text-xl text-white/60 mb-8 max-w-3xl leading-relaxed">
     {{ .Params.excerpt }}
   </p>
 
@@ -34,7 +33,7 @@
     <div class="tags-container overflow-hidden" id="tags-filter-container">
       <div class="flex flex-wrap gap-2.5 pt-1 pb-3">
         {{- range $unique_tags -}}
-        <button type="button" 
+        <button type="button"
           class="tag-filter-btn px-4 py-1.5 rounded-full text-xs font-semibold border border-white/10 bg-white/5 text-white/60 hover:border-brand-teal/50 hover:text-brand-teal transition-all duration-300 cursor-pointer focus:outline-none"
           data-tag="{{ . }}">
           #{{ . }}
@@ -46,30 +45,45 @@
   {{- end -}}
 
   <div class="relative min-h-[200px]">
-    {{ range .Pages }}
-    {{- $card_tags := slice -}}
-    {{- with .Params.tags -}}
-      {{- range . -}}
-        {{- $card_tags = $card_tags | append (lower .) -}}
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      {{ range .Pages }}
+      {{- $card_tags := slice -}}
+      {{- with .Params.tags -}}
+        {{- range . -}}
+          {{- $card_tags = $card_tags | append (lower .) -}}
+        {{- end -}}
       {{- end -}}
-    {{- end -}}
-    <a href="{{ .RelPermalink }}" class="blog-card reveal transition-all duration-500 flex flex-col sm:flex-row gap-5 items-start" id="post-{{ .File.UniqueID }}" data-tags="{{ delimit $card_tags "," }}">
-      {{ if .Params.featuredImage }}
-      <div class="w-full sm:w-40 h-28 rounded-xl overflow-hidden bg-black/30 border border-white/10 flex-shrink-0">
-        {{ partial "opt-img.html" (dict "src" .Params.featuredImage "alt" .Title "width" 400 "loading" "lazy" "class" "w-full h-full object-cover") }}
-      </div>
-      {{ end }}
-      <div class="flex-1 min-w-0">
-        <div class="meta">
-          <span>{{ .Date.Format "Jan 2, 2006" }}</span>
-          {{ with .Params.category }}<span>{{ . }}</span>{{ end }}
-          {{ with .Params.readTime }}<span>{{ . }}</span>{{ end }}
+      <a href="{{ .RelPermalink }}"
+        class="case-study-card reveal flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] group transition-all duration-300 hover:border-brand-teal/50 hover:-translate-y-1.5 hover:shadow-2xl hover:shadow-brand-teal/10 no-underline"
+        id="post-{{ .File.UniqueID }}" data-tags="{{ delimit $card_tags "," }}">
+        <div class="relative aspect-[16/9] w-full overflow-hidden bg-[#0a1c20] border-b border-white/10">
+          {{ if .Params.featuredImage }}
+            {{ partial "opt-img.html" (dict "src" .Params.featuredImage "alt" .Title "width" 900 "loading" "lazy" "class" "w-full h-full object-cover transition-transform duration-500 group-hover:scale-105") }}
+          {{ else }}
+            <div class="w-full h-full flex items-center justify-center text-white/20 font-space font-bold text-lg">{{ .Title }}</div>
+          {{ end }}
+          <div class="absolute inset-0 bg-gradient-to-t from-[#091517]/75 via-transparent to-transparent"></div>
+          <div class="absolute top-3 left-3 flex gap-2">
+            {{ with .Params.category }}
+            <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-md border border-white/15 text-teal-300">{{ . }}</span>
+            {{ end }}
+            {{ with .Params.readTime }}
+            <span class="text-[10px] font-semibold px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-md border border-white/15 text-white/75">{{ . }}</span>
+            {{ end }}
+          </div>
         </div>
-        <h2>{{ .Title }}</h2>
-        <p>{{ .Params.excerpt }}</p>
-      </div>
-    </a>
-    {{ end }}
+        <div class="p-7 flex flex-col flex-1">
+          <div class="text-xs text-white/40 mb-2">{{ .Date.Format "Jan 2, 2006" }}</div>
+          <h2 class="text-2xl font-bold font-space text-white mb-2 group-hover:text-brand-coral transition-colors">{{ .Title }}</h2>
+          <p class="text-sm text-white/65 leading-relaxed mb-5 flex-1">{{ .Params.excerpt }}</p>
+          <div class="flex items-center justify-between pt-3 border-t border-white/5 text-xs font-semibold text-white/50 group-hover:text-white transition-colors">
+            <span>Read Architecture Case Study</span>
+            <span>→</span>
+          </div>
+        </div>
+      </a>
+      {{ end }}
+    </div>
 
     <div class="no-posts-found">
       <div class="flex flex-col items-center justify-center text-center">
@@ -77,7 +91,7 @@
           <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z" />
         </svg>
         <h3 class="text-lg font-bold text-white/90 mb-1">No matches found</h3>
-        <p class="text-sm text-white/50 max-w-xs">We couldn't find any articles matching all the selected tags. Try adjusting your filters.</p>
+        <p class="text-sm text-white/50 max-w-xs">We couldn't find any case studies matching all the selected tags. Try adjusting your filters.</p>
         <button type="button" id="clear-filters-btn" class="mt-4 px-4 py-2 text-xs font-semibold bg-brand-teal text-white rounded-full hover:bg-brand-teal/90 transition-all shadow-md shadow-brand-teal/20">
           Reset Filters
         </button>
@@ -92,16 +106,13 @@
     opacity: 0;
     transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.25s ease;
   }
-  
   .tags-container.expanded {
     max-height: 500px;
     opacity: 1;
   }
-
   #tags-toggle-chevron.rotate-180 {
     transform: rotate(180deg);
   }
-
   .tag-filter-btn {
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   }
@@ -112,28 +123,9 @@
     box-shadow: 0 4px 15px rgba(0, 128, 128, 0.35);
     transform: translateY(-1px) scale(1.05);
   }
-  
-  .blog-card {
-    transition: opacity 0.4s ease, transform 0.4s ease, max-height 0.4s ease, margin 0.4s ease, padding 0.4s ease, border-color 0.3s ease;
-    max-height: 600px;
-    transform-origin: top center;
+  .case-study-card.filtered-out {
+    display: none !important;
   }
-  
-  .blog-card.filtered-out {
-    opacity: 0;
-    transform: scale(0.95) translateY(10px);
-    max-height: 0 !important;
-    margin-top: 0 !important;
-    margin-bottom: 0 !important;
-    padding-top: 0 !important;
-    padding-bottom: 0 !important;
-    border-top: 0 !important;
-    border-bottom: 0 !important;
-    overflow: hidden;
-    pointer-events: none;
-    visibility: hidden;
-  }
-  
   .no-posts-found {
     display: none;
     border: 1px dashed rgba(255, 255, 255, 0.1);
@@ -141,7 +133,6 @@
     border-radius: 16px;
     padding: 48px 24px;
     margin-top: 20px;
-    animation: fadeIn 0.4s ease forwards;
   }
 </style>
 
@@ -154,45 +145,28 @@
     if (tagsToggleBtn && tagsContainer) {
       tagsToggleBtn.addEventListener('click', () => {
         const isExpanded = tagsContainer.classList.contains('expanded');
-        if (isExpanded) {
-          tagsContainer.classList.remove('expanded');
-          tagsChevron.classList.remove('rotate-180');
-        } else {
-          tagsContainer.classList.add('expanded');
-          tagsChevron.classList.add('rotate-180');
-        }
+        tagsContainer.classList.toggle('expanded', !isExpanded);
+        tagsChevron.classList.toggle('rotate-180', !isExpanded);
       });
     }
 
     const filterButtons = document.querySelectorAll('.tag-filter-btn');
-    const blogCards = document.querySelectorAll('.blog-card');
+    const cards = document.querySelectorAll('.case-study-card');
     const emptyState = document.querySelector('.no-posts-found');
     const clearBtn = document.getElementById('clear-filters-btn');
     const activeTags = new Set();
 
     function updateFilters() {
       let visibleCount = 0;
-
-      blogCards.forEach(card => {
+      cards.forEach(card => {
         const cardTagsStr = card.getAttribute('data-tags') || '';
         const cardTags = cardTagsStr ? cardTagsStr.split(',') : [];
-
-        // AND Filtering: must contain every selected tag
         const isMatch = Array.from(activeTags).every(tag => cardTags.includes(tag));
-
-        if (isMatch) {
-          card.classList.remove('filtered-out');
-          visibleCount++;
-        } else {
-          card.classList.add('filtered-out');
-        }
+        card.classList.toggle('filtered-out', !isMatch);
+        if (isMatch) visibleCount++;
       });
-
-      // Toggle Empty State
-      if (visibleCount === 0 && activeTags.size > 0) {
-        emptyState.style.display = 'block';
-      } else {
-        emptyState.style.display = 'none';
+      if (emptyState) {
+        emptyState.style.display = (visibleCount === 0 && activeTags.size > 0) ? 'block' : 'none';
       }
     }
 
