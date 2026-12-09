@@ -779,7 +779,7 @@ document.addEventListener("DOMContentLoaded", () => {
               <span id="submit-btn-text">Build My Growth Roadmap</span>
               <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
             </button>
-            <a href="/contact/#schedule" style="font-size:13px;color:rgba(255,255,255,0.55);text-decoration:underline;">Or schedule a free consultation directly</a>
+            <a href="/contact/" style="font-size:13px;color:rgba(255,255,255,0.55);text-decoration:underline;">Or contact us directly</a>
           </div>
         </form>
       </div>
@@ -812,7 +812,7 @@ document.addEventListener("DOMContentLoaded", () => {
           Thanks, <strong style="color:#fff;">${nameVal}</strong>! Your configuration for <strong style="color:var(--coral);">${offeringTitle}</strong> has been logged with our engineering team. Expect a tailored architecture &amp; delivery roadmap in your inbox within 24 hours.
         </p>
         <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
-          <a href="/contact/#schedule" class="btn-secondary">Schedule a Free Consultation</a>
+          <a href="/contact/" class="btn-secondary">Schedule a Free Consultation</a>
           <button type="button" id="restart-wizard-btn" class="btn-outline">Start Another Roadmap</button>
         </div>
       </div>
@@ -875,7 +875,7 @@ document.addEventListener("DOMContentLoaded", () => {
       let body = `Name: ${nameVal}\nEmail: ${emailVal}\nCompany: ${companyVal || "N/A"}\nPhone: ${phoneVal || "N/A"}\nSolution: ${offering.title}\n\n`;
       answersList.forEach((a, i) => { body += `${i + 1}. ${a.question}\n   ${a.answer}\n`; });
       if (noteVal) body += `\nNotes: ${noteVal}\n`;
-      window.location.href = `mailto:support@plotkaiinteractive.zohodesk.in?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = `mailto:contact@plotkai.in?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
       return;
     }
 

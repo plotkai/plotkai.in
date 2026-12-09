@@ -79,10 +79,10 @@
     </div>
     <h3 class="text-2xl font-bold text-white mb-2">Inquiry Received</h3>
     <p class="text-sm text-white/70 max-w-md mx-auto mb-6">
-      Thanks! Your message has been logged with our engineering desk (<span class="text-white">support@plotkaiinteractive.zohodesk.in</span>). We will reply to your email shortly.
+      Thanks! Your message has been logged with our engineering team. We will reply to your email shortly.
     </p>
     <div class="flex flex-wrap gap-3 justify-center">
-      <a href="#schedule" class="btn-secondary">Schedule a Free Consultation</a>
+      <a href="/start-project/" class="btn-primary">Build a Growth Roadmap</a>
       <button type="button" id="contact-reset-btn" class="btn-outline">Send Another Message</button>
     </div>
   </div>
@@ -215,7 +215,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     if (!workerUrl) {
-      window.location.href = "mailto:support@plotkaiinteractive.zohodesk.in?subject=" +
+      window.location.href = "mailto:contact@plotkai.in?subject=" +
         encodeURIComponent("[Contact Form] " + subject + " - " + name) +
         "&body=" + encodeURIComponent("Name: " + name + "\nEmail: " + email + "\nCompany: " + company + "\nPhone: " + phone + "\n\n" + message);
       return;

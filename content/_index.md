@@ -43,7 +43,7 @@ description: "The Product Tech Partner for Ambitious Startups"
           <path d="M5 12h14M12 5l7 7-7 7" />
         </svg>
       </a>
-      <a href="/contact/#schedule" class="btn-outline" id="hero-cta-secondary">
+      <a href="/contact/" class="btn-outline" id="hero-cta-secondary">
         Schedule a Free Consultation
       </a>
     </div>
@@ -523,7 +523,7 @@ description: "The Product Tech Partner for Ambitious Startups"
             <path d="M5 12h14M12 5l7 7-7 7" />
           </svg>
         </a>
-        <a href="/contact/#schedule" class="btn-outline" id="cta-consultation">Schedule a Free Consultation</a>
+        <a href="/contact/" class="btn-outline" id="cta-consultation">Schedule a Free Consultation</a>
       </div>
     </div>
   </div>

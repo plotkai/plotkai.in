@@ -9,10 +9,6 @@ Tell us what you are building — whether it is a greenfield MVP, an AI-integrat
 
 {{< contact_form >}}
 
-<h2 id="schedule">Schedule a Free Consultation</h2>
-<p>Prefer a live technical discovery call? Pick a slot directly on our calendar below.</p>
-<iframe src="https://calendar.zoho.in/eventreqForm/zz0802123007425a6b041703bdfd7206149f4079a5fa5c0db027667ad2f3d6d4c19eec9120d303b52cc8df807e51b44f039ac4c3f4?theme=7&l=en&tz=Asia/Kolkata" title="Schedule appointment for contact" loading="lazy" frameBorder="0" scrolling="no" marginWidth="0" marginHeight="0" height="380px" width="100%" allowTransparency="true"></iframe>
-
 <h2>Direct Channels</h2>
 <p>Reach us directly at <a href="mailto:contact@plotkai.in">contact@plotkai.in</a> or connect instantly:</p>
 
