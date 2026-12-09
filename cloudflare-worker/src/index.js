@@ -431,6 +431,8 @@ export default {
       return jsonResponse({ ok: false, error: captchaResult.error }, 400, corsHeaders);
     }
 
+    const ticket = formatTicketEmail(payload, request);
+
     if (source === "consultation" && consultData) {
       try {
         await bookZohoConsultation(env, consultData);
@@ -446,6 +448,16 @@ export default {
         );
       }
 
+      try {
+        if (env.SEND_EMAIL) {
+          await sendViaEmailBinding(env, ticket);
+        } else if (env.RESEND_API_KEY) {
+          await sendViaResend(env, ticket);
+        }
+      } catch (mailErr) {
+        console.warn("Consultation booked on calendar, Zoho Desk ticket email failed:", mailErr);
+      }
+
       return jsonResponse(
         {
           ok: true,
@@ -455,8 +467,6 @@ export default {
         corsHeaders
       );
     }
-
-    const ticket = formatTicketEmail(payload, request);
 
     try {
       if (env.SEND_EMAIL) {
