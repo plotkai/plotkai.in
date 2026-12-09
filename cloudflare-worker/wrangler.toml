@@ -1,4 +1,5 @@
 name = "plotkai-contact-worker"
+account_id = "d8cd5c1dc25292f14e1d9fac00b7f941"
 main = "src/index.js"
 compatibility_date = "2025-05-01"
 compatibility_flags = ["nodejs_compat"]

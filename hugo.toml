@@ -8,7 +8,7 @@ enableGitInfo = true
   description = "The Product Tech Partner for Ambitious Startups"
   author = "Plotkai Interactive"
   # Set these after deploying cloudflare-worker/ and creating your Turnstile widget
-  contactWorkerUrl = "https://plotkai-contact-worker.plotkai.workers.dev"
+  contactWorkerUrl = "https://plotkai-contact-worker.dev-utkarsh.workers.dev"
   turnstileSiteKey = "0x4AAAAAAGmRFOwX4jASvJ47"
 
 [markup.goldmark.renderer]
