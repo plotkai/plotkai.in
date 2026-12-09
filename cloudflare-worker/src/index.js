@@ -5,7 +5,7 @@ const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const DATE_MMDDYYYY_REGEX = /^(0[1-9]|1[0-2])\/(0[1-9]|[12]\d|3[01])\/\d{4}$/;
 const TIME_HHMM_REGEX = /^([01]\d|2[0-3]):[0-5]\d$/;
 const DEFAULT_ZOHO_EVENTREQ_URL =
-  "https://calendar.zoho.in/eventreq/0802124a2f191fa16a72d46f01c5335100002264179c5941867253793738ebd1b5fd35c5ec7773cf07bca2beb1ff21a4dc05d4ed3ac80488f7eaacb1d57a905b597d06ad9ef0319e77c54814ba4f";
+  "https://calendar.zoho.in/eventreq/0802124a4d503aad6b9125b34ff20a6e00009ed568987363a0924a8343726780c98f9e5abac0b469c9202546078d665147e1fd99317e2cdab6f69901e24fee2b36c9e2e68f2b15d2f9d9aed181bc";
 
 function sanitizeHeader(value, maxLen = 180) {
   return String(value || "")
@@ -431,8 +431,6 @@ export default {
       return jsonResponse({ ok: false, error: captchaResult.error }, 400, corsHeaders);
     }
 
-    const ticket = formatTicketEmail(payload, request);
-
     if (source === "consultation" && consultData) {
       try {
         await bookZohoConsultation(env, consultData);
@@ -448,17 +446,6 @@ export default {
         );
       }
 
-      // Also notify Zoho Desk best-effort so the team has a ticket record
-      try {
-        if (env.SEND_EMAIL) {
-          await sendViaEmailBinding(env, ticket);
-        } else if (env.RESEND_API_KEY) {
-          await sendViaResend(env, ticket);
-        }
-      } catch (mailErr) {
-        console.warn("Consultation booked on calendar, email ticket copy failed:", mailErr);
-      }
-
       return jsonResponse(
         {
           ok: true,
@@ -468,6 +455,8 @@ export default {
         corsHeaders
       );
     }
+
+    const ticket = formatTicketEmail(payload, request);
 
     try {
       if (env.SEND_EMAIL) {
