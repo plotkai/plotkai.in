@@ -117,18 +117,47 @@
 &lt;!-- ==================== 8 SECURITY PILLARS GRID ==================== --&gt;
 &lt;div class="reveal reveal-delay-1"&gt;
  &lt;h2 class="text-2xl font-extrabold text-brand-teal mb-2 mt-8"&gt;Our Security Pillars &amp; Engineering Expertise&lt;/h2&gt;
- &lt;p class="text-sm text-white/60 mb-6"&gt;Explore the comprehensive defensive and offensive capabilities we design, deploy, and govern.&lt;/p&gt;</description></item><item><title>Storoxo.com: Quick Commerce, Ultra Lean Stack</title><link>https://plotkai.in/case-studies/storoxo-quick-commerce-under-1000/</link><pubDate>Fri, 12 Dec 2025 00:00:00 +0000</pubDate><guid>https://plotkai.in/case-studies/storoxo-quick-commerce-under-1000/</guid><description>&lt;p&gt;Storoxo.com is a next-gen quick commerce site — live, fast, and built to scale. The challenge: deliver a full-stack experience (user signup, email, payments, admin, and more) for under ₹1000/month.&lt;/p&gt;
-&lt;h2 id="byte-to-byte-optimization"&gt;Byte-to-Byte Optimization&lt;/h2&gt;
-&lt;p&gt;Every line of code was tuned for performance. No bloat, no waste — just pure, efficient delivery. We used non-volatile hosting, so the site stays up and fast, with zero downtime.&lt;/p&gt;
-&lt;h2 id="full-stack-fully-integrated"&gt;Full-Stack, Fully Integrated&lt;/h2&gt;
+ &lt;p class="text-sm text-white/60 mb-6"&gt;Explore the comprehensive defensive and offensive capabilities we design, deploy, and govern.&lt;/p&gt;</description></item><item><title>Storoxo: High-Speed Full-Stack Quick Commerce Engine</title><link>https://plotkai.in/case-studies/storoxo-quick-commerce-architecture/</link><pubDate>Fri, 12 Dec 2025 00:00:00 +0000</pubDate><guid>https://plotkai.in/case-studies/storoxo-quick-commerce-architecture/</guid><description>&lt;p&gt;Storoxo is a full-stack quick commerce platform engineered for high responsiveness, reliable checkout conversion, and minimal infrastructure overhead.&lt;/p&gt;
+&lt;h2 id="architecture--performance-engineering"&gt;Architecture &amp;amp; Performance Engineering&lt;/h2&gt;
+&lt;p&gt;Rather than stacking heavy monolithic plugins that slow down mobile shoppers and inflate cloud bills, every layer of the stack was tuned from first principles:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Razorpay payments built-in&lt;/li&gt;
-&lt;li&gt;User signup &amp;amp; email notifications&lt;/li&gt;
-&lt;li&gt;Admin dashboard, order management, and more&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Lean Runtime &amp;amp; Edge Caching:&lt;/strong&gt; Sub-second page loads with minimal payload overhead for mobile commerce traffic.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Resilient Hosting Topology:&lt;/strong&gt; Non-volatile, auto-recovering deployment architecture built for high availability with zero manual intervention.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;FinOps by Design:&lt;/strong&gt; Streamlined compute and database footprints so operational burn stays flat even as catalog and order volume grow.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;The result? A quick commerce engine that’s affordable, robust, and ready for scale. Storoxo proves you don’t need a big budget for big impact.&lt;/p&gt;</description></item><item><title>Yognishtha Trust: A Zero-Cost, Seamless Deployment Journey</title><link>https://plotkai.in/case-studies/yognishtha-trust-zero-cost-deployment/</link><pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate><guid>https://plotkai.in/case-studies/yognishtha-trust-zero-cost-deployment/</guid><description>&lt;p&gt;At Plotkai Interactive, we take pride in building scalable and cost-efficient digital foundations for organizations doing meaningful work. One such collaboration was with Yognishtha Trust — a non-profit initiative focused on holistic wellbeing and community upliftment. Their goal was simple: to have a clean, fast, and sustainable website that communicated their mission effectively without recurring infrastructure costs.&lt;/p&gt;
-&lt;h2 id="building-for-simplicity-and-impact"&gt;Building for Simplicity and Impact&lt;/h2&gt;
-&lt;p&gt;Instead of over-engineering the stack, we focused on efficiency. The site was designed with a minimal front-end, static content generation, and a fully automated CI/CD pipeline. Everything runs on Google Cloud’s free-tier infrastructure — meaning Yognishtha Trust pays &lt;strong&gt;zero ongoing cost&lt;/strong&gt; for hosting or maintenance.&lt;/p&gt;</description></item><item><title>Hello from Plotkai Interactive – Why We Started</title><link>https://plotkai.in/blog/hello-from-plotkai-interactive-why-we-started/</link><pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate><guid>https://plotkai.in/blog/hello-from-plotkai-interactive-why-we-started/</guid><description>&lt;p&gt;Hello and welcome to Plotkai Interactive. We’re a creative digital agency based in Lucknow, India, specializing in web development, branding, and digital marketing. Our mission? To blend creativity with technology and build standout digital experiences that drive real business growth.&lt;/p&gt;
+&lt;h2 id="end-to-end-commerce-capabilities"&gt;End-to-End Commerce Capabilities&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Seamless &lt;strong&gt;Razorpay&lt;/strong&gt; online payment integration and webhook verification&lt;/li&gt;
+&lt;li&gt;Customer onboarding, authentication, and automated transactional email workflows&lt;/li&gt;
+&lt;li&gt;Real-time admin dashboard for catalog, inventory, and order fulfillment&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Storoxo demonstrates how thoughtful system architecture delivers enterprise reliability and rapid checkout performance without bloated cloud infrastructure.&lt;/p&gt;</description></item><item><title>Yognishtha Trust: Automated Cloud Run &amp; GitOps Deployment</title><link>https://plotkai.in/case-studies/yognishtha-trust-zero-cost-deployment/</link><pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate><guid>https://plotkai.in/case-studies/yognishtha-trust-zero-cost-deployment/</guid><description>&lt;p&gt;Yognishtha Trust needed a fast, resilient digital platform to serve their growing wellness community—with zero ongoing ops burden for their team.&lt;/p&gt;
+&lt;h2 id="automated-cicd-pipeline-on-google-cloud-run"&gt;Automated CI/CD Pipeline on Google Cloud Run&lt;/h2&gt;
+&lt;p&gt;Instead of over-engineering a fragile server setup, we paired static-first performance with a fully automated GitOps workflow on &lt;strong&gt;Google Cloud Run&lt;/strong&gt;:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Zero-Touch Deployments:&lt;/strong&gt; Every push to &lt;code&gt;main&lt;/code&gt; triggers automated validation, container build, and zero-downtime rollout via GitHub Actions.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Serverless Auto-Scaling:&lt;/strong&gt; Traffic spikes scale cleanly on Cloud Run while idle compute scales down to near-zero burn.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Single-Iteration Delivery:&lt;/strong&gt; Clear architectural scoping took the platform from concept to production in one sprint cycle.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-yaml" data-lang="yaml"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;# GitHub Actions Workflow for Cloud Run Deployment&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f92672"&gt;name&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;Deploy to Cloud Run&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f92672"&gt;on&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;push&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;branches&lt;/span&gt;: [&lt;span style="color:#ae81ff"&gt;main]&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f92672"&gt;jobs&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;deploy&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;runs-on&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;ubuntu-latest&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;steps&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; - &lt;span style="color:#f92672"&gt;name&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;Checkout&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;uses&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;actions/checkout@v4&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; - &lt;span style="color:#f92672"&gt;name&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;Set up gcloud&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;uses&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;google-github-actions/setup-gcloud@v2&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;with&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;project_id&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;${{ secrets.GCP_PROJECT_ID }}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;service_account_key&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;${{ secrets.GCP_SA_KEY }}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; - &lt;span style="color:#f92672"&gt;name&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;Deploy&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#f92672"&gt;run&lt;/span&gt;: &lt;span style="color:#ae81ff"&gt;gcloud run deploy yognishtha --source .&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;The result is a fast, maintainable production platform that stays reliable without manual server babysitting or bloated monthly infrastructure bills.&lt;/p&gt;</description></item><item><title>Hello from Plotkai Interactive – Why We Started</title><link>https://plotkai.in/blog/hello-from-plotkai-interactive-why-we-started/</link><pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate><guid>https://plotkai.in/blog/hello-from-plotkai-interactive-why-we-started/</guid><description>&lt;p&gt;Hello and welcome to Plotkai Interactive. We’re a creative digital agency based in Lucknow, India, specializing in web development, branding, and digital marketing. Our mission? To blend creativity with technology and build standout digital experiences that drive real business growth.&lt;/p&gt;
 &lt;p&gt;We started Plotkai because we believe that great ideas deserve more than just ‘good enough’ execution. Too many tools complicate what should be simple — turning ideas into digital experiences should be clear, empowering, and human-centred.&lt;/p&gt;</description></item><item><title>FinOps 101 - Saving Databricks Cost</title><link>https://plotkai.in/blog/finops-101-databricks-cost/</link><pubDate>Tue, 06 May 2025 00:00:00 +0000</pubDate><guid>https://plotkai.in/blog/finops-101-databricks-cost/</guid><description>&lt;h2 id="finops-for-data-engineers-stop-wasting-money-by-using-databricks-smarter"&gt;FinOps for Data Engineers: Stop Wasting Money by Using Databricks Smarter&lt;/h2&gt;
 &lt;p&gt;Databricks has revolutionized how data teams handle big data, machine learning, and analytics by offering a unified cloud platform with powerful distributed computing. But here’s the tough truth:&lt;/p&gt;
 &lt;p&gt;Many companies are burning cloud money unnecessarily because developers are using Databricks notebooks as an all-in-one development environment — even for tasks that don’t need cluster power.&lt;/p&gt;
@@ -1049,7 +1078,23 @@ gap: 10px !important;
 &lt;p class="partner-description"&gt;
 We deploy secure, scalable architectures leveraging enterprise-grade Google Cloud infrastructure.
 &lt;/p&gt;</description></item><item><title>Privacy Policy</title><link>https://plotkai.in/privacy/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://plotkai.in/privacy/</guid><description>&lt;p&gt;Thank you for choosing to be part of our community at &lt;strong&gt;Plotkai Interactive&lt;/strong&gt; (&amp;ldquo;Plotkai&amp;rdquo;, &amp;ldquo;Company&amp;rdquo;, &amp;ldquo;we&amp;rdquo;, &amp;ldquo;us&amp;rdquo;, or &amp;ldquo;our&amp;rdquo;). We’re committed to respecting your privacy and protecting your personal information. If you have any questions or concerns about this policy or our data practices, please contact us at &lt;a href="mailto:contact@plotkai.in"&gt;&lt;a href="mailto:contact@plotkai.in"&gt;contact@plotkai.in&lt;/a&gt;&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;When you visit our websites or use our products and services, you trust us with your information — and we take that responsibility seriously. This Privacy Policy explains what data we collect, how we use it, and the rights you have in relation to it. Please read it carefully. If you do not agree with any part of this policy, please discontinue using our Sites or services.&lt;/p&gt;</description></item><item><title>Start Building Your Project</title><link>https://plotkai.in/start-project/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://plotkai.in/start-project/</guid><description>&lt;div id="offerings-data" style="display: none;"&gt;
+&lt;p&gt;When you visit our websites or use our products and services, you trust us with your information — and we take that responsibility seriously. This Privacy Policy explains what data we collect, how we use it, and the rights you have in relation to it. Please read it carefully. If you do not agree with any part of this policy, please discontinue using our Sites or services.&lt;/p&gt;</description></item><item><title>Schedule a Free Consultation</title><link>https://plotkai.in/free-consultation/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://plotkai.in/free-consultation/</guid><description>&lt;p&gt;Book a focused 30-minute session with our engineering leadership to review your product architecture, MVP roadmap, AI integration strategy, or cloud costs.&lt;/p&gt;
+&lt;div class="consultation-shell" id="consultation-wrapper"
+ data-worker-url="https://plotkai-contact-worker.dev-utkarsh.workers.dev"
+ data-turnstile-sitekey="0x4AAAAAAGmRFOwX4jASvJ47"&gt;
+
+ &lt;div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6"&gt;
+ &lt;div class="consult-highlight"&gt;
+ &lt;div class="consult-badge"&gt;01 · Architecture&lt;/div&gt;
+ &lt;p&gt;Sanity-check your stack, database, and scaling bottlenecks before writing code.&lt;/p&gt;
+ &lt;/div&gt;
+ &lt;div class="consult-highlight"&gt;
+ &lt;div class="consult-badge"&gt;02 · Roadmap &amp;amp; Scope&lt;/div&gt;
+ &lt;p&gt;Define a realistic MVP milestone plan to ship in weeks, not months.&lt;/p&gt;
+ &lt;/div&gt;
+ &lt;div class="consult-highlight"&gt;
+ &lt;div class="consult-badge"&gt;03 · AI &amp;amp; FinOps&lt;/div&gt;
+ &lt;p&gt;Evaluate AI integration ROI and eliminate unnecessary cloud spend early.&lt;/p&gt;</description></item><item><title>Start Building Your Project</title><link>https://plotkai.in/start-project/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://plotkai.in/start-project/</guid><description>&lt;div id="offerings-data" style="display: none;"&gt;
  {
  "offerings": [
  {
@@ -1950,7 +1995,12 @@ document.addEventListener("DOMContentLoaded", () =&gt; {
  
  &lt;div class="relative w-full h-80 md:h-[380px] overflow-hidden bg-gradient-to-br from-brand-dark to-black flex items-center justify-center border-b border-white/5"&gt;
  
- &lt;img src="https://plotkai.in/img/team/utkarsh_11_hu_f46b43000b9fc304.webp" alt="Utkarsh Chaudhary" width="800" height="1000" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 z-10"loading="lazy" decoding="async" onerror="this.style.display=&amp;#39;none&amp;#39;;"&gt;
+ &lt;img src="https://plotkai.in/img/team/utkarsh_11_hu_f46b43000b9fc304.webp" alt="Utkarsh Chaudhary" width="800" height="1000" class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105 z-10"loading="lazy" decoding="async" onerror="this.style.display=&amp;#39;none&amp;#39;;"&gt;
+ 
+ 
+ &lt;span class="absolute top-3 left-3 z-20 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-black/60 backdrop-blur-md border border-white/15 text-brand-coral"&gt;
+ Leadership
+ &lt;/span&gt;
  
  
  
@@ -1969,8 +2019,9 @@ document.addEventListener("DOMContentLoaded", () =&gt; {
  &lt;/div&gt;
 
  
- &lt;div class="px-5 pb-5 pt-2.5"&gt;
+ &lt;div class="px-6 pb-6 pt-4 flex flex-col flex-1 justify-between"&gt;
+ &lt;div&gt;
  
- &lt;div class="mb-2"&gt;
+ &lt;div class="mb-3"&gt;
  &lt;h3 class="text-2xl font-bold font-space text-white transition-colors duration-300 group-hover:text-white/90"&gt;Utkarsh Chaudhary&lt;/h3&gt;
  &lt;p class="text-xs font-semibold mt-0.5 text-brand-coral"&gt;Founder &amp;amp; Head of Engineering&lt;/p&gt;</description></item></channel></rss>
