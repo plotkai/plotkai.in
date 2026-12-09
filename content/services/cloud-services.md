@@ -346,7 +346,7 @@ readTime: "4 min read"
       Is your startup facing performance lag, ballooning storage bills, or complex deployment cycles? Let our cloud-certified platform architects perform a comprehensive <strong>Free Cloud Audit</strong> on your active architecture.
     </p>   
     <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
-      <a href="/contact/" class="btn-outline" id="cloud-cta-secondary">
+      <a href="/free-consultation/" class="btn-outline" id="cloud-cta-secondary">
         Schedule a Free Consultation
       </a>
     </div>

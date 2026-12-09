@@ -346,7 +346,7 @@ readTime: "4 min read"
       Is your startup facing soaring API costs, uncalibrated model outputs, raw data bottlenecks, or fragile prompt security? Let our team of certified MLOps and GenAI platform architects perform a comprehensive <strong>Free AI & Data Architecture Audit</strong>.
     </p>   
     <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
-      <a href="/contact/" class="btn-outline" id="ai-cta-secondary">
+      <a href="/free-consultation/" class="btn-outline" id="ai-cta-secondary">
         Schedule a Free Consultation
       </a>
     </div>

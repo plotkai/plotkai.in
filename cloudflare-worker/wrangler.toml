@@ -17,6 +17,7 @@ TO_EMAIL = "support@plotkaiinteractive.zohodesk.in"
 FROM_EMAIL = "noreply@mail.plotkai.in"
 FROM_NAME = "Plotkai Website"
 ALLOWED_ORIGINS = "https://plotkai.in,https://www.plotkai.in,http://localhost:1313,http://127.0.0.1:1313"
+ZOHO_CALENDAR_EVENTREQ_URL = "https://calendar.zoho.in/eventreq/0802124a2f191fa16a72d46f01c5335100002264179c5941867253793738ebd1b5fd35c5ec7773cf07bca2beb1ff21a4dc05d4ed3ac80488f7eaacb1d57a905b597d06ad9ef0319e77c54814ba4f"
 
 # Required secret (set via `npx wrangler secret put TURNSTILE_SECRET_KEY` or Cloudflare Dashboard):
 #   TURNSTILE_SECRET_KEY

@@ -196,6 +196,13 @@ unsafe = true
   weight = 10
 
 [[menu.main]]
+  name = "Our People"
+  url = "/team/"
+  parent = "company"
+  pre = "users"
+  weight = 15
+
+[[menu.main]]
   name = "Our Methodology"
   url = "/our-methodology/"
   parent = "company"
@@ -221,6 +228,14 @@ unsafe = true
   name = "Contact Us"
   url = "/contact/"
   weight = 90
+
+# Child menu items under Contact Us
+[[menu.main]]
+  name = "Free Consultation"
+  url = "/free-consultation/"
+  parent = "contact"
+  pre = "calendar"
+  weight = 10
 
 # 2. Footer Menu: Services Group
 [[menu.footer_services]]

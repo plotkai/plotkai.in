@@ -346,7 +346,7 @@ readTime: "5 min read"
       Is your engineering team struggling with a slow monolith, manual release patterns, resource-heavy servers, or pre-modern web/mobile layouts? Let our modernization and container architects perform a comprehensive <strong>Free Architecture Audit</strong>.
     </p>   
     <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
-      <a href="/contact/" class="btn-outline" id="modernization-cta-secondary">
+      <a href="/free-consultation/" class="btn-outline" id="modernization-cta-secondary">
         Schedule a Free Consultation
       </a>
     </div>

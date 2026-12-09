@@ -77,7 +77,7 @@ Vealth.in is designed for private portfolio monitoring. Your data stays yours, w
       Are you building a privacy-first financial tool and need robust, secure architecture? Let our system design and cloud architects perform a comprehensive <strong>Free Infrastructure Audit</strong>.
     </p>   
     <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
-      <a href="/contact/" class="btn-outline" id="product-cta-secondary">
+      <a href="/free-consultation/" class="btn-outline" id="product-cta-secondary">
         Schedule a Free Consultation
       </a>
     </div>

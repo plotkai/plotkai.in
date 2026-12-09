@@ -23,3 +23,4 @@ Thumbs.db
 cloudflare-worker/.dev.vars
 cloudflare-worker/node_modules/
 cloudflare-worker/.wrangler/
+node_modules/.cache/

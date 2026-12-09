@@ -347,7 +347,7 @@ readTime: "5 min read"
       Is your engineering team struggling to design a fault-tolerant system, optimize SQL slow locks, deploy Flutter mobile/web apps, or handle sudden traffic load spikes? Let our system design and cloud architects perform a comprehensive <strong>Free System Design Audit</strong>.
     </p>   
     <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
-      <a href="/contact/" class="btn-outline" id="product-cta-secondary">
+      <a href="/free-consultation/" class="btn-outline" id="product-cta-secondary">
         Schedule a Free System Audit
       </a>
     </div>

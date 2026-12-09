@@ -347,7 +347,7 @@ readTime: "5 min read"
       Struggling with high MTTR, alert fatigue, blind spots in your service mesh, or disjointed quality gate dashboards? Let our telemetry and platform engineers evaluate your stack with a <strong>Free Telemetry Architecture Audit</strong>.
     </p>   
     <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
-      <a href="/contact/" class="btn-outline" id="observability-cta-secondary">
+      <a href="/free-consultation/" class="btn-outline" id="observability-cta-secondary">
         Schedule an Observability Audit
       </a>
     </div>

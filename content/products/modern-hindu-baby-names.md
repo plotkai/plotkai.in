@@ -25,4 +25,11 @@ Every aspect of the user interface was designed with simplicity and elegance in 
 * Detailed meanings and origins for every name
 * Favorites section to shortlist the best options
 
+<div style="margin: 28px 0;">
+  <a href="https://play.google.com/store/apps/details?id=com.plotkai.modernBabyNames" target="_blank" rel="noopener" class="btn-primary" style="color: #ffffff !important;">
+    Download on Google Play
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+  </a>
+</div>
+
 The result? A top-tier baby naming app that is lightweight, fast, and completely intuitive. It proves that thoughtful design makes all the difference.

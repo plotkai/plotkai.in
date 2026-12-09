@@ -1,0 +1,365 @@
+{{- $workerUrl := site.Params.contactWorkerUrl | default "" -}}
+{{- $turnstileKey := site.Params.turnstileSiteKey | default "" -}}
+
+<div class="consultation-shell" id="consultation-wrapper"
+  data-worker-url="{{ $workerUrl }}"
+  data-turnstile-sitekey="{{ $turnstileKey }}">
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+    <div class="consult-highlight">
+      <div class="consult-badge">01 · Architecture</div>
+      <p>Sanity-check your stack, database, and scaling bottlenecks before writing code.</p>
+    </div>
+    <div class="consult-highlight">
+      <div class="consult-badge">02 · Roadmap &amp; Scope</div>
+      <p>Define a realistic MVP milestone plan to ship in weeks, not months.</p>
+    </div>
+    <div class="consult-highlight">
+      <div class="consult-badge">03 · AI &amp; FinOps</div>
+      <p>Evaluate AI integration ROI and eliminate unnecessary cloud spend early.</p>
+    </div>
+  </div>
+
+  <div class="consult-form-card">
+    <form id="plotkai-consultation-form" class="space-y-4" novalidate>
+      <!-- Honeypot anti-spam field -->
+      <div style="position:absolute;left:-9999px;opacity:0;pointer-events:none;" aria-hidden="true">
+        <label for="consult-website">Website</label>
+        <input type="text" id="consult-website" name="website" tabindex="-1" autocomplete="off">
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+          <label class="cf-label" for="consult-name">Your Name *</label>
+          <input type="text" id="consult-name" name="name" class="cf-input" placeholder="e.g. Aarav Mehta" required>
+        </div>
+        <div>
+          <label class="cf-label" for="consult-email">Work Email *</label>
+          <input type="email" id="consult-email" name="email" class="cf-input" placeholder="e.g. aarav@startup.io" required>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+          <label class="cf-label" for="consult-company">Startup / Company</label>
+          <input type="text" id="consult-company" name="company" class="cf-input" placeholder="e.g. Acme Labs">
+        </div>
+        <div>
+          <label class="cf-label" for="consult-phone">Phone / WhatsApp</label>
+          <input type="tel" id="consult-phone" name="phone" class="cf-input" placeholder="e.g. +91 98765 43210">
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+          <label class="cf-label" for="consult-date">Preferred Date *</label>
+          <input type="date" id="consult-date" name="date" class="cf-input" required>
+        </div>
+        <div>
+          <label class="cf-label" for="consult-time">Preferred Time (IST · Asia/Kolkata) *</label>
+          <select id="consult-time" name="time" class="cf-input" required>
+            <option value="10:00">10:00 IST (10:00 AM)</option>
+            <option value="10:30">10:30 IST (10:30 AM)</option>
+            <option value="11:00">11:00 IST (11:00 AM)</option>
+            <option value="11:30">11:30 IST (11:30 AM)</option>
+            <option value="12:00">12:00 IST (12:00 PM)</option>
+            <option value="12:30">12:30 IST (12:30 PM)</option>
+            <option value="13:00" selected>13:00 IST (1:00 PM)</option>
+            <option value="14:00">14:00 IST (2:00 PM)</option>
+            <option value="14:30">14:30 IST (2:30 PM)</option>
+            <option value="15:00">15:00 IST (3:00 PM)</option>
+            <option value="15:30">15:30 IST (3:30 PM)</option>
+            <option value="16:00">16:00 IST (4:00 PM)</option>
+            <option value="16:30">16:30 IST (4:30 PM)</option>
+            <option value="17:00">17:00 IST (5:00 PM)</option>
+            <option value="17:30">17:30 IST (5:30 PM)</option>
+            <option value="18:00">18:00 IST (6:00 PM)</option>
+            <option value="18:30">18:30 IST (6:30 PM)</option>
+            <option value="19:00">19:00 IST (7:00 PM)</option>
+          </select>
+        </div>
+      </div>
+
+      <div>
+        <label class="cf-label" for="consult-reason">Reason for Appointment *</label>
+        <textarea id="consult-reason" name="reason" rows="3" class="cf-input" placeholder="e.g. Discussing MVP architecture, AI integration, or cloud cost optimization..." required></textarea>
+      </div>
+
+      {{- if $turnstileKey }}
+      <div class="pt-1">
+        <div id="consultation-turnstile"></div>
+      </div>
+      {{- end }}
+
+      <div id="consult-form-status" class="hidden rounded-xl p-3.5 text-sm font-medium"></div>
+
+      <div class="pt-2 flex flex-wrap items-center gap-4">
+        <button type="submit" id="consult-submit-btn" class="btn-primary">
+          <span id="consult-submit-label">Book Free Consultation</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
+        </button>
+        <span class="text-xs text-white/50">30-min engineering discovery call · Calendar request sent directly</span>
+      </div>
+    </form>
+
+    <div id="consult-form-success" class="hidden text-center py-8">
+      <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-emerald-500/15 border border-emerald-400/30 flex items-center justify-center text-emerald-400">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+      </div>
+      <h3 class="text-2xl font-bold text-white mb-2">Consultation Request Submitted</h3>
+      <p id="consult-success-summary" class="text-sm text-white/70 max-w-md mx-auto mb-6"></p>
+      <div class="flex flex-wrap gap-3 justify-center">
+        <a href="/start-project/" class="btn-primary">Build a Growth Roadmap</a>
+        <button type="button" id="consult-reset-btn" class="btn-outline">Schedule Another Slot</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+.consult-highlight {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 14px;
+  padding: 18px;
+}
+.consult-badge {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #008080;
+  margin-bottom: 6px;
+}
+.consult-highlight p {
+  font-size: 13.5px !important;
+  line-height: 1.55 !important;
+  color: rgba(255, 255, 255, 0.7) !important;
+  margin: 0 !important;
+}
+.consult-form-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 28px;
+}
+.cf-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.65);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 6px;
+}
+.cf-input {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  padding: 11px 14px;
+  color: #ffffff;
+  font-size: 14px;
+  font-family: inherit;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+  color-scheme: dark;
+}
+.cf-input option {
+  background: #0e262b;
+  color: #ffffff;
+}
+.cf-input::placeholder {
+  color: rgba(255, 255, 255, 0.3);
+}
+.cf-input:focus {
+  outline: none;
+  border-color: #008080;
+  background: rgba(255, 255, 255, 0.07);
+}
+</style>
+
+{{- if $turnstileKey }}
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+{{- end }}
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var wrapper = document.getElementById("consultation-wrapper");
+  var form = document.getElementById("plotkai-consultation-form");
+  var successBox = document.getElementById("consult-form-success");
+  var successSummary = document.getElementById("consult-success-summary");
+  var statusBox = document.getElementById("consult-form-status");
+  var submitBtn = document.getElementById("consult-submit-btn");
+  var submitLabel = document.getElementById("consult-submit-label");
+  var resetBtn = document.getElementById("consult-reset-btn");
+  var dateInput = document.getElementById("consult-date");
+  if (!wrapper || !form) return;
+
+  // Set min date to today and default to tomorrow
+  var today = new Date();
+  var yyyy = today.getFullYear();
+  var mm = String(today.getMonth() + 1).padStart(2, "0");
+  var dd = String(today.getDate()).padStart(2, "0");
+  var minIso = yyyy + "-" + mm + "-" + dd;
+  if (dateInput) {
+    dateInput.min = minIso;
+    var tomorrow = new Date(today.getTime() + 86400000);
+    dateInput.value =
+      tomorrow.getFullYear() + "-" +
+      String(tomorrow.getMonth() + 1).padStart(2, "0") + "-" +
+      String(tomorrow.getDate()).padStart(2, "0");
+  }
+
+  var workerUrl = wrapper.getAttribute("data-worker-url") || "";
+  var siteKey = wrapper.getAttribute("data-turnstile-sitekey") || "";
+  var turnstileToken = "";
+  var widgetId = null;
+
+  function showStatus(msg, isError) {
+    statusBox.textContent = msg;
+    statusBox.className = "rounded-xl p-3.5 text-sm font-medium " + (
+      isError
+        ? "bg-red-500/15 border border-red-400/30 text-red-200"
+        : "bg-emerald-500/15 border border-emerald-400/30 text-emerald-200"
+    );
+  }
+
+  function clearStatus() {
+    statusBox.className = "hidden";
+    statusBox.textContent = "";
+  }
+
+  function initTurnstile() {
+    if (!siteKey) return;
+    var el = document.getElementById("consultation-turnstile");
+    if (!el) return;
+    if (window.turnstile) {
+      widgetId = window.turnstile.render(el, {
+        sitekey: siteKey,
+        theme: "dark",
+        callback: function (token) { turnstileToken = token; },
+        "expired-callback": function () { turnstileToken = ""; },
+        "error-callback": function () { turnstileToken = ""; }
+      });
+    } else {
+      setTimeout(initTurnstile, 200);
+    }
+  }
+  initTurnstile();
+
+  form.addEventListener("submit", async function (e) {
+    e.preventDefault();
+    clearStatus();
+
+    var name = document.getElementById("consult-name").value.trim();
+    var email = document.getElementById("consult-email").value.trim();
+    var company = document.getElementById("consult-company").value.trim();
+    var phone = document.getElementById("consult-phone").value.trim();
+    var isoDate = dateInput ? dateInput.value : "";
+    var time = document.getElementById("consult-time").value;
+    var reason = document.getElementById("consult-reason").value.trim();
+    var website = document.getElementById("consult-website").value;
+
+    if (!name || name.length < 2) {
+      showStatus("Please enter your name.", true);
+      document.getElementById("consult-name").focus();
+      return;
+    }
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+      showStatus("Please enter a valid work email address.", true);
+      document.getElementById("consult-email").focus();
+      return;
+    }
+    if (!isoDate || !/^\d{4}-\d{2}-\d{2}$/.test(isoDate)) {
+      showStatus("Please choose a preferred date.", true);
+      if (dateInput) dateInput.focus();
+      return;
+    }
+    if (!reason || reason.length < 3) {
+      showStatus("Please share a brief reason for the appointment.", true);
+      document.getElementById("consult-reason").focus();
+      return;
+    }
+    if (siteKey && !turnstileToken) {
+      showStatus("Please complete the CAPTCHA verification above.", true);
+      return;
+    }
+
+    // Convert YYYY-MM-DD -> MM/dd/yyyy for Zoho Calendar eventreq API
+    var parts = isoDate.split("-");
+    var zohoDate = parts[1] + "/" + parts[2] + "/" + parts[0];
+
+    submitBtn.disabled = true;
+    submitBtn.style.opacity = "0.7";
+    submitLabel.textContent = "Scheduling...";
+
+    try {
+      var res = await fetch(workerUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          source: "consultation",
+          name: name,
+          email: email,
+          company: company,
+          phone: phone,
+          date: zohoDate,
+          time: time,
+          reason: reason,
+          website: website,
+          turnstileToken: turnstileToken,
+          pageUrl: window.location.href
+        })
+      });
+
+      var data = await res.json().catch(function () { return {}; });
+      if (!res.ok || !data.ok) {
+        throw new Error(data.error || "Unable to submit consultation request.");
+      }
+
+      if (successSummary) {
+        successSummary.textContent = "Your request for " + zohoDate + " at " + time + " IST has been logged on our calendar. We will send confirmation details to " + email + ".";
+      }
+      form.classList.add("hidden");
+      successBox.classList.remove("hidden");
+    } catch (err) {
+      showStatus(err.message || "Booking failed. Please try again or reach us at contact@plotkai.in.", true);
+      if (window.turnstile && widgetId !== null) {
+        window.turnstile.reset(widgetId);
+        turnstileToken = "";
+      }
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.style.opacity = "1";
+      submitLabel.textContent = "Book Free Consultation";
+    }
+  });
+
+  if (resetBtn) {
+    resetBtn.addEventListener("click", function () {
+      form.reset();
+      clearStatus();
+      successBox.classList.add("hidden");
+      form.classList.remove("hidden");
+      if (dateInput) {
+        var tomorrow = new Date(Date.now() + 86400000);
+        dateInput.value =
+          tomorrow.getFullYear() + "-" +
+          String(tomorrow.getMonth() + 1).padStart(2, "0") + "-" +
+          String(tomorrow.getDate()).padStart(2, "0");
+      }
+      if (window.turnstile && widgetId !== null) {
+        window.turnstile.reset(widgetId);
+        turnstileToken = "";
+      }
+    });
+  }
+});
+</script>

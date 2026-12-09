@@ -2,6 +2,10 @@ import { EmailMessage } from "cloudflare:email";
 
 const MAX_BODY_BYTES = 20 * 1024;
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+const DATE_MMDDYYYY_REGEX = /^(0[1-9]|1[0-2])\/(0[1-9]|[12]\d|3[01])\/\d{4}$/;
+const TIME_HHMM_REGEX = /^([01]\d|2[0-3]):[0-5]\d$/;
+const DEFAULT_ZOHO_EVENTREQ_URL =
+  "https://calendar.zoho.in/eventreq/0802124a2f191fa16a72d46f01c5335100002264179c5941867253793738ebd1b5fd35c5ec7773cf07bca2beb1ff21a4dc05d4ed3ac80488f7eaacb1d57a905b597d06ad9ef0319e77c54814ba4f";
 
 function sanitizeHeader(value, maxLen = 180) {
   return String(value || "")
@@ -147,7 +151,12 @@ function buildMimeMessage({ fromName, fromEmail, replyToName, replyToEmail, toEm
 }
 
 function formatTicketEmail(payload, request) {
-  const source = payload.source === "roadmap" ? "roadmap" : "contact";
+  const source =
+    payload.source === "roadmap"
+      ? "roadmap"
+      : payload.source === "consultation"
+      ? "consultation"
+      : "contact";
   const name = sanitizeHeader(payload.name, 100);
   const email = sanitizeHeader(payload.email, 160).toLowerCase();
   const phone = sanitizeHeader(payload.phone, 40);
@@ -155,6 +164,36 @@ function formatTicketEmail(payload, request) {
   const pageUrl = sanitizeHeader(payload.pageUrl, 250);
   const clientIp = request.headers.get("CF-Connecting-IP") || "unknown";
   const country = request.headers.get("CF-IPCountry") || "unknown";
+
+  if (source === "consultation") {
+    const dateStr = sanitizeHeader(payload.date, 20);
+    const timeStr = sanitizeHeader(payload.time, 20);
+    const reason = sanitizeText(payload.reason, 2000);
+    const subject = `[Free Consultation] ${dateStr} ${timeStr} IST - ${name}`;
+
+    const lines = [
+      "New Free Consultation Booking from plotkai.in",
+      "=============================================",
+      "",
+      `Name: ${name}`,
+      `Email: ${email}`,
+      `Phone: ${phone || "Not provided"}`,
+      `Company: ${company || "Not provided"}`,
+      `Date: ${dateStr}`,
+      `Time (IST / Asia/Kolkata): ${timeStr}`,
+      "",
+      "Reason for Appointment:",
+      "-----------------------",
+      reason,
+      "",
+      "---",
+      `Source Page: ${pageUrl || "https://plotkai.in/free-consultation/"}`,
+      `Submitted At: ${new Date().toISOString()}`,
+      `Visitor Country: ${country} | IP: ${clientIp}`,
+    ];
+
+    return { subject, textBody: lines.join("\n"), name, email };
+  }
 
   if (source === "roadmap") {
     const offering = sanitizeHeader(payload.offering || "Startup Engineering", 120);
@@ -227,6 +266,28 @@ function formatTicketEmail(payload, request) {
   ];
 
   return { subject, textBody: lines.join("\n"), name, email };
+}
+
+async function bookZohoConsultation(env, { name, email, date, time, reason }) {
+  const baseUrl = (env.ZOHO_CALENDAR_EVENTREQ_URL || DEFAULT_ZOHO_EVENTREQ_URL).trim();
+  const url = new URL(baseUrl);
+  url.searchParams.set("name", name);
+  url.searchParams.set("mailId", email);
+  url.searchParams.set("date", date);
+  url.searchParams.set("time", time);
+  url.searchParams.set("reason", reason);
+
+  const res = await fetch(url.toString(), {
+    method: "GET",
+    headers: {
+      "User-Agent": "Plotkai-Consultation-Worker/1.0",
+    },
+  });
+
+  if (!res.ok) {
+    const snippet = (await res.text().catch(() => "")).slice(0, 200);
+    throw new Error(`Zoho Calendar returned HTTP ${res.status}: ${snippet}`);
+  }
 }
 
 async function sendViaEmailBinding(env, ticket) {
@@ -322,8 +383,32 @@ export default {
       return jsonResponse({ ok: false, error: "Please enter a valid email address." }, 400, corsHeaders);
     }
 
-    if (payload.source !== "roadmap" && !sanitizeText(payload.message, 4000)) {
+    const source =
+      payload.source === "roadmap"
+        ? "roadmap"
+        : payload.source === "consultation"
+        ? "consultation"
+        : "contact";
+
+    if (source === "contact" && !sanitizeText(payload.message, 4000)) {
       return jsonResponse({ ok: false, error: "Please enter a message." }, 400, corsHeaders);
+    }
+
+    let consultData = null;
+    if (source === "consultation") {
+      const dateStr = sanitizeHeader(payload.date, 20);
+      const timeStr = sanitizeHeader(payload.time, 20);
+      const reason = sanitizeText(payload.reason, 2000);
+      if (!DATE_MMDDYYYY_REGEX.test(dateStr)) {
+        return jsonResponse({ ok: false, error: "Please choose a valid consultation date." }, 400, corsHeaders);
+      }
+      if (!TIME_HHMM_REGEX.test(timeStr)) {
+        return jsonResponse({ ok: false, error: "Please choose a valid time slot." }, 400, corsHeaders);
+      }
+      if (!reason || reason.length < 3) {
+        return jsonResponse({ ok: false, error: "Please enter a brief reason for the consultation." }, 400, corsHeaders);
+      }
+      consultData = { name, email, date: dateStr, time: timeStr, reason };
     }
 
     // Verify Cloudflare Turnstile CAPTCHA
@@ -347,6 +432,42 @@ export default {
     }
 
     const ticket = formatTicketEmail(payload, request);
+
+    if (source === "consultation" && consultData) {
+      try {
+        await bookZohoConsultation(env, consultData);
+      } catch (err) {
+        console.error("Failed to book Zoho Calendar consultation:", err);
+        return jsonResponse(
+          {
+            ok: false,
+            error: "Unable to schedule on our calendar right now. Please try again or use the contact form.",
+          },
+          502,
+          corsHeaders
+        );
+      }
+
+      // Also notify Zoho Desk best-effort so the team has a ticket record
+      try {
+        if (env.SEND_EMAIL) {
+          await sendViaEmailBinding(env, ticket);
+        } else if (env.RESEND_API_KEY) {
+          await sendViaResend(env, ticket);
+        }
+      } catch (mailErr) {
+        console.warn("Consultation booked on calendar, email ticket copy failed:", mailErr);
+      }
+
+      return jsonResponse(
+        {
+          ok: true,
+          message: "Your free consultation request has been submitted to our calendar.",
+        },
+        200,
+        corsHeaders
+      );
+    }
 
     try {
       if (env.SEND_EMAIL) {

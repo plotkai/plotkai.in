@@ -347,7 +347,7 @@ readTime: "4 min read"
       Is your engineering team prepping for a vital SOC2 audit, handling highly sensitive customer transaction workflows, or gearing up to onboard enterprise-level partners? Let our certified security architects perform a comprehensive <strong>Free Security Threat Audit</strong> of your infrastructure.
     </p>   
     <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
-      <a href="/contact/" class="btn-outline" id="cybersecurity-cta-secondary">
+      <a href="/free-consultation/" class="btn-outline" id="cybersecurity-cta-secondary">
         Schedule a Security Audit
       </a>
     </div>

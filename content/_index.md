@@ -43,14 +43,14 @@ description: "The Product Tech Partner for Ambitious Startups"
           <path d="M5 12h14M12 5l7 7-7 7" />
         </svg>
       </a>
-      <a href="/contact/" class="btn-outline" id="hero-cta-secondary">
+      <a href="/free-consultation/" class="btn-outline" id="hero-cta-secondary">
         Schedule a Free Consultation
       </a>
     </div>
     <!-- Trust signals -->
     <div class="reveal reveal-delay-4" style="display:flex;gap:20px;justify-content:center;flex-wrap:wrap;">
       <div class="trust-badge">
-        <img src="/img/Google_for_Startups_logo.png" alt="Google for Startups"
+        <img src="/img/Google_for_Startups_logo.png" alt="Google for Startups" loading="lazy" decoding="async"
           style="filter:brightness(1) invert(0);opacity:0.75;height:22px;">
         <div>
           <strong>Google for Startups</strong>
@@ -58,7 +58,7 @@ description: "The Product Tech Partner for Ambitious Startups"
         </div>
       </div>
       <div class="trust-badge">
-        <img src="/img/dandb.png" alt="D&B" style="filter:brightness(1) invert(0);opacity:0.75;height:30px;">
+        <img src="/img/dandb.png" alt="D&B" loading="lazy" decoding="async" style="filter:brightness(1) invert(0);opacity:0.75;height:30px;">
         <div>
           <strong>D&B D-U-N-S Registered</strong>
           <p>Globally recognized</p>
@@ -68,8 +68,7 @@ description: "The Product Tech Partner for Ambitious Startups"
   </div>
   <!-- Scroll indicator -->
   <div
-    style="position:absolute;bottom:32px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;animation:float 2s ease-in-out infinite;">
-    <span style="font-size:11px;color:rgba(255,255,255,0.35);text-transform:uppercase;letter-spacing:0.1em;"></span>
+    style="position:absolute;bottom:32px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;animation:float 2s ease-in-out infinite;" aria-hidden="true">
     <div style="width:1px;height:40px;background:linear-gradient(180deg,rgba(0,128,128,0.7),transparent);"></div>
   </div>
 </section>
@@ -197,6 +196,101 @@ description: "The Product Tech Partner for Ambitious Startups"
           travels everywhere.
         </p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CORE CAPABILITIES ===== -->
+<section class="section" style="border-top:1px solid rgba(255,255,255,0.06);" id="capabilities">
+  <div class="container">
+    <div class="reveal" style="text-align:center;margin-bottom:52px;">
+      <span class="badge" style="margin-bottom:20px;">Startup Engineering</span>
+      <h2 style="font-size:clamp(28px,4vw,44px);font-weight:800;line-height:1.2;font-family:'Space Grotesk',sans-serif;">
+        What We Architect &amp; Ship
+      </h2>
+      <div class="divider" style="margin:20px auto;"></div>
+      <p style="font-size:17px;color:rgba(255,255,255,0.6);max-width:580px;margin:0 auto;line-height:1.7;">
+        End-to-end engineering practices built for speed at seed stage and reliability at scale.
+      </p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <a href="/services/product-engineering/" class="card reveal block no-underline group" style="text-decoration:none;">
+        <div class="text-xs font-bold uppercase tracking-wider text-brand-teal mb-3">01 · Product</div>
+        <h3 class="text-lg font-bold text-white mb-2 group-hover:text-brand-coral transition-colors">MVP &amp; Full-Stack Apps</h3>
+        <p class="text-sm text-white/60 leading-relaxed m-0">Zero-to-one web SaaS and mobile platforms engineered with clean domain boundaries.</p>
+      </a>
+      <a href="/services/artificial-intelligence-ai-ml/" class="card reveal reveal-delay-1 block no-underline group" style="text-decoration:none;">
+        <div class="text-xs font-bold uppercase tracking-wider text-brand-coral mb-3">02 · AI Systems</div>
+        <h3 class="text-lg font-bold text-white mb-2 group-hover:text-brand-coral transition-colors">AI &amp; Agentic Workflows</h3>
+        <p class="text-sm text-white/60 leading-relaxed m-0">Production RAG pipelines, LLM copilots, evals, and deterministic automation.</p>
+      </a>
+      <a href="/services/cloud-services/" class="card reveal reveal-delay-2 block no-underline group" style="text-decoration:none;">
+        <div class="text-xs font-bold uppercase tracking-wider text-brand-teal mb-3">03 · Cloud &amp; FinOps</div>
+        <h3 class="text-lg font-bold text-white mb-2 group-hover:text-brand-coral transition-colors">AWS, GCP &amp; Edge</h3>
+        <p class="text-sm text-white/60 leading-relaxed m-0">Multi-region cloud foundations, serverless scale, and aggressive burn optimization.</p>
+      </a>
+      <a href="/services/platform-engineering/" class="card reveal reveal-delay-3 block no-underline group" style="text-decoration:none;">
+        <div class="text-xs font-bold uppercase tracking-wider text-brand-coral mb-3">04 · Platform &amp; SRE</div>
+        <h3 class="text-lg font-bold text-white mb-2 group-hover:text-brand-coral transition-colors">CI/CD &amp; Observability</h3>
+        <p class="text-sm text-white/60 leading-relaxed m-0">Terraform IaC, Kubernetes, automated pipelines, and zero-downtime reliability.</p>
+      </a>
+    </div>
+    <div class="text-center mt-10">
+      <a href="/services/" class="btn-outline">Explore All 8 Engineering Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SHIPPED PRODUCTS & ARCHITECTURE ===== -->
+<section class="section" style="border-top:1px solid rgba(255,255,255,0.06);" id="shipped-work">
+  <div class="container">
+    <div class="reveal" style="text-align:center;margin-bottom:52px;">
+      <span class="badge" style="margin-bottom:20px;">In-House &amp; Production</span>
+      <h2 style="font-size:clamp(28px,4vw,44px);font-weight:800;line-height:1.2;font-family:'Space Grotesk',sans-serif;">
+        Products &amp; Systems We've Shipped
+      </h2>
+      <div class="divider" style="margin:20px auto;"></div>
+      <p style="font-size:17px;color:rgba(255,255,255,0.6);max-width:580px;margin:0 auto;line-height:1.7;">
+        Real systems engineered in-house and deployed in production — proof of execution you can inspect directly.
+      </p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <a href="/products/vealth.in-track-your-wealth-trajectory/" class="card reveal block no-underline group" style="text-decoration:none;">
+        <div class="flex items-center justify-between gap-3 mb-3">
+          <span class="tag">FinTech Platform</span>
+          <span class="text-xs text-white/40 group-hover:text-white transition-colors">Explore →</span>
+        </div>
+        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-brand-coral transition-colors">Vealth.in — Family Wealth Monitoring</h3>
+        <p class="text-sm text-white/65 leading-relaxed m-0">Privacy-first Indian family portfolio &amp; net-worth tracking platform with anonymous-by-default architecture and goal analytics.</p>
+      </a>
+      <a href="/products/vitaran-smtp-orchestrator/" class="card reveal reveal-delay-1 block no-underline group" style="text-decoration:none;">
+        <div class="flex items-center justify-between gap-3 mb-3">
+          <span class="tag">Developer Infrastructure</span>
+          <span class="text-xs text-white/40 group-hover:text-white transition-colors">Explore →</span>
+        </div>
+        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-brand-coral transition-colors">Vitaran — SMTP Orchestrator</h3>
+        <p class="text-sm text-white/65 leading-relaxed m-0">Multi-provider transactional email routing, failover orchestration, and deliverability observability built for scale.</p>
+      </a>
+      <a href="/products/aihost.info-mcp-registry/" class="card reveal block no-underline group" style="text-decoration:none;">
+        <div class="flex items-center justify-between gap-3 mb-3">
+          <span class="tag">AI Ecosystem</span>
+          <span class="text-xs text-white/40 group-hover:text-white transition-colors">Explore →</span>
+        </div>
+        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-brand-coral transition-colors">aihost.info — MCP Registry</h3>
+        <p class="text-sm text-white/65 leading-relaxed m-0">Centralized discovery registry for Model Context Protocol (MCP) servers, agent tools, and developer integrations.</p>
+      </a>
+      <a href="/case-studies/storoxo-quick-commerce-architecture/" class="card reveal reveal-delay-1 block no-underline group" style="text-decoration:none;">
+        <div class="flex items-center justify-between gap-3 mb-3">
+          <span class="tag">Quick Commerce Case Study</span>
+          <span class="text-xs text-white/40 group-hover:text-white transition-colors">Read Case Study →</span>
+        </div>
+        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-brand-coral transition-colors">Storoxo — Full-Stack Commerce Engine</h3>
+        <p class="text-sm text-white/65 leading-relaxed m-0">Sub-second mobile commerce storefront with Razorpay integration, real-time order workflows, and FinOps-tuned cloud hosting.</p>
+      </a>
+    </div>
+    <div class="text-center mt-10 flex flex-wrap gap-4 justify-center">
+      <a href="/products/" class="btn-outline">View All Products</a>
+      <a href="/case-studies/" class="btn-outline">View Case Studies</a>
     </div>
   </div>
 </section>
@@ -523,7 +617,7 @@ description: "The Product Tech Partner for Ambitious Startups"
             <path d="M5 12h14M12 5l7 7-7 7" />
           </svg>
         </a>
-        <a href="/contact/" class="btn-outline" id="cta-consultation">Schedule a Free Consultation</a>
+        <a href="/free-consultation/" class="btn-outline" id="cta-consultation">Schedule a Free Consultation</a>
       </div>
     </div>
   </div>

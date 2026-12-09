@@ -346,7 +346,7 @@ readTime: "5 min read"
       Is your engineering team plagued by frequent downtime, long MTTR, alert fatigue, or lack of solid disaster recovery simulations? Let our team of seasoned SRE and cloud architects perform a comprehensive <strong>Free SRE & Reliability Audit</strong>.
     </p>   
     <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
-      <a href="/contact/" class="btn-outline" id="sre-cta-secondary">
+      <a href="/free-consultation/" class="btn-outline" id="sre-cta-secondary">
         Schedule a Free SRE Audit
       </a>
     </div>

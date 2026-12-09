@@ -347,7 +347,7 @@ readTime: "4 min read"
       Is your engineering team struggling with complex deployment gates, manual infrastructure requests, or flaky testing environments? Let our certified platform architects perform a comprehensive <strong>Free Developer Friction Audit</strong> on your active deployment cycles.
     </p>   
     <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
-      <a href="/contact/" class="btn-outline" id="platform-cta-secondary">
+      <a href="/free-consultation/" class="btn-outline" id="platform-cta-secondary">
         Schedule a Free Developer Audit
       </a>
     </div>
