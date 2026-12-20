@@ -150,7 +150,7 @@
  
  &lt;div class="relative w-full h-80 md:h-[380px] overflow-hidden bg-gradient-to-br from-brand-dark to-black flex items-center justify-center border-b border-white/5"&gt;
  
- &lt;img src="https://plotkai.in/img/team/utkarsh_11_hu_f46b43000b9fc304.webp" alt="Utkarsh Chaudhary" width="800" height="1000" class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105 z-10"loading="lazy" decoding="async" onerror="this.style.display=&amp;#39;none&amp;#39;;"&gt;
+ &lt;img src="https://plotkai.in/img/team/utkarsh_11_hu_3d3f2efb825207fe.webp" alt="Utkarsh Chaudhary" width="800" height="876" class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105 z-10"loading="lazy" decoding="async" onerror="this.style.display=&amp;#39;none&amp;#39;;"&gt;
  
  
  &lt;span class="absolute top-3 left-3 z-20 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-black/60 backdrop-blur-md border border-white/15 text-brand-coral"&gt;
