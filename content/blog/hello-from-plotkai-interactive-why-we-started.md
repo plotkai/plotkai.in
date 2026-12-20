@@ -1,22 +1,22 @@
 ---
-title: "Hello from Plotkai Interactive – Why We Started"
+title: "Why We Started PlotKai"
 date: 2025-10-23
-lastmod: 2025-10-23
-category: "About Us"
-tags: ["Introduction", "Digital Agency", "Plotkai Interactive"]
-excerpt: "We’re Plotkai Interactive — a creative digital agency on a mission to make technology accessible and human."
+lastmod: 2026-12-20
+category: "Engineering"
+tags: ["Introduction", "Engineering Studio", "PlotKai"]
+excerpt: "Why we built a remote-first, founder-led engineering studio focused on practical software, cloud reliability, and maintainable systems."
 featured: false
 featuredImage: "/img/blog/business-card-back.jpg"
-featuredImageCaption: "The Plotkai Interactive team at work"
-readTime: "1 min read"
+featuredImageCaption: "PlotKai engineering studio"
+readTime: "2 min read"
 ---
 
-Hello and welcome to Plotkai Interactive. We’re a creative digital agency based in Lucknow, India, specializing in web development, branding, and digital marketing. Our mission? To blend creativity with technology and build standout digital experiences that drive real business growth.
+We started PlotKai because growing businesses and startup founders consistently run into the same engineering bottleneck: software delivery becomes slow, cloud infrastructure becomes harder to operate, and teams end up stuck choosing between hiring large specialist teams too early or working with generic IT vendors.
 
-We started Plotkai because we believe that great ideas deserve more than just ‘good enough’ execution. Too many tools complicate what should be simple — turning ideas into digital experiences should be clear, empowering, and human-centred.
+## What We Set Out to Do Differently
 
-## Our Approach
+* **Lead with engineering judgment:** Architecture and implementation belong together. The engineers designing a system should be directly involved in shipping and operating it.
+* **Keep systems maintainable:** Every extra abstraction, cluster, or third-party service carries ongoing operational cost. Practical simplicity scales better than unnecessary complexity.
+* **Work transparently:** All source code, Infrastructure as Code, CI/CD pipelines, and runbooks belong in the client's repositories from day one.
 
-We follow a consultative process: research & analysis → design & planning → development & launch. Our goal is to ensure each project is both visually stunning and highly functional.
-
-Whether you’re a startup looking to craft your first product, or an established business aiming to reinvent your digital presence, we’re here to partner with you. Thanks for stopping by — let’s make something meaningful together.
+Whether you are shipping an initial B2B product, stabilizing cloud and Kubernetes operations, or replacing manual workflows with reliable software and applied AI, our goal remains straightforward: build software that works dependably for your business.

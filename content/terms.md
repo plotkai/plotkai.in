@@ -1,7 +1,8 @@
 ---
 title: "Terms & Conditions"
 url: "/terms/"
-badge: "Company Info"
+badge: "Legal"
+description: "Terms and Conditions governing the use of PlotKai's website and engineering engagement inquiries."
 ---
 
 ## The Basics
@@ -20,13 +21,13 @@ If you create an account or collaborate with us through the Service, you are res
 All intellectual property rights related to Plotkai Interactive, including but not limited to software, design systems, product frameworks, trademarks, logos, and documentation, remain the sole property of Plotkai Interactive or its licensors. You do not acquire any ownership rights by using our Service. Client-specific intellectual property developed under a service contract remains the client’s property as per the signed agreement.
 
 *Technology and Security.*
-We take security seriously — our systems are built to safeguard your data with encryption, access control, and secure infrastructure. However, no system is invulnerable; by using our Service, you acknowledge that you understand and accept the inherent risks of transmitting data over the internet.
+We take security seriously: our systems are built to safeguard your data with encryption, access control, and secure infrastructure. However, no system is invulnerable; by using our Service, you acknowledge that you understand and accept the inherent risks of transmitting data over the internet.
 
 *Changes.*
 Plotkai Interactive reserves the right, at its sole discretion, to update, modify, or replace any part of these Terms at any time. You are responsible for checking this page periodically. Continued use of the Service after changes are published constitutes acceptance of the updated Terms.
 
 *Termination.*
-Plotkai Interactive may suspend or terminate your access to the Service at any time, with or without cause or notice. You may terminate this Agreement by discontinuing use of the Service and requesting account deletion. Provisions that naturally survive termination — including ownership, confidentiality, warranty disclaimers, and limitation of liability — will remain in effect.
+Plotkai Interactive may suspend or terminate your access to the Service at any time, with or without cause or notice. You may terminate this Agreement by discontinuing use of the Service and requesting account deletion. Provisions that naturally survive termination: including ownership, confidentiality, warranty disclaimers, and limitation of liability: will remain in effect.
 
 *Disclaimer of Warranties.*
 The Service is provided “as is” and “as available”. Plotkai Interactive and its partners disclaim all warranties, express or implied, including but not limited to merchantability, fitness for a particular purpose, and non-infringement. We do not guarantee that the Service will be uninterrupted, error-free, or immune to unauthorized access.

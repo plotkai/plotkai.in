@@ -1,10 +1,10 @@
 ---
-title: "Schedule a Free Consultation"
+title: "Book a Discovery Call"
 url: "/free-consultation/"
 badge: "Discovery Call"
-description: "Book a free 30-minute startup engineering consultation with Plotkai Interactive."
+description: "Schedule a 30-minute engineering discovery call with PlotKai leadership."
 ---
 
-Book a focused 30-minute session with our engineering leadership to review your product architecture, MVP roadmap, AI integration strategy, or cloud costs.
+Book a focused 30-minute discovery session with engineering leadership to review your product roadmap, cloud architecture, or AI workflow scope.
 
 {{< consultation_form >}}

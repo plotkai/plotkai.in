@@ -1,0 +1,81 @@
+{{- $title := site.Title -}}
+{{- if not .IsHome -}}
+  {{- $title = printf "%s | %s" .Title site.Params.brandName -}}
+{{- end -}}
+{{- $desc := .Description | default .Params.excerpt | default site.Params.description -}}
+{{- if eq .Kind "404" -}}
+  {{- $desc = "Page not found on PlotKai. Explore our product, cloud, platform, and applied AI engineering services." -}}
+{{- end -}}
+{{- $canonical := .Permalink -}}
+{{- $ogRel := .Params.ogImage | default .Params.featuredImage | default site.Params.ogImage | default "/img/og-plotkai.png" -}}
+{{- $ogUrl := $ogRel | absURL -}}
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/img/favicon/apple-touch-icon.png">
+<link rel="manifest" href="/img/favicon/site.webmanifest">
+<link rel="canonical" href="{{ $canonical }}">
+<meta name="description" content="{{ $desc }}">
+<meta name="robots" content="{{ .Params.robots | default "index, follow" }}">
+{{- with site.Params.gscVerification }}
+<meta name="google-site-verification" content="{{ . }}">
+{{- end }}
+
+<title>{{ $title }}</title>
+
+<!-- Open Graph -->
+<meta property="og:type" content="{{ if eq .Section "blog" }}{{ if .IsPage }}article{{ else }}website{{ end }}{{ else }}website{{ end }}">
+<meta property="og:site_name" content="{{ site.Params.brandName }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ $canonical }}">
+<meta property="og:image" content="{{ $ogUrl }}">
+<meta property="og:image:alt" content="{{ $title }}">
+<meta property="og:locale" content="en_IN">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $desc }}">
+<meta name="twitter:image" content="{{ $ogUrl }}">
+
+<!-- RSS Feed for Insights -->
+{{- with site.GetPage "/blog" }}
+  {{- with .OutputFormats.Get "RSS" }}
+<link rel="alternate" type="application/rss+xml" title="{{ site.Params.brandName }} Insights RSS" href="{{ .Permalink }}">
+  {{- end }}
+{{- end }}
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+{{- $tw := resources.Get "css/tailwind.css" -}}
+{{- $theme := resources.Get "css/theme.css" -}}
+{{- $cssBundle := slice $tw $theme | resources.Concat "css/bundle.css" | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $cssBundle.RelPermalink }}" integrity="{{ $cssBundle.Data.Integrity }}">
+
+{{ partial "jsonld.html" . }}
+
+{{- with site.Params.gaMeasurementId }}
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ . }}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', '{{ . }}');
+</script>
+{{- end }}
+
+{{- if and site.Params.umamiSrc site.Params.umamiWebsiteId }}
+<!-- Privacy-friendly Umami Analytics -->
+<script defer src="{{ site.Params.umamiSrc }}" data-website-id="{{ site.Params.umamiWebsiteId }}"></script>
+{{- end }}
+
+{{- with site.Params.plausibleDomain }}
+<!-- Plausible Analytics -->
+<script defer data-domain="{{ . }}" src="https://plausible.io/js/script.js"></script>
+{{- end }}

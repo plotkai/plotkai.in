@@ -1,0 +1,40 @@
+---
+title: "Platform Accelerator"
+url: "/engagements/platform-accelerator/"
+type: "engagements"
+icon: "layers"
+weight: 20
+offerBadge: "DevOps & Platform"
+duration: "3–6 weeks"
+description: "A 3–6 week paid engineering engagement to automate CI/CD, codify infrastructure in Terraform, optimize Kubernetes, and establish production observability."
+excerpt: "Eliminate manual deployment friction, stabilize Kubernetes and CI/CD pipelines, and give your developers a dependable path to production."
+ctaLabel: "Discuss Platform Accelerator"
+bestFor:
+  - "SaaS and technology teams losing engineering hours to flaky CI/CD or manual releases"
+  - "Companies running Kubernetes (EKS/GKE/AKS) with environment drift or scaling headaches"
+  - "Teams managing cloud resources manually in the console who need Terraform/IaC"
+  - "Organizations lacking centralized logging, metrics, and actionable incident alerts"
+deliverables:
+  - "Automated CI/CD build, test, and deployment pipelines"
+  - "Modular Infrastructure as Code (Terraform / OpenTofu)"
+  - "Kubernetes cluster optimization or GitOps setup (ArgoCD / Flux)"
+  - "Observability foundation (metrics, structured logs, alerts)"
+  - "Engineering runbooks & internal team handover"
+phases:
+  - timing: "Week 1"
+    title: "Pipeline & Platform Baseline"
+    detail: "Map current release bottlenecks, cluster configuration, environment differences, and target developer workflow."
+  - timing: "Weeks 2–4"
+    title: "IaC, CI/CD & Cluster Implementation"
+    detail: "Build reusable Terraform modules, automate CI/CD pipelines, harden Kubernetes autoscaling/policies, and configure GitOps sync."
+  - timing: "Weeks 5–6"
+    title: "Observability, Validation & Handover"
+    detail: "Configure dashboards and alerts, verify rollback/recovery workflows, document runbooks, and train your engineering team."
+faqs:
+  - q: "Do we need Kubernetes to benefit from the Platform Accelerator?"
+    a: "Not at all. If your workloads are better served by managed containers (Cloud Run, ECS) or serverless, we standardize IaC, CI/CD, and observability around the simplest architecture that fits your scale."
+  - q: "How is pricing determined?"
+    a: "This is a paid engagement priced based on the number of environments, services, and target scope (e.g., CI/CD + IaC vs. full Kubernetes + observability rollout). Request a tailored proposal after discovery."
+  - q: "Will our team be able to maintain it afterwards?"
+    a: "Yes. Everything is implemented inside your Git repositories with clean modules, runbooks, and handover sessions, and optional ongoing support via a Growth Retainer if needed."
+---

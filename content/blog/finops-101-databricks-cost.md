@@ -16,9 +16,9 @@ FinOps for Data Engineers: Stop Wasting Money by Using Databricks Smarter
 
 Databricks has revolutionized how data teams handle big data, machine learning, and analytics by offering a unified cloud platform with powerful distributed computing. But here’s the tough truth:
 
-Many companies are burning cloud money unnecessarily because developers are using Databricks notebooks as an all-in-one development environment — even for tasks that don’t need cluster power.
+Many companies are burning cloud money unnecessarily because developers are using Databricks notebooks as an all-in-one development environment: even for tasks that don’t need cluster power.
 
-This article explores why this behavior is costly, how to shift towards local-first development, and how to use the Databricks CLI to push only the final, distributed workloads to the cloud — saving your company potentially thousands of dollars per month.
+This article explores why this behavior is costly, how to shift towards local-first development, and how to use the Databricks CLI to push only the final, distributed workloads to the cloud: saving your company potentially thousands of dollars per month.
 
 ### The Problem: Notebooks as IDE = Unnecessary Cloud Costs
 Notebooks are popular because they’re interactive, visual, and easy to use. But here’s what’s happening across many teams:
@@ -45,7 +45,7 @@ This costs you zero cloud dollars.
 
 ✅ **Step 2: Use Databricks CLI for Final Cloud Runs**
 
-Once your code works locally, push it to Databricks clusters only when you need distributed power — i.e., when running on full datasets, leveraging Spark parallelism, or integrating with cloud-specific tools.
+Once your code works locally, push it to Databricks clusters only when you need distributed power: i.e., when running on full datasets, leveraging Spark parallelism, or integrating with cloud-specific tools.
 
 ### Databricks CLI Setup and Usage
 Here’s how to set up the Databricks CLI and integrate it into your local-to-cloud workflow.
@@ -121,12 +121,12 @@ Local testing gives you immediate feedback without cluster spin-up delays.
 You push only working, tested code to the cluster, reducing failed runs.
 
 ✅ FinOps Culture
-Your team builds a culture of cloud cost awareness — a key competitive advantage as cloud spend grows.
+Your team builds a culture of cloud cost awareness: a key competitive advantage as cloud spend grows.
 
 
 ### Final FinOps Advice - The Conclusion
-Databricks is powerful — but with great power comes great responsibility (and costs).
+Databricks is powerful: but with great power comes great responsibility (and costs).
 
 By adopting a local + CLI workflow, your team can cut waste on iterations, accelerate development, and build a FinOps-aware engineering culture that respects cloud budgets.
 
-Start today: install the Databricks CLI, shift development locally, and watch your cloud bills drop — without sacrificing innovation or speed.
+Start today: install the Databricks CLI, shift development locally, and watch your cloud bills drop: without sacrificing innovation or speed.

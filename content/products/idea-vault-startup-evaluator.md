@@ -1,5 +1,5 @@
 ---
-title: "IdeaVault — 10-Pillar Venture & Idea Evaluation Platform"
+title: "IdeaVault: 10-Pillar Venture & Idea Evaluation Platform"
 date: 2026-09-13
 draft: false
 category: "Product Launch"
@@ -7,7 +7,7 @@ tags: ["IdeaVault", "Startup Ideas", "Venture Evaluation", "Personal MBA", "Foun
 excerpt: "Evaluate, stress-test, and prioritize startup concepts and business ideas with a comprehensive 10-pillar viability framework, visual radar analytics, research logs, and executive reports."
 featured: true
 featuredImage: "/img/products/idea-vault.png"
-featuredImageCaption: "IdeaVault — 10-Factor Market Evaluation Framework & Venture Scoring Platform."
+featuredImageCaption: "IdeaVault: 10-Factor Market Evaluation Framework & Venture Scoring Platform."
 readTime: "2 min read"
 ---
 

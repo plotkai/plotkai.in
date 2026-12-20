@@ -1,5 +1,5 @@
 ---
-title: "aihost.info — Universal MCP Server Registry & Directory"
+title: "aihost.info: Universal MCP Server Registry & Directory"
 date: 2026-08-29
 draft: false
 category: "Product Launch"
@@ -7,7 +7,7 @@ tags: ["aihost.info", "Model Context Protocol", "MCP", "AI Agents", "Developer T
 excerpt: "aihost.info is a fast, searchable global registry and 1-click multi-client configuration generator for Model Context Protocol (MCP) servers across Claude, Cursor, Antigravity, and Windsurf."
 featured: true
 featuredImage: "/img/products/aihost.info.png"
-featuredImageCaption: "aihost.info — Universal MCP Directory & Registry"
+featuredImageCaption: "aihost.info: Universal MCP Directory & Registry"
 readTime: "3 min read"
 aliases:
   - "/our-work/aihost.info-mcp-registry/"

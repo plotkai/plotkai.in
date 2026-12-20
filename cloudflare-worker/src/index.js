@@ -241,7 +241,9 @@ function formatTicketEmail(payload, request) {
     return { subject, textBody: lines.join("\n"), name, email };
   }
 
-  const inquiryTopic = sanitizeHeader(payload.subject || "General Inquiry", 120);
+  const inquiryTopic = sanitizeHeader(payload.engagementType || payload.subject || "General Inquiry", 120);
+  const role = sanitizeHeader(payload.role, 100);
+  const budget = sanitizeHeader(payload.budget, 120);
   const message = sanitizeText(payload.message, 4000);
   const subject = `[Contact Form] ${inquiryTopic} - ${name}`;
 
@@ -251,9 +253,11 @@ function formatTicketEmail(payload, request) {
     "",
     `Name: ${name}`,
     `Email: ${email}`,
+    `Role: ${role || "Not provided"}`,
     `Phone: ${phone || "Not provided"}`,
     `Company: ${company || "Not provided"}`,
-    `Topic: ${inquiryTopic}`,
+    `Preferred Engagement: ${inquiryTopic}`,
+    `Budget Preference: ${budget || "Not provided"}`,
     "",
     "Message:",
     "--------",

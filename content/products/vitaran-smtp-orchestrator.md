@@ -105,11 +105,14 @@ curl -X POST https://vitaran.your-company.com/api/v1/send \
     <div class="badge mb-4">Build for Scale</div>
     <h3 class="text-2xl font-extrabold text-white mb-2 leading-snug">Let's Engineer Your Scalable Mailer</h3>
     <p class="text-sm text-white/70 leading-relaxed mb-6">
-      Is your engineering team struggling to design a fault-tolerant mailer infrastructure, optimize SMTP workflows, handle sudden traffic load spikes, or maintain compliance across projects? Let our system design and cloud architects perform a comprehensive <strong>Free Email Infrastructure Audit</strong>.
+      Need dependable transactional messaging, multi-provider failover, or backend integration engineering? Speak directly with our engineering team to scope your requirements.
     </p>   
     <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
-      <a href="/contact/" class="btn-outline" id="product-cta-secondary">
-        Schedule a Free Demo & Pricing
+      <a href="/contact/" class="btn-primary" id="product-cta-primary">
+        Discuss Your Architecture
+      </a>
+      <a href="/engagements/" class="btn-outline" id="product-cta-secondary">
+        Explore Engagements
       </a>
     </div>
   </div>

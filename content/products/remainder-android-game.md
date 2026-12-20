@@ -7,7 +7,7 @@ tags: ["Android App", "Game", "Mobile"]
 excerpt: "Dive into Remainder, our exciting new Android game that challenges your mind and entertains on the go."
 featured: false
 featuredImage: "/img/products/remainder.png"
-featuredImageCaption: "Remainder — an engaging Android game"
+featuredImageCaption: "Remainder: an engaging Android game"
 readTime: "1 min read"
 aliases:
   - "/our-work/remainder-android-game/"

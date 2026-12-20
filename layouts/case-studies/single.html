@@ -1,43 +1,47 @@
 {{ define "bodyclass" }}inner-page{{ end }}
 {{ define "main" }}
-<div class="blog-single-page">
-  <div class="reveal" style="margin-bottom:16px;">
-    <a href="/case-studies/"
-      style="font-size:14px;color:rgba(255,255,255,0.5);text-decoration:none;display:inline-flex;align-items:center;gap:6px;transition:color 0.2s;"
-      onmouseover="this.style.color='#008080'" onmouseout="this.style.color='rgba(255,255,255,0.5)'">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-        stroke-linecap="round" stroke-linejoin="round">
-        <path d="M19 12H5M12 19l-7-7 7-7" />
-      </svg>
-      Back to Case Studies
-    </a>
-  </div>
+<div class="max-w-6xl mx-auto px-6 py-8 md:py-10">
+  {{ partial "breadcrumbs.html" . }}
 
-  <div class="post-meta reveal">
-    <span>{{ .Date.Format "January 2, 2006" }}</span>
-    {{ with .Params.category }}<span>{{ . }}</span>{{ end }}
-    {{ with .Params.readTime }}<span>{{ . }}</span>{{ end }}
-  </div>
+  <div class="max-w-4xl">
+    <div class="flex flex-wrap gap-2.5 mb-4 reveal">
+      <span class="badge" style="background:rgba(255,127,80,0.15);border-color:rgba(255,127,80,0.35);color:#ff7f50;">Client Implementation</span>
+      <span class="tag">{{ .Date.Format "Jan 2, 2006" }}</span>
+      {{ with .Params.readTime }}<span class="tag">{{ . }}</span>{{ end }}
+    </div>
 
-  <h1 class="reveal">{{ .Title }}</h1>
+    <h1 class="reveal text-3xl sm:text-5xl font-extrabold font-space text-white leading-tight mb-6">{{ .Title }}</h1>
 
-  {{ if .Params.featuredImage }}
-  <div class="featured-image reveal">
-    {{ partial "opt-img.html" (dict "src" .Params.featuredImage "alt" .Title "width" 1080 "loading" "eager") }}
-    {{ with .Params.featuredImageCaption }}<span class="image-caption">{{ . }}</span>{{ end }}
-  </div>
-  {{ end }}
+    {{ if .Params.featuredImage }}
+    <div class="rounded-2xl overflow-hidden mb-8 border border-white/10 reveal {{ if strings.Contains (lower .Params.featuredImage) "logo" }}bg-white/95 p-8 max-w-xl{{ end }}">
+      {{ partial "opt-img.html" (dict "src" .Params.featuredImage "alt" .Title "width" 1080 "loading" "eager" "class" "w-full h-auto block") }}
+      {{ with .Params.featuredImageCaption }}<div class="text-xs text-white/50 text-center py-2.5">{{ . }}</div>{{ end }}
+    </div>
+    {{ end }}
 
-  <div class="post-content">
-    {{ .Content }}
-  </div>
+    <div class="blog-single-page p-0 max-w-none">
+      <div class="post-content">
+        {{ .Content }}
+      </div>
+    </div>
 
-  {{ if .Params.tags }}
-  <div class="tags-list reveal">
-    {{ range .Params.tags }}
-    <span class="tag">{{ . }}</span>
+    {{ if .Params.tags }}
+    <div class="tags-list reveal">
+      {{ range .Params.tags }}
+      <span class="tag">{{ . }}</span>
+      {{ end }}
+    </div>
     {{ end }}
   </div>
-  {{ end }}
 </div>
+
+{{ partial "cta-strip.html" (dict
+  "badge" "Work With Us"
+  "heading" "Planning a similar build or cloud rollout?"
+  "body" "Start with a focused assessment or engineering sprint tailored to your system goals."
+  "primaryLabel" "Discuss Your Project"
+  "primaryUrl" "/contact/"
+  "secondaryLabel" "View All Work"
+  "secondaryUrl" "/work/"
+) }}
 {{ end }}

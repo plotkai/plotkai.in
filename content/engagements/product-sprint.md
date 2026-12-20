@@ -1,0 +1,40 @@
+---
+title: "Product Sprint"
+url: "/engagements/product-sprint/"
+type: "engagements"
+icon: "code"
+weight: 30
+offerBadge: "Product Delivery"
+duration: "4–8 weeks"
+description: "A 4–8 week paid product engineering sprint covering technical discovery, architecture, full-stack implementation, and production deployment."
+excerpt: "Move a new product, core SaaS module, or business application from requirements to tested, deployed, and maintainable production software."
+ctaLabel: "Scope a Product Sprint"
+bestFor:
+  - "Startup founders launching an initial production MVP or v2 product architecture"
+  - "Product teams unblocking a major feature, API, or customer portal milestone"
+  - "Growing businesses replacing manual spreadsheets with a custom internal application"
+  - "Teams modernizing fragile legacy modules without halting ongoing operations"
+deliverables:
+  - "Technical discovery & system architecture specification"
+  - "Defined sprint scope, data model & API contracts"
+  - "Full-stack backend, database & frontend implementation"
+  - "Automated deployment pipeline & production launch"
+  - "Source code, documentation & engineering handover"
+phases:
+  - timing: "Week 1"
+    title: "Technical Discovery & Architecture"
+    detail: "Clarify user flows, data boundaries, third-party integrations (payments, auth, CRM/ERP), and lock down sprint deliverables."
+  - timing: "Weeks 2–6"
+    title: "Iterative Engineering & Integration"
+    detail: "Build backend services, relational data models, frontend UI, and integrations in weekly reviewable increments inside your repository."
+  - timing: "Weeks 7–8"
+    title: "Verification, Deployment & Handover"
+    detail: "End-to-end testing, security/access checks, production deployment, monitoring setup, and documented handover to your team."
+faqs:
+  - q: "What types of applications can be delivered in a 4–8 week sprint?"
+    a: "Focused B2B SaaS MVPs, customer/partner portals, internal operations dashboards, backend API platforms, and multi-system business integrations. Larger multi-quarter products are broken into sequential scoped sprints."
+  - q: "How do you handle scope changes during a sprint?"
+    a: "We lock an achievable core scope during Week 1 discovery. New ideas are captured in a prioritized backlog for subsequent sprints so the launch milestone stays predictable."
+  - q: "How is engagement pricing structured?"
+    a: "Product Sprints are paid engagements scoped around technical complexity, integrations, and sprint length. We provide a clear fixed-scope or milestone proposal before work starts."
+---

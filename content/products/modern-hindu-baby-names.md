@@ -4,10 +4,10 @@ date: 2026-03-31
 lastmod: 2026-03-31
 category: "Product Launch"
 tags: ["Android App", "Mobile", "UI/UX Design", "Flutter"]
-excerpt: "Discover the perfect name for your little one with Modern Hindu Baby Names — a beautifully designed Android app featuring a vast collection of meaningful and modern names."
+excerpt: "Discover the perfect name for your little one with Modern Hindu Baby Names: a beautifully designed Android app featuring a vast collection of meaningful and modern names."
 featured: true
 featuredImage: "/img/products/baby-names.png"
-featuredImageCaption: "Modern Hindu Baby Names — elegant, simple, and meaningful."
+featuredImageCaption: "Modern Hindu Baby Names: elegant, simple, and meaningful."
 readTime: "1 min read"
 aliases:
   - "/our-work/modern-hindu-baby-names/"

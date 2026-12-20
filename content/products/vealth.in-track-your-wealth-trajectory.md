@@ -74,11 +74,14 @@ Vealth.in is designed for private portfolio monitoring. Your data stays yours, w
     <div class="badge mb-4">Build for Scale</div>
     <h3 class="text-2xl font-extrabold text-white mb-2 leading-snug">Let's Engineer Your FinTech Product</h3>
     <p class="text-sm text-white/70 leading-relaxed mb-6">
-      Are you building a privacy-first financial tool and need robust, secure architecture? Let our system design and cloud architects perform a comprehensive <strong>Free Infrastructure Audit</strong>.
+      Building a security-conscious web product or FinTech workflow and need senior architecture and engineering execution? Start with a scoped architecture discussion or a focused Cloud &amp; Infrastructure Assessment.
     </p>   
     <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
-      <a href="/free-consultation/" class="btn-outline" id="product-cta-secondary">
-        Schedule a Free Consultation
+      <a href="/contact/" class="btn-primary" id="product-cta-primary">
+        Discuss Your Project
+      </a>
+      <a href="/engagements/product-sprint/" class="btn-outline" id="product-cta-secondary">
+        Explore Product Sprint
       </a>
     </div>
   </div>

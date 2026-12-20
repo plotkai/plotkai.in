@@ -1,0 +1,40 @@
+---
+title: "AI Implementation"
+url: "/engagements/ai-implementation/"
+type: "engagements"
+icon: "brain"
+weight: 40
+offerBadge: "Applied AI & Automation"
+duration: "2–6 weeks"
+description: "A 2–6 week paid engagement to design, integrate, evaluate, and deploy practical AI capabilities, from RAG knowledge assistants to document and workflow automation."
+excerpt: "Turn a high-value AI use case into a reliable, evaluated, and observable production workflow integrated directly into your product or operations."
+ctaLabel: "Explore AI Implementation"
+bestFor:
+  - "SaaS products adding grounded AI search, copilots, or structured document extraction"
+  - "Operations teams automating repetitive invoice, ticket, or document triage"
+  - "Engineering teams moving fragile LLM prototypes into monitored production"
+  - "Organizations requiring data isolation, access controls, and predictable AI costs"
+deliverables:
+  - "AI use-case discovery & feasibility validation"
+  - "Retrieval (RAG), prompting & integration architecture"
+  - "Production backend implementation & workflow triggers"
+  - "Accuracy evaluation set, guardrails & cost tracking"
+  - "Deployment, monitoring & team handover"
+phases:
+  - timing: "Week 1"
+    title: "Use-Case Scoping & Data Readiness"
+    detail: "Define target accuracy criteria, inspect source documents or APIs, validate privacy constraints, and establish a benchmark evaluation set."
+  - timing: "Weeks 2–4"
+    title: "Architecture, Retrieval & Integration"
+    detail: "Build ingestion/chunking or tool-calling pipelines, enforce user access permissions, add structured output validation, and connect to your product or business tools."
+  - timing: "Weeks 5–6"
+    title: "Evaluation, Guardrails & Production Rollout"
+    detail: "Measure output quality against test cases, tune latency and token cost, add human-in-the-loop review where needed, and deploy with logging."
+faqs:
+  - q: "How do you prevent hallucinations or unreliable outputs in business workflows?"
+    a: "We ground responses in verified retrieval sources with citations, enforce strict JSON/schema validation for automated actions, evaluate against real test cases, and keep human approval gates on sensitive actions."
+  - q: "Can this work with our private documents and existing permissions?"
+    a: "Yes. We implement document-level access filtering and configure managed enterprise or VPC-isolated model endpoints so unauthorized users cannot retrieve restricted data."
+  - q: "How is pricing determined?"
+    a: "This is a paid engagement; final pricing depends on data sources, integration complexity, evaluation requirements, and timeline. Request a tailored proposal after a brief discovery call."
+---

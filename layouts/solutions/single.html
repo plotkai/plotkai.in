@@ -1,0 +1,165 @@
+{{ define "bodyclass" }}inner-page{{ end }}
+{{ define "main" }}
+<div class="max-w-6xl mx-auto px-6 py-8 md:py-10">
+  {{ partial "breadcrumbs.html" . }}
+
+  <!-- Hero -->
+  <section class="mb-8 reveal">
+    <span class="badge mb-4">{{ .Params.badge | default "Solutions" }}</span>
+    <h1 class="text-3xl sm:text-5xl font-extrabold font-space text-white leading-tight mb-4 max-w-3xl">
+      {{ .Title }}
+    </h1>
+    <p class="text-base sm:text-lg text-white/75 max-w-2xl leading-relaxed mb-7">
+      {{ .Params.subhead | default .Description }}
+    </p>
+    <div class="flex flex-wrap gap-3.5 items-center">
+      <a href="{{ .Params.ctaUrl | default "/contact/" }}" class="btn-primary">
+        {{ .Params.ctaLabel | default "Discuss Your Project" }}
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" /></svg>
+      </a>
+      <a href="{{ .Params.secondaryCtaUrl | default "/engagements/" }}" class="btn-outline">
+        {{ .Params.secondaryCtaLabel | default "Explore Engagements" }}
+      </a>
+    </div>
+    {{- with .Params.companyProfile }}
+    <div class="mt-7 inline-flex items-center gap-2.5 text-xs text-white/75 bg-white/[0.03] border border-white/10 rounded-xl px-4 py-2.5">
+      <span class="text-brand-teal">{{ partial "icon.html" (dict "name" "building" "class" "w-4 h-4") }}</span>
+      <span><strong class="text-brand-teal">Best Fit:</strong> {{ . }}</span>
+    </div>
+    {{- end }}
+  </section>
+
+  <!-- Common Challenges -->
+  {{- with .Params.challenges }}
+  <section class="mb-9 reveal">
+    <h2 class="text-2xl sm:text-3xl font-bold font-space text-white mb-6">Common Bottlenecks</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+      {{- range . }}
+      <div class="card p-6">
+        <div class="flex items-center gap-3 mb-2.5">
+          <span class="icon-box-coral" style="width:36px;height:36px;">{{ partial "icon.html" (dict "name" (.icon | default "alert") "class" "w-4 h-4") }}</span>
+          <h3 class="text-base font-bold text-white m-0">{{ .title }}</h3>
+        </div>
+        <p class="text-sm text-white/65 leading-relaxed m-0">{{ .detail }}</p>
+      </div>
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+
+  <!-- How PlotKai Helps -->
+  {{- with .Params.howWeHelp }}
+  <section class="mb-9 reveal">
+    <div class="card border-brand-teal/30 bg-brand-teal/5">
+      <div class="flex items-center gap-3 mb-3">
+        <span class="icon-box">{{ partial "icon.html" (dict "name" "zap") }}</span>
+        <h2 class="text-2xl font-bold font-space text-white m-0">How PlotKai Helps</h2>
+      </div>
+      <p class="text-base text-white/80 leading-relaxed mb-6 max-w-3xl">{{ .summary }}</p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        {{- range .points }}
+        <div class="p-4 rounded-xl bg-black/25 border border-white/10 flex items-start gap-3">
+          <span class="text-brand-teal mt-0.5 flex-shrink-0">{{ partial "icon.html" (dict "name" "check" "class" "w-4 h-4") }}</span>
+          <div>
+            <h3 class="text-sm font-bold text-white mb-1">{{ .title }}</h3>
+            <p class="text-xs text-white/70 leading-relaxed m-0">{{ .detail }}</p>
+          </div>
+        </div>
+        {{- end }}
+      </div>
+    </div>
+  </section>
+  {{- end }}
+
+  <!-- Architecture Blueprint -->
+  {{- with .Params.diagramKind }}
+  <section class="mb-9 reveal">
+    {{ partial "svg-architecture.html" (dict "kind" .) }}
+  </section>
+  {{- end }}
+
+  <!-- Relevant Capabilities -->
+  {{- with .Params.capabilities }}
+  <section class="mb-9 reveal">
+    <h2 class="text-2xl sm:text-3xl font-bold font-space text-white mb-6">Core Capabilities</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+      {{- range . }}
+      <a href="{{ .url }}" class="card p-6 block no-underline group" style="text-decoration:none;">
+        <div class="flex items-center gap-3 mb-2.5">
+          <span class="icon-box" style="width:38px;height:38px;">{{ partial "icon.html" (dict "name" (.icon | default "code") "class" "w-4 h-4") }}</span>
+          <h3 class="text-lg font-bold text-white group-hover:text-brand-coral transition-colors m-0">{{ .title }}</h3>
+        </div>
+        <p class="text-sm text-white/65 leading-relaxed mb-3">{{ .detail }}</p>
+        <span class="text-xs font-semibold text-brand-teal">Explore service →</span>
+      </a>
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+
+  <!-- Engagement Examples -->
+  {{- with .Params.examples }}
+  <section class="mb-9 reveal">
+    <h2 class="text-2xl sm:text-3xl font-bold font-space text-white mb-6">Example Sprints</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+      {{- range . }}
+      <div class="card p-6">
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <span class="icon-box-coral" style="width:36px;height:36px;">{{ partial "icon.html" (dict "name" "gauge" "class" "w-4 h-4") }}</span>
+          <span class="tag">{{ .duration }}</span>
+        </div>
+        <h3 class="text-lg font-bold text-white mb-2">{{ .title }}</h3>
+        <p class="text-sm text-white/70 leading-relaxed mb-3">{{ .detail }}</p>
+        <p class="text-xs text-brand-teal font-semibold m-0">Outcome: {{ .outcome }}</p>
+      </div>
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+
+  <!-- Engagement Model -->
+  <section class="mb-9 reveal">
+    <h2 class="text-2xl sm:text-3xl font-bold font-space text-white mb-6">How It Works</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="card p-5"><div class="flex items-center justify-between mb-2.5"><span class="icon-box" style="width:34px;height:34px;">{{ partial "icon.html" (dict "name" "compass" "class" "w-4 h-4") }}</span><span class="text-xs font-bold text-brand-teal">01</span></div><h3 class="text-sm font-bold text-white mb-1">Understand</h3><p class="text-xs text-white/65 m-0">Review goals and bottlenecks.</p></div>
+      <div class="card p-5"><div class="flex items-center justify-between mb-2.5"><span class="icon-box-coral" style="width:34px;height:34px;">{{ partial "icon.html" (dict "name" "eye" "class" "w-4 h-4") }}</span><span class="text-xs font-bold text-brand-coral">02</span></div><h3 class="text-sm font-bold text-white mb-1">Define</h3><p class="text-xs text-white/65 m-0">Lock architecture and scope.</p></div>
+      <div class="card p-5"><div class="flex items-center justify-between mb-2.5"><span class="icon-box" style="width:34px;height:34px;">{{ partial "icon.html" (dict "name" "zap" "class" "w-4 h-4") }}</span><span class="text-xs font-bold text-brand-teal">03</span></div><h3 class="text-sm font-bold text-white mb-1">Implement</h3><p class="text-xs text-white/65 m-0">Ship weekly in your repo.</p></div>
+      <div class="card p-5"><div class="flex items-center justify-between mb-2.5"><span class="icon-box-coral" style="width:34px;height:34px;">{{ partial "icon.html" (dict "name" "check" "class" "w-4 h-4") }}</span><span class="text-xs font-bold text-brand-coral">04</span></div><h3 class="text-sm font-bold text-white mb-1">Hand Over</h3><p class="text-xs text-white/65 m-0">Deliver runbooks and docs.</p></div>
+    </div>
+  </section>
+
+  {{- if .Content }}
+  <section class="mb-9 content-body reveal">
+    {{ .Content }}
+  </section>
+  {{- end }}
+
+  <!-- FAQ -->
+  {{- with .Params.faqs }}
+  <section class="mb-8 reveal">
+    <h2 class="text-2xl sm:text-3xl font-bold font-space text-white mb-6">FAQ</h2>
+    <div class="space-y-3">
+      {{- range . }}
+      <details class="faq-item">
+        <summary>
+          <span>{{ .q }}</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </summary>
+        <div class="faq-body">{{ .a }}</div>
+      </details>
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+</div>
+
+{{ partial "cta-strip.html" (dict
+  "badge" (.Params.badge | default "Next Step")
+  "heading" (.Params.finalCtaHeading | default "Ready to discuss your priorities?")
+  "body" (.Params.finalCtaBody | default "Tell us where your product, infrastructure, or workflow is constrained.")
+  "primaryLabel" (.Params.ctaLabel | default "Discuss Your Project")
+  "primaryUrl" (.Params.ctaUrl | default "/contact/")
+  "secondaryLabel" "View Engagements"
+  "secondaryUrl" "/engagements/"
+) }}
+{{ end }}

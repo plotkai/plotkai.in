@@ -1,18 +1,36 @@
 baseURL = "https://plotkai.in/"
 locale = "en-us"
-title = "Plotkai Interactive: Let's make it happen"
+title = "PlotKai: Product, Cloud, Platform & Applied AI Engineering Studio"
 disableKinds = ["taxonomy", "term"]
 enableGitInfo = true
 
 [params]
-  description = "The Product Tech Partner for Ambitious Startups"
-  author = "Plotkai Interactive"
-  # Set these after deploying cloudflare-worker/ and creating your Turnstile widget
+  brandName = "PlotKai"
+  legalName = "Plotkai Interactive"
+  description = "Founder-led remote-first Indian engineering studio helping startups, technology companies, and growing businesses build reliable software, modernize cloud infrastructure, and ship practical AI."
+  author = "PlotKai"
+  email = "contact@plotkai.in"
+  phone = "+91 90443 99422"
+  linkedin = "https://www.linkedin.com/company/plotkai-interactive/"
+  ogImage = "/img/og-plotkai.png"
+  registeredOffice = "44/1, Adil Nagar, Kursi Road, Lucknow, Uttar Pradesh 226022, India"
+  # Form worker & Turnstile
   contactWorkerUrl = "https://plotkai-contact-worker.dev-utkarsh.workers.dev"
   turnstileSiteKey = "0x4AAAAAAGmRFOwX4jASvJ47"
+  # Configurable analytics & verification
+  gaMeasurementId = "G-GRVQMMXFF5"
+  umamiSrc = "https://stats.plotkai.in/script.js"
+  umamiWebsiteId = "5337bb2f-ddc6-468c-895e-7a54da3e7269"
+  plausibleDomain = ""
+  gscVerification = ""
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+  page = ["HTML"]
 
 [markup.goldmark.renderer]
-unsafe = true
+  unsafe = true
 
 [module]
   [[module.mounts]]
@@ -25,307 +43,234 @@ unsafe = true
     source = "static/img"
     target = "assets/img"
 
-# ==================== Centralized Site Navigation ====================
+# ==================== Main Navigation ====================
 
-# 1. Main Navigation Menu (Desktop & Mobile view)
+[[menu.main]]
+  identifier = "solutions"
+  name = "Who We Help"
+  weight = 10
+
+[[menu.main]]
+  name = "Startup Founders & CTOs"
+  url = "/for-startups/"
+  parent = "solutions"
+  pre = "rocket"
+  weight = 10
+
+[[menu.main]]
+  name = "Growing Tech Companies"
+  url = "/for-technology-companies/"
+  parent = "solutions"
+  pre = "cpu"
+  weight = 20
+
+[[menu.main]]
+  name = "Digitally Growing Businesses"
+  url = "/for-growing-businesses/"
+  parent = "solutions"
+  pre = "briefcase"
+  weight = 30
+
 [[menu.main]]
   identifier = "services"
   name = "Services"
   url = "/services/"
   weight = 20
 
-# Child menu items under Services
 [[menu.main]]
-  name = "Cloud Services"
-  url = "/services/cloud-services/"
+  name = "Product Engineering"
+  url = "/services/product-engineering/"
+  parent = "services"
+  pre = "code"
+  weight = 10
+
+[[menu.main]]
+  name = "Cloud Engineering"
+  url = "/services/cloud-engineering/"
   parent = "services"
   pre = "cloud"
-  weight = 10
+  weight = 20
 
 [[menu.main]]
   name = "Platform Engineering"
   url = "/services/platform-engineering/"
   parent = "services"
   pre = "cpu"
-  weight = 15
-
-[[menu.main]]
-  name = "Product Engineering"
-  url = "/services/product-engineering/"
-  parent = "services"
-  pre = "code"
-  weight = 18
-
-[[menu.main]]
-  name = "Artificial Intelligence & Data"
-  url = "/services/artificial-intelligence-ai-ml/"
-  parent = "services"
-  pre = "brain"
-  weight = 20
-
-[[menu.main]]
-  name = "Observability Solutions"
-  url = "/services/observability-solution/"
-  parent = "services"
-  pre = "eye"
-  weight = 22
-
-[[menu.main]]
-  name = "Application Modernization"
-  url = "/services/application-modernization/"
-  parent = "services"
-  pre = "refresh"
-  weight = 25
-
-[[menu.main]]
-  name = "Site Reliability Engineering"
-  url = "/services/site-reliability-engineering/"
-  parent = "services"
-  pre = "heartbeat"
-  weight = 28
-
-[[menu.main]]
-  name = "Cybersecurity"
-  url = "/services/cybersecurity/"
-  parent = "services"
-  pre = "shield"
   weight = 30
 
-#Services End
-
 [[menu.main]]
-  identifier = "case-studies"
-  name = "Case Studies"
-  url = "/case-studies/"
+  name = "Applied AI & Automation"
+  url = "/services/ai-automation/"
+  parent = "services"
+  pre = "brain"
   weight = 40
 
 [[menu.main]]
-  identifier = "products"
-  name = "Products"
-  url = "/products/"
-  weight = 50
+  identifier = "engagements"
+  name = "Engagements"
+  url = "/engagements/"
+  weight = 30
 
-# Child menu items under Products
 [[menu.main]]
-  name = "Vealth.in"
-  url = "/products/vealth.in-track-your-wealth-trajectory/"
-  parent = "products"
-  pre = "trending-up"
+  name = "Cloud & Infrastructure Assessment"
+  url = "/engagements/cloud-assessment/"
+  parent = "engagements"
+  pre = "eye"
   weight = 10
 
 [[menu.main]]
-  name = "Remainder"
-  url = "/products/remainder-android-game/"
-  parent = "products"
-  pre = "gamepad"
-  weight = 15
-
-[[menu.main]]
-  name = "Modern Hindu Baby Names"
-  url = "/products/modern-hindu-baby-names/"
-  parent = "products"
-  pre = "book-open"
+  name = "Platform Engineering Accelerator"
+  url = "/engagements/platform-accelerator/"
+  parent = "engagements"
+  pre = "git-branch"
   weight = 20
 
 [[menu.main]]
-  name = "aihost.info"
-  url = "/products/aihost.info-mcp-registry/"
-  parent = "products"
-  pre = "globe"
-  weight = 25
-
-[[menu.main]]
-  name = "Babylogs"
-  url = "/products/babylogs-track-baby-growth/"
-  parent = "products"
-  pre = "heart"
+  name = "Product Engineering Sprint"
+  url = "/engagements/product-sprint/"
+  parent = "engagements"
+  pre = "code"
   weight = 30
 
 [[menu.main]]
-  name = "Chowk"
-  url = "/products/chowk-hyperlocal-networking-for-creators/"
-  parent = "products"
-  pre = "map-pin"
-  weight = 35
-
-[[menu.main]]
-  name = "FinFunnel"
-  url = "/products/finfunnel-income-distribution-planner/"
-  parent = "products"
-  pre = "funnel"
+  name = "Applied AI Implementation"
+  url = "/engagements/ai-implementation/"
+  parent = "engagements"
+  pre = "brain"
   weight = 40
 
 [[menu.main]]
-  name = "FoundersCube"
-  url = "/products/founders-cube/"
-  parent = "products"
-  pre = "box"
-  weight = 45
-
-[[menu.main]]
-  name = "IdeaVault"
-  url = "/products/idea-vault-startup-evaluator/"
-  parent = "products"
-  pre = "lightbulb"
-  weight = 50
-
-[[menu.main]]
-  name = "Vitaran"
-  url = "/products/vitaran-smtp-orchestrator/"
-  parent = "products"
-  pre = "mail"
-  weight = 55
+  identifier = "work"
+  name = "Work"
+  url = "/work/"
+  weight = 40
 
 [[menu.main]]
   identifier = "blog"
-  name = "Blog"
+  name = "Insights"
   url = "/blog/"
-  weight = 70
+  weight = 50
 
 [[menu.main]]
   identifier = "company"
   name = "Company"
-  weight = 80
+  weight = 60
 
-# Child menu items under Company
 [[menu.main]]
-  name = "About Us"
+  name = "About PlotKai"
   url = "/about-us/"
   parent = "company"
   pre = "users"
   weight = 10
 
 [[menu.main]]
-  name = "Our People"
-  url = "/team/"
-  parent = "company"
-  pre = "users"
-  weight = 15
-
-[[menu.main]]
-  name = "Our Methodology"
+  name = "Engineering Methodology"
   url = "/our-methodology/"
   parent = "company"
   pre = "git-branch"
   weight = 20
 
 [[menu.main]]
-  name = "Partnerships"
-  url = "/partners/"
+  name = "Capability Statement"
+  url = "/capability-statement/"
   parent = "company"
-  pre = "handshake"
+  pre = "book-open"
   weight = 30
 
 [[menu.main]]
-  name = "Careers"
-  url = "/careers/"
+  name = "Ecosystem & Verification"
+  url = "/partners/"
   parent = "company"
-  pre = "briefcase"
+  pre = "handshake"
   weight = 40
 
-[[menu.main]]
-  identifier = "contact"
-  name = "Contact Us"
-  weight = 90
+# ==================== Footer Menus ====================
 
-# Child menu items under Contact Us
-[[menu.main]]
-  name = "Contact Us"
-  url = "/contact/"
-  parent = "contact"
-  pre = "mail"
-  weight = 5
-
-[[menu.main]]
-  name = "Free Consultation"
-  url = "/free-consultation/"
-  parent = "contact"
-  pre = "calendar"
+[[menu.footer_solutions]]
+  name = "For Startups"
+  url = "/for-startups/"
   weight = 10
 
-# 2. Footer Menu: Services Group
-[[menu.footer_services]]
-  name = "Cloud Services"
-  url = "/services/cloud-services/"
-  weight = 10
-
-[[menu.footer_services]]
-  name = "Platform Engineering"
-  url = "/services/platform-engineering/"
+[[menu.footer_solutions]]
+  name = "For Technology Companies"
+  url = "/for-technology-companies/"
   weight = 20
+
+[[menu.footer_solutions]]
+  name = "For Growing Businesses"
+  url = "/for-growing-businesses/"
+  weight = 30
+
+[[menu.footer_solutions]]
+  name = "Capability Statement"
+  url = "/capability-statement/"
+  weight = 40
 
 [[menu.footer_services]]
   name = "Product Engineering"
   url = "/services/product-engineering/"
+  weight = 10
+
+[[menu.footer_services]]
+  name = "Cloud Engineering"
+  url = "/services/cloud-engineering/"
+  weight = 20
+
+[[menu.footer_services]]
+  name = "Platform Engineering"
+  url = "/services/platform-engineering/"
   weight = 30
 
 [[menu.footer_services]]
-  name = "AI & Data"
-  url = "/services/artificial-intelligence-ai-ml/"
+  name = "Applied AI & Automation"
+  url = "/services/ai-automation/"
   weight = 40
 
-[[menu.footer_services]]
-  name = "Observability"
-  url = "/services/observability-solution/"
-  weight = 50
+[[menu.footer_engagements]]
+  name = "All Engagements"
+  url = "/engagements/"
+  weight = 5
 
-[[menu.footer_services]]
-  name = "App Modernization"
-  url = "/services/application-modernization/"
-  weight = 60
+[[menu.footer_engagements]]
+  name = "Cloud Assessment"
+  url = "/engagements/cloud-assessment/"
+  weight = 10
 
-[[menu.footer_services]]
-  name = "SRE Solutions"
-  url = "/services/site-reliability-engineering/"
-  weight = 70
+[[menu.footer_engagements]]
+  name = "Platform Accelerator"
+  url = "/engagements/platform-accelerator/"
+  weight = 20
 
-[[menu.footer_services]]
-  name = "Cybersecurity"
-  url = "/services/cybersecurity/"
-  weight = 80
+[[menu.footer_engagements]]
+  name = "Product Sprint"
+  url = "/engagements/product-sprint/"
+  weight = 30
 
-# 3. Footer Menu: Company Group
+[[menu.footer_engagements]]
+  name = "AI Implementation"
+  url = "/engagements/ai-implementation/"
+  weight = 40
+
 [[menu.footer_company]]
-  name = "About Us"
+  name = "About PlotKai"
   url = "/about-us/"
   weight = 10
 
 [[menu.footer_company]]
-  name = "Our Methodology"
-  url = "/our-methodology/"
+  name = "Work & Projects"
+  url = "/work/"
   weight = 20
 
 [[menu.footer_company]]
-  name = "Product Portfolio"
-  url = "/products/"
-  weight = 30
-
-[[menu.footer_company]]
-  name = "Client Case Studies"
-  url = "/case-studies/"
-  weight = 40
-
-[[menu.footer_company]]
-  name = "Partnerships"
-  url = "/partners/"
-  weight = 50
-
-[[menu.footer_company]]
-  name = "Our Team"
-  url = "/team/"
-  weight = 60
-
-[[menu.footer_company]]
-  name = "Blog"
+  name = "Insights"
   url = "/blog/"
-  weight = 70
+  weight = 30
 
 [[menu.footer_company]]
   name = "Contact Us"
   url = "/contact/"
-  weight = 80
+  weight = 40
 
-# 4. Footer Menu: Legal Group
 [[menu.footer_legal]]
   name = "Privacy Policy"
   url = "/privacy/"
@@ -336,13 +281,12 @@ unsafe = true
   url = "/terms/"
   weight = 20
 
-# 5. Footer Menu: Others Group
-[[menu.footer_others]]
+[[menu.footer_legal]]
   name = "Careers"
   url = "/careers/"
-  weight = 10
+  weight = 30
 
-[[menu.footer_others]]
-  name = "Employee Login"
+[[menu.footer_legal]]
+  name = "Employee Portal"
   url = "/login/"
-  weight = 20
+  weight = 40

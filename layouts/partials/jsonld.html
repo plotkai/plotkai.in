@@ -1,0 +1,91 @@
+{{- $org := dict
+  "@context" "https://schema.org"
+  "@type" "Organization"
+  "name" "PlotKai"
+  "legalName" (site.Params.legalName | default "Plotkai Interactive")
+  "url" site.BaseURL
+  "logo" ("/img/plotkai-logo-square.png" | absURL)
+  "email" (site.Params.email | default "contact@plotkai.in")
+  "telephone" (site.Params.phone | default "+91 90443 99422")
+  "address" (dict
+    "@type" "PostalAddress"
+    "streetAddress" "44/1, Adil Nagar, Kursi Road"
+    "addressLocality" "Lucknow"
+    "addressRegion" "Uttar Pradesh"
+    "postalCode" "226022"
+    "addressCountry" "IN"
+  )
+  "sameAs" (slice
+    "https://www.linkedin.com/company/plotkai-interactive/"
+    "https://x.com/plotkai_in"
+  )
+-}}
+<script type="application/ld+json">{{ $org | jsonify | safeJS }}</script>
+
+{{- if .IsHome -}}
+  {{- $profService := dict
+    "@context" "https://schema.org"
+    "@type" "ProfessionalService"
+    "name" "PlotKai"
+    "url" site.BaseURL
+    "description" site.Params.description
+    "email" (site.Params.email | default "contact@plotkai.in")
+    "areaServed" (slice "IN" "Global")
+    "serviceType" (slice "Product Engineering" "Cloud Engineering" "Platform Engineering" "Applied AI and Workflow Automation")
+  -}}
+<script type="application/ld+json">{{ $profService | jsonify | safeJS }}</script>
+{{- end -}}
+
+{{- if and (eq .Section "services") .IsPage -}}
+  {{- $serviceSchema := dict
+    "@context" "https://schema.org"
+    "@type" "Service"
+    "name" .Title
+    "description" (.Description | default .Params.excerpt | default site.Params.description)
+    "url" .Permalink
+    "provider" (dict
+      "@type" "Organization"
+      "name" "PlotKai"
+      "url" site.BaseURL
+    )
+    "areaServed" "IN"
+  -}}
+<script type="application/ld+json">{{ $serviceSchema | jsonify | safeJS }}</script>
+{{- end -}}
+
+{{- if and (eq .Section "blog") .IsPage -}}
+  {{- $img := (.Params.featuredImage | default site.Params.ogImage | default "/img/og-plotkai.png") | absURL -}}
+  {{- $article := dict
+    "@context" "https://schema.org"
+    "@type" "Article"
+    "headline" .Title
+    "description" (.Description | default .Params.excerpt | default site.Params.description)
+    "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00")
+    "dateModified" ((.Lastmod | default .Date).Format "2006-01-02T15:04:05Z07:00")
+    "image" $img
+    "mainEntityOfPage" .Permalink
+    "author" (dict "@type" "Organization" "name" "PlotKai")
+    "publisher" (dict
+      "@type" "Organization"
+      "name" "PlotKai"
+      "logo" (dict "@type" "ImageObject" "url" ("/img/plotkai-logo-square.png" | absURL))
+    )
+  -}}
+<script type="application/ld+json">{{ $article | jsonify | safeJS }}</script>
+{{- end -}}
+
+{{- if not .IsHome -}}
+  {{- $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" site.BaseURL) -}}
+  {{- $pos := 2 -}}
+  {{- if and .Parent (not .Parent.IsHome) -}}
+    {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" .Parent.Title "item" .Parent.Permalink) -}}
+    {{- $pos = add $pos 1 -}}
+  {{- end -}}
+  {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" .Title "item" .Permalink) -}}
+  {{- $breadcrumbList := dict
+    "@context" "https://schema.org"
+    "@type" "BreadcrumbList"
+    "itemListElement" $crumbs
+  -}}
+<script type="application/ld+json">{{ $breadcrumbList | jsonify | safeJS }}</script>
+{{- end -}}

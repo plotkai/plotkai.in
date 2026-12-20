@@ -1,0 +1,168 @@
+{{ define "bodyclass" }}inner-page{{ end }}
+{{ define "main" }}
+<div class="max-w-6xl mx-auto px-6 py-8 md:py-10 print-sheet">
+  {{ partial "breadcrumbs.html" . }}
+
+  <!-- Executive Header -->
+  <section class="mb-10 flex flex-col md:flex-row md:items-end justify-between gap-6 reveal">
+    <div>
+      <span class="badge mb-3">{{ .Params.badge | default "Executive Overview" }}</span>
+      <h1 class="text-3xl sm:text-5xl font-extrabold font-space text-white leading-tight mb-3">
+        {{ .Title }}
+      </h1>
+      <p class="text-base sm:text-lg text-white/75 max-w-2xl leading-relaxed m-0">
+        {{ .Params.excerpt | default .Description }}
+      </p>
+    </div>
+    <div class="no-print flex flex-wrap gap-3 self-start md:self-auto">
+      <button type="button" onclick="window.print()" class="btn-primary text-sm cursor-pointer">
+        Download / Print PDF
+      </button>
+      <a href="/contact/" class="btn-outline text-sm">Discuss Your Project</a>
+    </div>
+  </section>
+
+  <!-- Studio Snapshot Strip -->
+  <section class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-10 reveal">
+    <div class="card print-card p-5">
+      <div class="text-[11px] font-bold uppercase tracking-wider text-brand-teal mb-1">Studio</div>
+      <div class="text-base font-bold text-white">PlotKai</div>
+      <div class="text-xs text-white/60 mt-1">Plotkai Interactive (India)</div>
+    </div>
+    <div class="card print-card p-5">
+      <div class="text-[11px] font-bold uppercase tracking-wider text-brand-coral mb-1">Operating Model</div>
+      <div class="text-base font-bold text-white">Remote-First</div>
+      <div class="text-xs text-white/60 mt-1">Founder-led engineering</div>
+    </div>
+    <div class="card print-card p-5">
+      <div class="text-[11px] font-bold uppercase tracking-wider text-brand-teal mb-1">Verification</div>
+      <div class="text-base font-bold text-white">D&amp;B D-U-N-S</div>
+      <div class="text-xs text-white/60 mt-1">Google for Startups 2025-27</div>
+    </div>
+    <div class="card print-card p-5">
+      <div class="text-[11px] font-bold uppercase tracking-wider text-brand-coral mb-1">Direct Contact</div>
+      <div class="text-base font-bold text-white">contact@plotkai.in</div>
+      <div class="text-xs text-white/60 mt-1">plotkai.in</div>
+    </div>
+  </section>
+
+  <!-- 4 Core Capabilities -->
+  <section class="mb-10 reveal">
+    <h2 class="text-2xl font-bold font-space text-white mb-5">Core Engineering Capabilities</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+      <div class="card print-card p-6">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="icon-box">{{ partial "icon.html" (dict "name" "code") }}</span>
+          <h3 class="text-lg font-bold text-white m-0">01 · Product Engineering</h3>
+        </div>
+        <p class="text-sm text-white/70 m-0 leading-relaxed">MVP development, backend &amp; API engineering, web/mobile applications, application modernization, and system integrations.</p>
+      </div>
+      <div class="card print-card p-6">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="icon-box-coral">{{ partial "icon.html" (dict "name" "cloud") }}</span>
+          <h3 class="text-lg font-bold text-white m-0">02 · Cloud Engineering</h3>
+        </div>
+        <p class="text-sm text-white/70 m-0 leading-relaxed">AWS, GCP, and Azure architecture, Terraform/OpenTofu IaC, migrations, security baselines, and FinOps cost optimization.</p>
+      </div>
+      <div class="card print-card p-6">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="icon-box">{{ partial "icon.html" (dict "name" "layers") }}</span>
+          <h3 class="text-lg font-bold text-white m-0">03 · Platform Engineering</h3>
+        </div>
+        <p class="text-sm text-white/70 m-0 leading-relaxed">Kubernetes operations, CI/CD automation, GitOps (ArgoCD/Flux), OpenTelemetry observability, and developer workflow design.</p>
+      </div>
+      <div class="card print-card p-6">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="icon-box-coral">{{ partial "icon.html" (dict "name" "brain") }}</span>
+          <h3 class="text-lg font-bold text-white m-0">04 · Applied AI &amp; Automation</h3>
+        </div>
+        <p class="text-sm text-white/70 m-0 leading-relaxed">Production LLM integrations, Retrieval-Augmented Generation (RAG), document extraction, evaluation harnesses, and guardrails.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who We Serve -->
+  <section class="mb-10 reveal">
+    <h2 class="text-2xl font-bold font-space text-white mb-5">Target Customer Segments</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+      <div class="card print-card p-6">
+        <div class="flex items-center gap-2.5 mb-3">
+          <span class="icon-box-coral" style="width:36px;height:36px;">{{ partial "icon.html" (dict "name" "rocket" "class" "w-4 h-4") }}</span>
+          <h3 class="text-base font-bold text-white m-0">Startup Founders &amp; CTOs</h3>
+        </div>
+        <p class="text-xs text-brand-teal font-semibold mb-2">5-40 employees</p>
+        <p class="text-xs text-white/70 m-0 leading-relaxed">Shipping MVPs and v2 architectures, stabilizing cloud spend, and integrating practical AI without hiring overhead.</p>
+      </div>
+      <div class="card print-card p-6">
+        <div class="flex items-center gap-2.5 mb-3">
+          <span class="icon-box" style="width:36px;height:36px;">{{ partial "icon.html" (dict "name" "cpu" "class" "w-4 h-4") }}</span>
+          <h3 class="text-base font-bold text-white m-0">Growing Tech Companies</h3>
+        </div>
+        <p class="text-xs text-brand-teal font-semibold mb-2">30-200 employees</p>
+        <p class="text-xs text-white/70 m-0 leading-relaxed">Untangling Kubernetes complexity, CI/CD bottlenecks, observability gaps, and production AI rollouts.</p>
+      </div>
+      <div class="card print-card p-6">
+        <div class="flex items-center gap-2.5 mb-3">
+          <span class="icon-box" style="width:36px;height:36px;">{{ partial "icon.html" (dict "name" "building" "class" "w-4 h-4") }}</span>
+          <h3 class="text-base font-bold text-white m-0">Growing Businesses</h3>
+        </div>
+        <p class="text-xs text-brand-teal font-semibold mb-2">20-150 employees</p>
+        <p class="text-xs text-white/70 m-0 leading-relaxed">Replacing manual spreadsheets and disconnected tools across logistics, e-commerce, D2C, and services.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Packaged Entry Engagements -->
+  <section class="mb-10 reveal">
+    <div class="flex flex-wrap items-end justify-between gap-2 mb-5">
+      <h2 class="text-2xl font-bold font-space text-white m-0">Packaged Entry Engagements</h2>
+      <span class="text-xs text-white/60">Paid, scope-based engagements · Final pricing depends on complexity</span>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+      <div class="card print-card p-6 border-brand-coral/35">
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-coral">Lead Entry Offer</span>
+          <span class="text-xs font-semibold text-white/70">1-2 weeks</span>
+        </div>
+        <h3 class="text-lg font-bold text-white mb-1.5">Cloud Assessment</h3>
+        <p class="text-xs text-white/70 m-0 leading-relaxed">Read-only review of cloud architecture, cost drivers, reliability risks, and security gaps with a 30/60/90-day roadmap.</p>
+      </div>
+      <div class="card print-card p-6">
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-teal">DevOps &amp; Platform</span>
+          <span class="text-xs font-semibold text-white/70">3-6 weeks</span>
+        </div>
+        <h3 class="text-lg font-bold text-white mb-1.5">Platform Accelerator</h3>
+        <p class="text-xs text-white/70 m-0 leading-relaxed">CI/CD pipelines, Infrastructure as Code, Kubernetes hardening, observability, and handover runbooks.</p>
+      </div>
+      <div class="card print-card p-6">
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-teal">Software Delivery</span>
+          <span class="text-xs font-semibold text-white/70">4-8 weeks</span>
+        </div>
+        <h3 class="text-lg font-bold text-white mb-1.5">Product Sprint</h3>
+        <p class="text-xs text-white/70 m-0 leading-relaxed">Technical discovery, architecture, full-stack build, deployment, and documented code handover.</p>
+      </div>
+      <div class="card print-card p-6">
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-coral">Applied AI</span>
+          <span class="text-xs font-semibold text-white/70">2-6 weeks</span>
+        </div>
+        <h3 class="text-lg font-bold text-white mb-1.5">AI Implementation</h3>
+        <p class="text-xs text-white/70 m-0 leading-relaxed">Use-case scoping, RAG or workflow integration, benchmark evaluation, guardrails, and production rollout.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Retainers & Next Steps -->
+  <section class="card print-card p-6 border-brand-teal/30 bg-brand-teal/5 flex flex-col md:flex-row md:items-center justify-between gap-4 reveal">
+    <div>
+      <h3 class="text-lg font-bold text-white mb-1">Post-Implementation Engineering Retainers</h3>
+      <p class="text-xs text-white/75 m-0">Starter, Growth, and Partner monthly retainers available after delivery with defined hours and response SLAs.</p>
+    </div>
+    <div class="no-print flex-shrink-0">
+      <a href="/contact/" class="btn-primary text-sm">Request Tailored Proposal</a>
+    </div>
+  </section>
+</div>
+{{ end }}

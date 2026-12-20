@@ -527,8 +527,9 @@ excerpt: "High level overview of the plotkai methodology"
     </div>
   </div>
 </div>
-<div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:56px;margin-bottom:32px;">
+<div style="display:flex;gap:16px;justify-content:flex-start;flex-wrap:wrap;margin-top:40px;margin-bottom:16px;">
+  <a href="/contact/" class="btn-primary">Discuss Your Project</a>
   <a href="/free-consultation/" class="btn-outline" id="about-schedule-consultation">
-    Schedule a Free Consultation
+    Book a Discovery Call
   </a>
 </div>

@@ -1,6 +1,6 @@
 ---
-title: "Startup Success Stories"
-excerpt: "How we solve problems for our customers and help them succeed."
+title: "Documented Implementations"
+excerpt: "Architecture breakdowns of deployed systems, covering full-stack commerce and automated cloud delivery."
 type: "case-studies"
-badge: "Case Studies"
+badge: "Implementations"
 ---

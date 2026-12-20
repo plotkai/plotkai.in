@@ -1,212 +1,74 @@
 {{ define "bodyclass" }}inner-page{{ end }}
 {{ define "main" }}
-<div class="max-w-7xl mx-auto px-6 py-16">
-  <div class="reveal mb-3">
-    <span class="badge">{{ .Params.badge | default "Services" }}</span>
+<div class="max-w-6xl mx-auto px-6 py-8 md:py-10">
+  {{ partial "breadcrumbs.html" . }}
+
+  <div class="reveal mb-8 max-w-3xl">
+    <span class="badge mb-4">{{ .Params.badge | default "Capabilities" }}</span>
+    <h1 class="text-3xl sm:text-5xl font-extrabold font-space text-white leading-tight mb-4">
+      {{ .Title }}
+    </h1>
+    <p class="text-base sm:text-lg text-white/75 leading-relaxed m-0">
+      {{ .Params.excerpt }}
+    </p>
   </div>
-  <h1 class="reveal text-4xl md:text-5xl lg:text-6xl font-black font-space tracking-tight mb-4 bg-gradient-to-r from-white via-white to-white/70 bg-clip-text text-transparent">
-    {{ .Title }}
-  </h1>
-  <div class="divider reveal"></div>
-  <p class="reveal text-lg md:text-xl text-white/60 mb-8 max-w-3xl leading-relaxed">
-    {{ .Params.excerpt }}
-  </p>
 
-  {{- $tags := slice -}}
-  {{- range .Pages -}}
-    {{- with .Params.tags -}}
-      {{- range . -}}
-        {{- $tags = $tags | append (lower .) -}}
-      {{- end -}}
-    {{- end -}}
-  {{- end -}}
-  {{- $unique_tags := $tags | uniq | sort -}}
-
-  {{- if $unique_tags -}}
-  <div class="reveal mb-10" style="animation-delay: 0.1s;">
-    <button type="button" id="tags-toggle-btn" class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-white/40 hover:text-white transition-colors duration-200 focus:outline-none bg-transparent border-0 cursor-pointer p-0 mb-3">
-      <span>Filter by Tags</span>
-      <svg class="w-3.5 h-3.5 transition-transform duration-300 transform opacity-60" id="tags-toggle-chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
-        <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
-      </svg>
-    </button>
-    <div class="tags-container overflow-hidden" id="tags-filter-container">
-      <div class="flex flex-wrap gap-2.5 pt-1 pb-3">
-        {{- range $unique_tags -}}
-        <button type="button" 
-          class="tag-filter-btn px-4 py-1.5 rounded-full text-xs font-semibold border border-white/10 bg-white/5 text-white/60 hover:border-brand-teal/50 hover:text-brand-teal transition-all duration-300 cursor-pointer focus:outline-none"
-          data-tag="{{ . }}">
-          #{{ . }}
-        </button>
-        {{- end -}}
-      </div>
-    </div>
-  </div>
-  {{- end -}}
-
-  <!-- Premium Responsive Square Cards Grid -->
-  <div class="relative min-h-[200px]">
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-      {{ range .Pages }}
-      {{- $card_tags := slice -}}
-      {{- with .Params.tags -}}
-        {{- range . -}}
-          {{- $card_tags = $card_tags | append (lower .) -}}
-        {{- end -}}
-      {{- end -}}
-      <a href="{{ .RelPermalink }}" class="service-card relative aspect-square block overflow-hidden rounded-3xl border border-white/10 group shadow-2xl transition-all duration-300 hover:border-brand-teal/40 hover:-translate-y-1.5 hover:shadow-2xl hover:shadow-brand-teal/5 reveal" id="post-{{ .File.UniqueID }}" data-tags="{{ delimit $card_tags "," }}">
-        <!-- Background Image -->
-        {{ $image := .Params.featuredImage | default "/img/services/default.png" }}
-        {{ partial "opt-img.html" (dict "src" $image "alt" .Title "width" 720 "loading" "lazy" "class" "absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105") }}
-        
-        <!-- Premium Dark/Teal Overlay Gradient for text readability -->
-        <div class="absolute inset-0 bg-gradient-to-t from-[#091517] via-[#091517]/50 to-transparent opacity-90 transition-opacity duration-300 group-hover:opacity-95"></div>
-        
-        <!-- Card Content -->
-        <div class="absolute inset-0 p-8 flex flex-col justify-end z-10">
-          <h3 class="text-xl md:text-2xl font-bold font-space text-white mb-2 transition-colors duration-200 group-hover:text-brand-teal">{{ .Title }}</h3>
-          <p class="text-sm md:text-base text-white/75 line-clamp-3 leading-relaxed">{{ .Params.excerpt }}</p>
+  <!-- Primary 4 Services -->
+  <section class="mb-9">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      {{ range where .Pages "Params.coreService" true }}
+      <a href="{{ .RelPermalink }}" class="card reveal block no-underline group flex flex-col justify-between" style="text-decoration:none;">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <span class="icon-box">{{ partial "icon.html" (dict "name" (.Params.icon | default "code")) }}</span>
+            <div>
+              <div class="text-[11px] font-bold uppercase tracking-wider text-brand-teal">{{ .Params.pillarTag | default "Core Practice" }}</div>
+              <h2 class="text-xl font-bold font-space text-white group-hover:text-brand-coral transition-colors m-0">{{ .Title }}</h2>
+            </div>
+          </div>
+          <p class="text-sm text-white/70 leading-relaxed mb-4">{{ .Params.excerpt }}</p>
+          {{- with .Params.capabilities }}
+          <ul class="text-xs text-white/65 space-y-1.5 mb-5">
+            {{- range first 4 . }}
+            <li>• {{ .title }}</li>
+            {{- end }}
+          </ul>
+          {{- end }}
         </div>
+        <span class="text-xs font-semibold text-brand-teal group-hover:text-brand-coral">Explore {{ .Title }} →</span>
       </a>
       {{ end }}
     </div>
+  </section>
 
-    <div class="no-posts-found">
-      <div class="flex flex-col items-center justify-center text-center">
-        <svg class="w-12 h-12 text-white/30 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z" />
-        </svg>
-        <h3 class="text-lg font-bold text-white/90 mb-1">No matches found</h3>
-        <p class="text-sm text-white/50 max-w-xs">We couldn't find any services matching all the selected tags. Try adjusting your filters.</p>
-        <button type="button" id="clear-filters-btn" class="mt-4 px-4 py-2 text-xs font-semibold bg-brand-teal text-white rounded-full hover:bg-brand-teal/90 transition-all shadow-md shadow-brand-teal/20">
-          Reset Filters
-        </button>
-      </div>
+  <!-- Specialized Supporting Practices -->
+  {{- $supporting := where .Pages "Params.coreService" "ne" true -}}
+  {{- if $supporting -}}
+  <section class="mb-8 reveal">
+    <h2 class="text-2xl font-bold font-space text-white mb-2">Supporting Practices</h2>
+    <p class="text-sm text-white/60 mb-6">Targeted disciplines delivered inside our Cloud, Platform, and Product engagements.</p>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      {{ range $supporting }}
+      <a href="{{ .RelPermalink }}" class="card p-5 block no-underline group" style="text-decoration:none;">
+        <div class="flex items-center gap-2.5 mb-2.5">
+          <span class="icon-box-coral" style="width:34px;height:34px;">{{ partial "icon.html" (dict "name" (.Params.icon | default "shield") "class" "w-4 h-4") }}</span>
+          <h3 class="text-sm font-bold text-white group-hover:text-brand-coral transition-colors m-0">{{ .Title }}</h3>
+        </div>
+        <p class="text-xs text-white/65 leading-relaxed m-0">{{ .Params.excerpt }}</p>
+      </a>
+      {{ end }}
     </div>
-  </div>
+  </section>
+  {{- end -}}
 </div>
 
-<style>
-  .tags-container {
-    max-height: 0;
-    opacity: 0;
-    transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.25s ease;
-  }
-  
-  .tags-container.expanded {
-    max-height: 500px;
-    opacity: 1;
-  }
-
-  #tags-toggle-chevron.rotate-180 {
-    transform: rotate(180deg);
-  }
-
-  .tag-filter-btn {
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  }
-  .tag-filter-btn.active {
-    background-color: var(--brand-teal, #008080) !important;
-    border-color: var(--brand-teal, #008080) !important;
-    color: #ffffff !important;
-    box-shadow: 0 4px 15px rgba(0, 128, 128, 0.35);
-    transform: translateY(-1px) scale(1.05);
-  }
-  
-  .service-card {
-    transition: opacity 0.4s ease, transform 0.4s ease;
-  }
-  
-  .service-card.filtered-out {
-    opacity: 0;
-    transform: scale(0.95);
-    pointer-events: none;
-    display: none !important;
-  }
-  
-  .no-posts-found {
-    display: none;
-    border: 1px dashed rgba(255, 255, 255, 0.1);
-    background: rgba(255, 255, 255, 0.02);
-    border-radius: 16px;
-    padding: 48px 24px;
-    margin-top: 20px;
-    animation: fadeIn 0.4s ease forwards;
-  }
-</style>
-
-<script>
-  document.addEventListener('DOMContentLoaded', () => {
-    const tagsToggleBtn = document.getElementById('tags-toggle-btn');
-    const tagsContainer = document.getElementById('tags-filter-container');
-    const tagsChevron = document.getElementById('tags-toggle-chevron');
-
-    if (tagsToggleBtn && tagsContainer) {
-      tagsToggleBtn.addEventListener('click', () => {
-        const isExpanded = tagsContainer.classList.contains('expanded');
-        if (isExpanded) {
-          tagsContainer.classList.remove('expanded');
-          tagsChevron.classList.remove('rotate-180');
-        } else {
-          tagsContainer.classList.add('expanded');
-          tagsChevron.classList.add('rotate-180');
-        }
-      });
-    }
-
-    const filterButtons = document.querySelectorAll('.tag-filter-btn');
-    const serviceCards = document.querySelectorAll('.service-card');
-    const emptyState = document.querySelector('.no-posts-found');
-    const clearBtn = document.getElementById('clear-filters-btn');
-    const activeTags = new Set();
-
-    function updateFilters() {
-      let visibleCount = 0;
-
-      serviceCards.forEach(card => {
-        const cardTagsStr = card.getAttribute('data-tags') || '';
-        const cardTags = cardTagsStr ? cardTagsStr.split(',') : [];
-
-        // AND Filtering: must contain every selected tag
-        const isMatch = Array.from(activeTags).every(tag => cardTags.includes(tag));
-
-        if (isMatch) {
-          card.classList.remove('filtered-out');
-          visibleCount++;
-        } else {
-          card.classList.add('filtered-out');
-        }
-      });
-
-      // Toggle Empty State
-      if (visibleCount === 0 && activeTags.size > 0) {
-        emptyState.style.display = 'block';
-      } else {
-        emptyState.style.display = 'none';
-      }
-    }
-
-    filterButtons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        const tag = btn.getAttribute('data-tag');
-        if (activeTags.has(tag)) {
-          activeTags.delete(tag);
-          btn.classList.remove('active');
-        } else {
-          activeTags.add(tag);
-          btn.classList.add('active');
-        }
-        updateFilters();
-      });
-    });
-
-    if (clearBtn) {
-      clearBtn.addEventListener('click', () => {
-        activeTags.clear();
-        filterButtons.forEach(btn => btn.classList.remove('active'));
-        updateFilters();
-      });
-    }
-  });
-</script>
+{{ partial "cta-strip.html" (dict
+  "badge" "Start With Clarity"
+  "heading" "Need clarity before committing to a build?"
+  "body" "Begin with a focused 1-2 week Cloud Assessment or book a discovery call."
+  "primaryLabel" "Discuss Your Project"
+  "primaryUrl" "/contact/"
+  "secondaryLabel" "Explore Engagements"
+  "secondaryUrl" "/engagements/"
+) }}
 {{ end }}

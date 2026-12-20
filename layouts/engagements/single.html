@@ -1,0 +1,121 @@
+{{ define "bodyclass" }}inner-page{{ end }}
+{{ define "main" }}
+<div class="max-w-6xl mx-auto px-6 py-8 md:py-10">
+  {{ partial "breadcrumbs.html" . }}
+
+  <section class="mb-8 reveal">
+    <div class="flex flex-wrap items-center gap-3 mb-4">
+      <span class="{{ if .Params.isLead }}icon-box-coral{{ else }}icon-box{{ end }}">{{ partial "icon.html" (dict "name" (.Params.icon | default "eye")) }}</span>
+      <span class="badge">{{ .Params.offerBadge | default "Engagement" }}</span>
+      {{- with .Params.duration }}
+      <span class="text-xs font-semibold px-3 py-1 rounded-full bg-white/5 border border-white/15 text-white/80">Duration: {{ . }}</span>
+      {{- end }}
+    </div>
+
+    <h1 class="text-3xl sm:text-5xl font-extrabold font-space text-white leading-tight mb-4 max-w-3xl">
+      {{ .Title }}
+    </h1>
+    <p class="text-base sm:text-lg text-white/75 leading-relaxed mb-6 max-w-3xl">
+      {{ .Params.excerpt | default .Description }}
+    </p>
+
+    <div class="p-4 rounded-xl bg-white/[0.04] border border-brand-teal/30 mb-7 max-w-3xl flex items-start gap-3">
+      <span class="text-brand-teal mt-0.5 flex-shrink-0">{{ partial "icon.html" (dict "name" "shield" "class" "w-4 h-4") }}</span>
+      <p class="text-sm text-white/85 m-0">
+        <strong class="text-brand-teal">Commercial Model:</strong> Paid, scope-defined engagement. Final pricing depends on complexity; request a tailored proposal.
+      </p>
+    </div>
+
+    <div class="flex flex-wrap gap-3.5">
+      <a href="/contact/?engagement={{ .File.BaseFileName | urlquery }}" class="btn-primary">
+        {{ .Params.ctaLabel | default "Request This Engagement" }}
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" /></svg>
+      </a>
+      <a href="/engagements/" class="btn-outline">Compare Engagements</a>
+    </div>
+  </section>
+
+  <!-- Best For & Deliverables -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+    {{- with .Params.bestFor }}
+    <div class="card reveal">
+      <div class="flex items-center gap-2.5 mb-4">
+        <span class="icon-box-coral" style="width:34px;height:34px;">{{ partial "icon.html" (dict "name" "users" "class" "w-4 h-4") }}</span>
+        <h2 class="text-xl font-bold font-space text-white m-0">Who It Is For</h2>
+      </div>
+      <ul class="text-sm text-white/75 space-y-2.5">
+        {{- range . }}
+        <li>• {{ . }}</li>
+        {{- end }}
+      </ul>
+    </div>
+    {{- end }}
+
+    {{- with .Params.deliverables }}
+    <div class="card reveal reveal-delay-1 border-brand-teal/35">
+      <div class="flex items-center gap-2.5 mb-4">
+        <span class="icon-box" style="width:34px;height:34px;">{{ partial "icon.html" (dict "name" "check" "class" "w-4 h-4") }}</span>
+        <h2 class="text-xl font-bold font-space text-white m-0">Deliverables</h2>
+      </div>
+      <ul class="text-sm text-white/80 space-y-2.5">
+        {{- range . }}
+        <li><span class="text-brand-teal font-bold mr-1.5">✓</span> {{ . }}</li>
+        {{- end }}
+      </ul>
+    </div>
+    {{- end }}
+  </div>
+
+  <!-- Cadence -->
+  {{- with .Params.phases }}
+  <section class="mb-8 reveal">
+    <h2 class="text-2xl font-bold font-space text-white mb-6">Weekly Cadence</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+      {{- range $i, $p := . }}
+      <div class="card p-6">
+        <div class="flex items-center justify-between mb-3">
+          <span class="step-num" style="width:34px;height:34px;font-size:13px;">{{ add $i 1 }}</span>
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-teal">{{ $p.timing }}</span>
+        </div>
+        <h3 class="text-base font-bold text-white mb-2">{{ $p.title }}</h3>
+        <p class="text-xs text-white/70 m-0 leading-relaxed">{{ $p.detail }}</p>
+      </div>
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+
+  {{- if .Content }}
+  <section class="mb-8 content-body reveal">
+    {{ .Content }}
+  </section>
+  {{- end }}
+
+  {{- with .Params.faqs }}
+  <section class="mb-8 reveal">
+    <h2 class="text-2xl font-bold font-space text-white mb-5">FAQ</h2>
+    <div class="space-y-3">
+      {{- range . }}
+      <details class="faq-item">
+        <summary>
+          <span>{{ .q }}</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </summary>
+        <div class="faq-body">{{ .a }}</div>
+      </details>
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+</div>
+
+{{ partial "cta-strip.html" (dict
+  "badge" "Enquire"
+  "heading" (printf "Interested in %s?" .Title)
+  "body" "Share your current system context and timeline. We will confirm scope fit and share a proposal."
+  "primaryLabel" (.Params.ctaLabel | default "Request a Proposal")
+  "primaryUrl" (printf "/contact/?engagement=%s" (.File.BaseFileName | urlquery))
+  "secondaryLabel" "Compare Engagements"
+  "secondaryUrl" "/engagements/"
+) }}
+{{ end }}

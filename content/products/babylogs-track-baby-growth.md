@@ -8,7 +8,7 @@ tags: ["Babylogs", "Parenting", "Health & Growth", "Mobile App", "PWA"]
 excerpt: "Babylogs by Plotkai is a lightning-fast, privacy-first baby tracking application. Effortlessly log feeds, diaper changes, sleep patterns, growth milestones, and daily routines all in one place."
 featured: true
 featuredImage: "/img/products/babylogs-icon.png"
-featuredImageCaption: "Babylogs by Plotkai — Simplified baby activity & growth tracker"
+featuredImageCaption: "Babylogs by Plotkai: Simplified baby activity & growth tracker"
 readTime: "2 min read"
 aliases:
   - "/our-work/babylogs-track-baby-growth/"
@@ -18,7 +18,7 @@ aliases:
 
 Caring for a newborn is demanding, exhausting, and filled with questions. Did the baby feed enough? How long was that last nap? When was the last diaper change?
 
-**Babylogs by Plotkai** was created to eliminate the mental clutter. Designed with speed, simplicity, and low cognitive load in mind, Babylogs allows parents and caregivers to log daily baby routines in just one tap—even with one hand in the dark.
+**Babylogs by Plotkai** was created to eliminate the mental clutter. Designed with speed, simplicity, and low cognitive load in mind, Babylogs allows parents and caregivers to log daily baby routines in just one tap, even with one hand in the dark.
 
 <div style="margin: 32px 0;">
   <a href="https://babylogs.plotkai.in" target="_blank" rel="noopener" class="btn-primary" style="color: #ffffff !important;">Open Babylogs by Plotkai <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>

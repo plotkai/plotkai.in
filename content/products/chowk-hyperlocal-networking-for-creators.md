@@ -7,7 +7,7 @@ tags: ["Android App", "Networking", "Hyperlocal", "Digital Creators", "Product L
 excerpt: "Chowk is a scalable, mobile-ready Android app for digital creators to connect, network, and discover each other hyperlocally."
 featured: true
 featuredImage: "/img/products/chowk.png"
-featuredImageCaption: "Chowk — discover creators near you"
+featuredImageCaption: "Chowk: discover creators near you"
 readTime: "1 min read"
 aliases:
   - "/our-work/chowk-hyperlocal-networking-for-creators/"
@@ -21,7 +21,7 @@ Chowk leverages map-based and GPS-powered technology to help users discover fell
 
 ## Scalable & Mobile-First
 
-Built for scale, Chowk ensures a seamless experience for users across devices. The app is optimized for performance, reliability, and ease of use — making it the go-to platform for creators on the move.
+Built for scale, Chowk ensures a seamless experience for users across devices. The app is optimized for performance, reliability, and ease of use: making it the go-to platform for creators on the move.
 
 ## Stay Connected with Notifications
 
@@ -33,4 +33,4 @@ Never miss an opportunity! Chowk supports instant notifications, keeping you upd
 * Scalable, mobile-first architecture
 * Available now on chowk.app and Google Play Store
 
-Chowk is more than just an app — it's a community for creators to thrive, collaborate, and make meaningful connections. Download Chowk today and join the hyperlocal creator movement!
+Chowk is more than just an app: it's a community for creators to thrive, collaborate, and make meaningful connections. Download Chowk today and join the hyperlocal creator movement!

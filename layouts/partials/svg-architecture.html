@@ -1,0 +1,162 @@
+{{- $kind := .kind | default "platform" -}}
+{{- if eq $kind "cloud" -}}
+<div class="arch-panel" role="img" aria-label="Cloud Architecture Blueprint: Edge CDN, VPC isolation, Compute, Managed Data, and FinOps Guardrails">
+  <div class="text-[11px] font-bold uppercase tracking-widest text-brand-teal mb-3">Reference Blueprint · Cloud Infrastructure &amp; FinOps</div>
+  <svg viewBox="0 0 760 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="8" y="24" width="142" height="164" rx="12" fill="#0b1f24" stroke="#14b8a6" stroke-opacity="0.45"/>
+    <text x="79" y="54" text-anchor="middle" fill="#14b8a6" font-size="11" font-weight="700" font-family="Inter, sans-serif">EDGE &amp; INGRESS</text>
+    <rect x="24" y="72" width="110" height="36" rx="8" fill="#133339" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="79" y="94" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600" font-family="Inter, sans-serif">CDN / WAF</text>
+    <rect x="24" y="122" width="110" height="36" rx="8" fill="#133339" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="79" y="144" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600" font-family="Inter, sans-serif">TLS &amp; Routing</text>
+
+    <path d="M152 106H192" stroke="#14b8a6" stroke-width="2" stroke-dasharray="4 4"/>
+    <polygon points="192,101 202,106 192,111" fill="#14b8a6"/>
+
+    <rect x="204" y="16" width="332" height="184" rx="14" fill="#0b1f24" stroke="#ffffff" stroke-opacity="0.18"/>
+    <text x="370" y="44" text-anchor="middle" fill="#ff7f50" font-size="11" font-weight="700" font-family="Inter, sans-serif">PRIVATE VPC · IAC MANAGED</text>
+
+    <rect x="224" y="64" width="136" height="52" rx="8" fill="#133339" stroke="#14b8a6" stroke-opacity="0.4"/>
+    <text x="292" y="88" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Inter, sans-serif">App Services</text>
+    <text x="292" y="105" text-anchor="middle" fill="#ffffff" fill-opacity="0.6" font-size="10" font-family="Inter, sans-serif">Containers / Serverless</text>
+
+    <rect x="380" y="64" width="136" height="52" rx="8" fill="#133339" stroke="#14b8a6" stroke-opacity="0.4"/>
+    <text x="448" y="88" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Inter, sans-serif">Async Workers</text>
+    <text x="448" y="105" text-anchor="middle" fill="#ffffff" fill-opacity="0.6" font-size="10" font-family="Inter, sans-serif">Queues &amp; Scheduled Jobs</text>
+
+    <rect x="224" y="132" width="292" height="48" rx="8" fill="#133339" stroke="#ff7f50" stroke-opacity="0.4"/>
+    <text x="370" y="154" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700" font-family="Inter, sans-serif">Managed Data &amp; Cache Layer</text>
+    <text x="370" y="170" text-anchor="middle" fill="#ffffff" fill-opacity="0.6" font-size="10" font-family="Inter, sans-serif">PostgreSQL · Redis · Encrypted Object Storage</text>
+
+    <path d="M538 106H578" stroke="#ff7f50" stroke-width="2" stroke-dasharray="4 4"/>
+    <polygon points="578,101 588,106 578,111" fill="#ff7f50"/>
+
+    <rect x="590" y="24" width="162" height="164" rx="12" fill="#0b1f24" stroke="#ff7f50" stroke-opacity="0.45"/>
+    <text x="671" y="54" text-anchor="middle" fill="#ff7f50" font-size="11" font-weight="700" font-family="Inter, sans-serif">GOVERNANCE</text>
+    <rect x="606" y="72" width="130" height="36" rx="8" fill="#133339" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="671" y="94" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600" font-family="Inter, sans-serif">Least-Privilege IAM</text>
+    <rect x="606" y="122" width="130" height="36" rx="8" fill="#133339" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="671" y="144" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600" font-family="Inter, sans-serif">FinOps &amp; Budgets</text>
+  </svg>
+</div>
+{{- else if eq $kind "platform" -}}
+<div class="arch-panel" role="img" aria-label="Platform Delivery Pipeline: Git Source, CI Checks, GitOps Reconciliation, Kubernetes Runtime, and Observability">
+  <div class="text-[11px] font-bold uppercase tracking-widest text-brand-teal mb-3">Reference Blueprint · Platform Engineering &amp; Delivery Pipeline</div>
+  <svg viewBox="0 0 760 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="10" y="42" width="124" height="108" rx="12" fill="#0b1f24" stroke="#14b8a6" stroke-opacity="0.45"/>
+    <text x="72" y="76" text-anchor="middle" fill="#14b8a6" font-size="11" font-weight="700" font-family="Inter, sans-serif">01 · SOURCE</text>
+    <text x="72" y="102" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700" font-family="Inter, sans-serif">Git &amp; IaC</text>
+    <text x="72" y="122" text-anchor="middle" fill="#ffffff" fill-opacity="0.6" font-size="10" font-family="Inter, sans-serif">PR Reviews + Modules</text>
+
+    <path d="M136 96H164" stroke="#14b8a6" stroke-width="2"/>
+    <polygon points="164,91 174,96 164,101" fill="#14b8a6"/>
+
+    <rect x="176" y="42" width="136" height="108" rx="12" fill="#0b1f24" stroke="#14b8a6" stroke-opacity="0.45"/>
+    <text x="244" y="76" text-anchor="middle" fill="#14b8a6" font-size="11" font-weight="700" font-family="Inter, sans-serif">02 · CI PIPELINE</text>
+    <text x="244" y="102" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700" font-family="Inter, sans-serif">Build &amp; Scan</text>
+    <text x="244" y="122" text-anchor="middle" fill="#ffffff" fill-opacity="0.6" font-size="10" font-family="Inter, sans-serif">Tests · SAST · Containers</text>
+
+    <path d="M314 96H342" stroke="#14b8a6" stroke-width="2"/>
+    <polygon points="342,91 352,96 342,101" fill="#14b8a6"/>
+
+    <rect x="354" y="42" width="136" height="108" rx="12" fill="#0b1f24" stroke="#ff7f50" stroke-opacity="0.5"/>
+    <text x="422" y="76" text-anchor="middle" fill="#ff7f50" font-size="11" font-weight="700" font-family="Inter, sans-serif">03 · GITOPS</text>
+    <text x="422" y="102" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700" font-family="Inter, sans-serif">Sync &amp; Rollout</text>
+    <text x="422" y="122" text-anchor="middle" fill="#ffffff" fill-opacity="0.6" font-size="10" font-family="Inter, sans-serif">ArgoCD · Canary · Rollback</text>
+
+    <path d="M492 96H520" stroke="#ff7f50" stroke-width="2"/>
+    <polygon points="520,91 530,96 520,101" fill="#ff7f50"/>
+
+    <rect x="532" y="24" width="218" height="144" rx="12" fill="#0b1f24" stroke="#ffffff" stroke-opacity="0.22"/>
+    <text x="641" y="54" text-anchor="middle" fill="#14b8a6" font-size="11" font-weight="700" font-family="Inter, sans-serif">04 · RUNTIME &amp; TELEMETRY</text>
+    <rect x="548" y="68" width="186" height="36" rx="8" fill="#133339" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="641" y="90" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600" font-family="Inter, sans-serif">Kubernetes (EKS / GKE / AKS)</text>
+    <rect x="548" y="116" width="186" height="36" rx="8" fill="#133339" stroke="#ff7f50" stroke-opacity="0.35"/>
+    <text x="641" y="138" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600" font-family="Inter, sans-serif">Logs · Metrics · Traces · Alerts</text>
+  </svg>
+</div>
+{{- else if eq $kind "ai" -}}
+<div class="arch-panel" role="img" aria-label="Applied AI Architecture: Business Sources, Retrieval and Context, Guardrails, LLM Gateway, and Audit Logging">
+  <div class="text-[11px] font-bold uppercase tracking-widest text-brand-coral mb-3">Reference Blueprint · Applied AI &amp; Workflow Automation</div>
+  <svg viewBox="0 0 760 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="10" y="26" width="154" height="156" rx="12" fill="#0b1f24" stroke="#14b8a6" stroke-opacity="0.45"/>
+    <text x="87" y="56" text-anchor="middle" fill="#14b8a6" font-size="11" font-weight="700" font-family="Inter, sans-serif">DATA &amp; SYSTEMS</text>
+    <rect x="26" y="74" width="122" height="34" rx="8" fill="#133339" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="87" y="95" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600" font-family="Inter, sans-serif">Docs &amp; Knowledge</text>
+    <rect x="26" y="122" width="122" height="34" rx="8" fill="#133339" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="87" y="143" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600" font-family="Inter, sans-serif">ERP / CRM / APIs</text>
+
+    <path d="M166 104H198" stroke="#14b8a6" stroke-width="2"/>
+    <polygon points="198,99 208,104 198,109" fill="#14b8a6"/>
+
+    <rect x="210" y="26" width="166" height="156" rx="12" fill="#0b1f24" stroke="#14b8a6" stroke-opacity="0.45"/>
+    <text x="293" y="56" text-anchor="middle" fill="#14b8a6" font-size="11" font-weight="700" font-family="Inter, sans-serif">RETRIEVAL (RAG)</text>
+    <rect x="226" y="74" width="134" height="34" rx="8" fill="#133339" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="293" y="95" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600" font-family="Inter, sans-serif">Hybrid Vector Search</text>
+    <rect x="226" y="122" width="134" height="34" rx="8" fill="#133339" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="293" y="143" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600" font-family="Inter, sans-serif">ACL &amp; Grounding</text>
+
+    <path d="M378 104H410" stroke="#ff7f50" stroke-width="2"/>
+    <polygon points="410,99 420,104 410,109" fill="#ff7f50"/>
+
+    <rect x="422" y="26" width="160" height="156" rx="12" fill="#0b1f24" stroke="#ff7f50" stroke-opacity="0.5"/>
+    <text x="502" y="56" text-anchor="middle" fill="#ff7f50" font-size="11" font-weight="700" font-family="Inter, sans-serif">ORCHESTRATION</text>
+    <rect x="438" y="74" width="128" height="34" rx="8" fill="#133339" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="502" y="95" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600" font-family="Inter, sans-serif">LLM &amp; Tool Calling</text>
+    <rect x="438" y="122" width="128" height="34" rx="8" fill="#133339" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="502" y="143" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600" font-family="Inter, sans-serif">Guardrails &amp; Evals</text>
+
+    <path d="M584 104H616" stroke="#ff7f50" stroke-width="2"/>
+    <polygon points="616,99 626,104 616,109" fill="#ff7f50"/>
+
+    <rect x="628" y="26" width="122" height="156" rx="12" fill="#0b1f24" stroke="#ffffff" stroke-opacity="0.22"/>
+    <text x="689" y="56" text-anchor="middle" fill="#14b8a6" font-size="11" font-weight="700" font-family="Inter, sans-serif">OUTCOME</text>
+    <rect x="642" y="74" width="94" height="34" rx="8" fill="#133339" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="689" y="95" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="600" font-family="Inter, sans-serif">Workflow Action</text>
+    <rect x="642" y="122" width="94" height="34" rx="8" fill="#133339" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="689" y="143" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="600" font-family="Inter, sans-serif">Human Review</text>
+  </svg>
+</div>
+{{- else -}}
+<div class="arch-panel" role="img" aria-label="Product Engineering Blueprint: Web and Mobile Clients, API Layer, Domain Services, Integrations, and Data Store">
+  <div class="text-[11px] font-bold uppercase tracking-widest text-brand-teal mb-3">Reference Blueprint · Product &amp; Integration Architecture</div>
+  <svg viewBox="0 0 760 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="10" y="34" width="150" height="132" rx="12" fill="#0b1f24" stroke="#14b8a6" stroke-opacity="0.45"/>
+    <text x="85" y="64" text-anchor="middle" fill="#14b8a6" font-size="11" font-weight="700" font-family="Inter, sans-serif">INTERFACES</text>
+    <rect x="26" y="80" width="118" height="32" rx="8" fill="#133339" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="85" y="100" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600" font-family="Inter, sans-serif">Web App / Portal</text>
+    <rect x="26" y="120" width="118" height="32" rx="8" fill="#133339" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="85" y="140" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600" font-family="Inter, sans-serif">Mobile / Dashboards</text>
+
+    <path d="M162 100H194" stroke="#14b8a6" stroke-width="2"/>
+    <polygon points="194,95 204,100 194,105" fill="#14b8a6"/>
+
+    <rect x="206" y="34" width="166" height="132" rx="12" fill="#0b1f24" stroke="#14b8a6" stroke-opacity="0.45"/>
+    <text x="289" y="64" text-anchor="middle" fill="#14b8a6" font-size="11" font-weight="700" font-family="Inter, sans-serif">APPLICATION CORE</text>
+    <rect x="222" y="80" width="134" height="32" rx="8" fill="#133339" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="289" y="100" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600" font-family="Inter, sans-serif">Auth · RBAC · APIs</text>
+    <rect x="222" y="120" width="134" height="32" rx="8" fill="#133339" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="289" y="140" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600" font-family="Inter, sans-serif">Business Workflows</text>
+
+    <path d="M374 100H406" stroke="#ff7f50" stroke-width="2"/>
+    <polygon points="406,95 416,100 406,105" fill="#ff7f50"/>
+
+    <rect x="418" y="34" width="166" height="132" rx="12" fill="#0b1f24" stroke="#ff7f50" stroke-opacity="0.5"/>
+    <text x="501" y="64" text-anchor="middle" fill="#ff7f50" font-size="11" font-weight="700" font-family="Inter, sans-serif">INTEGRATIONS</text>
+    <rect x="434" y="80" width="134" height="32" rx="8" fill="#133339" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="501" y="100" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600" font-family="Inter, sans-serif">Payments &amp; Webhooks</text>
+    <rect x="434" y="120" width="134" height="32" rx="8" fill="#133339" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="501" y="140" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600" font-family="Inter, sans-serif">CRM · ERP · Messaging</text>
+
+    <path d="M586 100H618" stroke="#14b8a6" stroke-width="2"/>
+    <polygon points="618,95 628,100 618,105" fill="#14b8a6"/>
+
+    <rect x="630" y="34" width="120" height="132" rx="12" fill="#0b1f24" stroke="#ffffff" stroke-opacity="0.22"/>
+    <text x="690" y="64" text-anchor="middle" fill="#14b8a6" font-size="11" font-weight="700" font-family="Inter, sans-serif">DATA</text>
+    <rect x="644" y="80" width="92" height="32" rx="8" fill="#133339" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="690" y="100" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="600" font-family="Inter, sans-serif">Relational DB</text>
+    <rect x="644" y="120" width="92" height="32" rx="8" fill="#133339" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="690" y="140" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="600" font-family="Inter, sans-serif">Audit &amp; Cache</text>
+  </svg>
+</div>
+{{- end -}}

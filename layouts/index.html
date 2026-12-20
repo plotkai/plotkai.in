@@ -1,4 +1,585 @@
 {{ define "bodyclass" }}home-page{{ end }}
 {{ define "main" }}
-{{ .RawContent | safeHTML }}
+
+<!-- ===== HERO WITH AMBIENT TOPOLOGY ANIMATION BACKGROUND ===== -->
+<section class="hero-section grid-bg" id="hero">
+  <!-- Non-interactive ambient animated topology canvas background -->
+  <canvas id="hero-topology-canvas"
+    class="hidden sm:block absolute inset-0 w-full h-full pointer-events-none opacity-55"
+    aria-hidden="true"></canvas>
+
+  <div class="w-full max-w-4xl mx-auto relative z-10 text-center">
+    <div class="reveal flex justify-center mb-4">
+      <span class="badge">
+        <span class="w-2 h-2 rounded-full bg-brand-teal inline-block flex-shrink-0"></span>
+        <span>Founder-Led Engineering Studio</span>
+      </span>
+    </div>
+
+    <h1 class="reveal reveal-delay-1 text-4xl sm:text-6xl lg:text-7xl font-extrabold font-space tracking-tight leading-[1.08] text-white mb-5">
+      Build Software.<br>
+      <span class="gradient-text whitespace-nowrap">Scale Cloud.</span> Ship AI.
+    </h1>
+
+    <p class="reveal reveal-delay-2 text-base sm:text-lg lg:text-xl text-white/75 max-w-2xl mx-auto mb-7 leading-relaxed">
+      Senior product, cloud, platform, and applied AI execution for startups and growing businesses, without agency bloat.
+    </p>
+
+    <div class="reveal reveal-delay-3 flex flex-wrap gap-3.5 justify-center items-center mb-8">
+      <a href="/contact/" class="btn-primary" id="hero-cta-primary">
+        Discuss Your Project
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14M12 5l7 7-7 7" />
+        </svg>
+      </a>
+      <a href="/engagements/cloud-assessment/" class="btn-outline" id="hero-cta-secondary">
+        Cloud Assessment
+      </a>
+    </div>
+
+    <!-- Compact Verified Signals -->
+    <div class="reveal reveal-delay-4 flex flex-wrap gap-4 justify-center items-center pt-6 border-t border-white/10">
+      <div class="flex items-center gap-2.5 text-xs text-white/75">
+        <span class="bg-white/95 px-2 py-1 rounded-md inline-flex items-center">
+          <img src="/img/Google_for_Startups_logo.png" alt="Google for Startups" loading="eager" decoding="async" style="height:16px;width:auto;">
+        </span>
+        <span>Google for Startups 2025-27</span>
+      </div>
+      <span class="text-white/25 hidden sm:inline" aria-hidden="true">·</span>
+      <div class="flex items-center gap-2.5 text-xs text-white/75">
+        <span class="bg-white/95 px-2 py-1 rounded-md inline-flex items-center">
+          <img src="/img/dandb.png" alt="D&B D-U-N-S" loading="eager" decoding="async" style="height:18px;width:auto;">
+        </span>
+        <span>D&amp;B D-U-N-S Registered</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROBLEM / OPPORTUNITY ===== -->
+<section class="section border-t border-white/10 bg-black/15" id="problems">
+  <div class="container max-w-6xl">
+    <div class="reveal max-w-2xl mb-10">
+      <span class="badge mb-3">Challenges Solved</span>
+      <h2 class="text-3xl sm:text-4xl font-extrabold font-space text-white mb-3 leading-tight">
+        Unblock What Slows Growth
+      </h2>
+      <p class="text-base text-white/65 leading-relaxed m-0">
+        Focused senior engineering to eliminate delivery friction, cloud waste, and manual work.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="card reveal">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="icon-box-coral">{{ partial "icon.html" (dict "name" "alert") }}</span>
+          <h3 class="text-base font-bold text-white m-0">Risky, Slow Releases</h3>
+        </div>
+        <p class="text-sm text-white/65 leading-relaxed m-0">Fragile CI/CD and manual deployments turn releases into bottlenecks.</p>
+      </div>
+
+      <div class="card reveal reveal-delay-1">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="icon-box">{{ partial "icon.html" (dict "name" "cloud") }}</span>
+          <h3 class="text-base font-bold text-white m-0">Unchecked Cloud Spend</h3>
+        </div>
+        <p class="text-sm text-white/65 leading-relaxed m-0">Over-provisioned clusters and idle environments burn runway fast.</p>
+      </div>
+
+      <div class="card reveal reveal-delay-2">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="icon-box-coral">{{ partial "icon.html" (dict "name" "code") }}</span>
+          <h3 class="text-base font-bold text-white m-0">Stalled Product Roadmap</h3>
+        </div>
+        <p class="text-sm text-white/65 leading-relaxed m-0">Limited senior capacity delays core features and fixes.</p>
+      </div>
+
+      <div class="card reveal">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="icon-box">{{ partial "icon.html" (dict "name" "workflow") }}</span>
+          <h3 class="text-base font-bold text-white m-0">Manual Operations</h3>
+        </div>
+        <p class="text-sm text-white/65 leading-relaxed m-0">Disconnected spreadsheets and tools slow down daily reporting.</p>
+      </div>
+
+      <div class="card reveal reveal-delay-1">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="icon-box-coral">{{ partial "icon.html" (dict "name" "brain") }}</span>
+          <h3 class="text-base font-bold text-white m-0">Stuck AI Prototypes</h3>
+        </div>
+        <p class="text-sm text-white/65 leading-relaxed m-0">LLM demos fail in production without retrieval accuracy and evals.</p>
+      </div>
+
+      <a href="/engagements/cloud-assessment/" class="card reveal reveal-delay-2 border-brand-teal/40 bg-brand-teal/5 block no-underline group" style="text-decoration:none;">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="icon-box">{{ partial "icon.html" (dict "name" "eye") }}</span>
+          <h3 class="text-base font-bold text-white group-hover:text-brand-coral transition-colors m-0">Start With Clarity</h3>
+        </div>
+        <p class="text-sm text-white/75 leading-relaxed mb-2">Begin with a 1-2 week Cloud &amp; Infrastructure Assessment.</p>
+        <span class="text-xs font-semibold text-brand-coral">See Assessment Scope →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHO WE HELP (3 ICPs) ===== -->
+<section class="section border-t border-white/10" id="who-we-help">
+  <div class="container max-w-6xl">
+    <div class="reveal text-center max-w-2xl mx-auto mb-12">
+      <span class="badge mb-3">Who We Help</span>
+      <h2 class="text-3xl sm:text-4xl font-extrabold font-space text-white mb-3">
+        Tailored to Your Stage
+      </h2>
+      <p class="text-base text-white/65 m-0">
+        Choose the engineering track built for your team's size and constraints.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="card reveal border-brand-coral/40 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span class="icon-box-coral">{{ partial "icon.html" (dict "name" "rocket") }}</span>
+            <span class="tag" style="background:rgba(255,127,80,0.15);border-color:rgba(255,127,80,0.35);color:#ff7f50;">Primary · 5-40 Staff</span>
+          </div>
+          <h3 class="text-xl font-bold font-space text-white mb-2">Startup Founders &amp; CTOs</h3>
+          <p class="text-sm text-white/70 leading-relaxed mb-4">
+            Build MVPs, cut cloud waste, and integrate AI without hiring overhead.
+          </p>
+          <ul class="text-xs text-white/70 space-y-1.5 mb-6">
+            <li>• Product &amp; MVP sprints</li>
+            <li>• Lean cloud &amp; CI/CD setup</li>
+            <li>• Production AI features</li>
+          </ul>
+        </div>
+        <a href="/for-startups/" class="btn-primary w-full justify-center text-sm">
+          For Startups
+        </a>
+      </div>
+
+      <div class="card reveal reveal-delay-1 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span class="icon-box">{{ partial "icon.html" (dict "name" "cpu") }}</span>
+            <span class="tag">30-200 Staff</span>
+          </div>
+          <h3 class="text-xl font-bold font-space text-white mb-2">Growing Tech Companies</h3>
+          <p class="text-sm text-white/70 leading-relaxed mb-4">
+            Standardize Kubernetes, Terraform, CI/CD, and observability at scale.
+          </p>
+          <ul class="text-xs text-white/70 space-y-1.5 mb-6">
+            <li>• Platform &amp; GitOps pipelines</li>
+            <li>• Cloud reliability &amp; FinOps</li>
+            <li>• Production AI infrastructure</li>
+          </ul>
+        </div>
+        <a href="/for-technology-companies/" class="btn-secondary w-full justify-center text-sm">
+          For Tech Teams
+        </a>
+      </div>
+
+      <div class="card reveal reveal-delay-2 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span class="icon-box">{{ partial "icon.html" (dict "name" "building") }}</span>
+            <span class="tag">20-150 Staff</span>
+          </div>
+          <h3 class="text-xl font-bold font-space text-white mb-2">Growing Businesses</h3>
+          <p class="text-sm text-white/70 leading-relaxed mb-4">
+            Replace repetitive manual work and spreadsheets with practical software.
+          </p>
+          <ul class="text-xs text-white/70 space-y-1.5 mb-6">
+            <li>• Custom portals &amp; dashboards</li>
+            <li>• ERP, CRM &amp; billing sync</li>
+            <li>• Document &amp; AI automation</li>
+          </ul>
+        </div>
+        <a href="/for-growing-businesses/" class="btn-outline w-full justify-center text-sm">
+          For Businesses
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CORE CAPABILITIES (4 SERVICES) ===== -->
+<section class="section border-t border-white/10 bg-black/15" id="capabilities">
+  <div class="container max-w-6xl">
+    <div class="reveal flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+      <div>
+        <span class="badge mb-3">Core Capabilities</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold font-space text-white m-0">
+          Four Integrated Practices
+        </h2>
+      </div>
+      <a href="/services/" class="btn-outline text-sm self-start md:self-auto">Explore Services</a>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+      <a href="/services/product-engineering/" class="card reveal block no-underline group" style="text-decoration:none;">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="icon-box">{{ partial "icon.html" (dict "name" "code") }}</span>
+          <div>
+            <div class="text-[11px] font-bold uppercase tracking-wider text-brand-teal">01 · Product</div>
+            <h3 class="text-lg font-bold font-space text-white group-hover:text-brand-coral transition-colors m-0">Product Engineering</h3>
+          </div>
+        </div>
+        <p class="text-sm text-white/65 leading-relaxed m-0">
+          MVPs, backend APIs, web/mobile apps, and system integrations built for maintainability.
+        </p>
+      </a>
+
+      <a href="/services/cloud-engineering/" class="card reveal reveal-delay-1 block no-underline group" style="text-decoration:none;">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="icon-box-coral">{{ partial "icon.html" (dict "name" "cloud") }}</span>
+          <div>
+            <div class="text-[11px] font-bold uppercase tracking-wider text-brand-coral">02 · Cloud</div>
+            <h3 class="text-lg font-bold font-space text-white group-hover:text-brand-coral transition-colors m-0">Cloud Engineering</h3>
+          </div>
+        </div>
+        <p class="text-sm text-white/65 leading-relaxed m-0">
+          AWS, GCP, and Azure foundations, Terraform IaC, migrations, and cloud FinOps.
+        </p>
+      </a>
+
+      <a href="/services/platform-engineering/" class="card reveal block no-underline group" style="text-decoration:none;">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="icon-box">{{ partial "icon.html" (dict "name" "layers") }}</span>
+          <div>
+            <div class="text-[11px] font-bold uppercase tracking-wider text-brand-teal">03 · Platform</div>
+            <h3 class="text-lg font-bold font-space text-white group-hover:text-brand-coral transition-colors m-0">Platform Engineering</h3>
+          </div>
+        </div>
+        <p class="text-sm text-white/65 leading-relaxed m-0">
+          Kubernetes, CI/CD pipelines, GitOps, and OpenTelemetry observability.
+        </p>
+      </a>
+
+      <a href="/services/ai-automation/" class="card reveal reveal-delay-1 block no-underline group" style="text-decoration:none;">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="icon-box-coral">{{ partial "icon.html" (dict "name" "brain") }}</span>
+          <div>
+            <div class="text-[11px] font-bold uppercase tracking-wider text-brand-coral">04 · Applied AI</div>
+            <h3 class="text-lg font-bold font-space text-white group-hover:text-brand-coral transition-colors m-0">Applied AI &amp; Automation</h3>
+          </div>
+        </div>
+        <p class="text-sm text-white/65 leading-relaxed m-0">
+          Grounded RAG assistants, document intelligence, and evaluated AI workflows.
+        </p>
+      </a>
+    </div>
+
+    <div class="reveal">
+      {{ partial "svg-architecture.html" (dict "kind" "platform") }}
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY PLOTKAI ===== -->
+<section class="section border-t border-white/10" id="why-plotkai">
+  <div class="container max-w-6xl">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-5 reveal">
+        <span class="badge mb-3">Why PlotKai</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold font-space text-white mb-4 leading-tight">
+          Senior Execution. Zero Bloat.
+        </h2>
+        <p class="text-base text-white/65 leading-relaxed mb-6">
+          Remote-first and founder-led: the engineers designing your architecture build and ship it with you.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="/about-us/" class="btn-outline text-sm">About PlotKai</a>
+          <a href="/capability-statement/" class="btn-outline text-sm">Capability Sheet</a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4 reveal reveal-delay-1">
+        <div class="card p-5">
+          <div class="flex items-center gap-3 mb-2">
+            <span class="icon-box" style="width:36px;height:36px;">{{ partial "icon.html" (dict "name" "users" "class" "w-4 h-4") }}</span>
+            <h3 class="text-sm font-bold text-white m-0">Direct Leadership</h3>
+          </div>
+          <p class="text-xs text-white/65 leading-relaxed m-0">Work directly with senior engineering leads, no middle layers.</p>
+        </div>
+
+        <div class="card p-5">
+          <div class="flex items-center gap-3 mb-2">
+            <span class="icon-box-coral" style="width:36px;height:36px;">{{ partial "icon.html" (dict "name" "compass" "class" "w-4 h-4") }}</span>
+            <h3 class="text-sm font-bold text-white m-0">Design + Delivery</h3>
+          </div>
+          <p class="text-xs text-white/65 leading-relaxed m-0">Architecture, code, pipelines, and runbooks delivered together.</p>
+        </div>
+
+        <div class="card p-5">
+          <div class="flex items-center gap-3 mb-2">
+            <span class="icon-box" style="width:36px;height:36px;">{{ partial "icon.html" (dict "name" "shield" "class" "w-4 h-4") }}</span>
+            <h3 class="text-sm font-bold text-white m-0">Pragmatic Stack</h3>
+          </div>
+          <p class="text-xs text-white/65 leading-relaxed m-0">Proven tooling matched to real scale, never hype-driven.</p>
+        </div>
+
+        <div class="card p-5">
+          <div class="flex items-center gap-3 mb-2">
+            <span class="icon-box-coral" style="width:36px;height:36px;">{{ partial "icon.html" (dict "name" "check" "class" "w-4 h-4") }}</span>
+            <h3 class="text-sm font-bold text-white m-0">100% Ownership</h3>
+          </div>
+          <p class="text-xs text-white/65 leading-relaxed m-0">All code and IaC live in your repositories from day one.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOCUSED ENGAGEMENTS ===== -->
+<section class="section border-t border-white/10 bg-black/15" id="engagements">
+  <div class="container max-w-6xl">
+    <div class="reveal text-center max-w-2xl mx-auto mb-10">
+      <span class="badge mb-3">Focused Engagements</span>
+      <h2 class="text-3xl sm:text-4xl font-extrabold font-space text-white mb-3">
+        Start With a Scoped Sprint
+      </h2>
+      <p class="text-base text-white/65 m-0">
+        Paid, deliverable-driven engagements without long-term lock-in.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mb-8">
+      <a href="/engagements/cloud-assessment/" class="card reveal block no-underline group border-brand-coral/40 p-6" style="text-decoration:none;">
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <span class="icon-box-coral">{{ partial "icon.html" (dict "name" "eye") }}</span>
+          <span class="text-xs font-semibold text-brand-coral">1-2 wks</span>
+        </div>
+        <h3 class="text-base font-bold font-space text-white mb-2 group-hover:text-brand-coral transition-colors">Cloud Assessment</h3>
+        <p class="text-xs text-white/65 leading-relaxed m-0">Architecture, cost, security, and reliability roadmap.</p>
+      </a>
+
+      <a href="/engagements/platform-accelerator/" class="card reveal reveal-delay-1 block no-underline group p-6" style="text-decoration:none;">
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <span class="icon-box">{{ partial "icon.html" (dict "name" "layers") }}</span>
+          <span class="text-xs font-semibold text-brand-teal">3-6 wks</span>
+        </div>
+        <h3 class="text-base font-bold font-space text-white mb-2 group-hover:text-brand-coral transition-colors">Platform Accelerator</h3>
+        <p class="text-xs text-white/65 leading-relaxed m-0">CI/CD, Terraform IaC, Kubernetes, and telemetry.</p>
+      </a>
+
+      <a href="/engagements/product-sprint/" class="card reveal reveal-delay-2 block no-underline group p-6" style="text-decoration:none;">
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <span class="icon-box">{{ partial "icon.html" (dict "name" "code") }}</span>
+          <span class="text-xs font-semibold text-brand-teal">4-8 wks</span>
+        </div>
+        <h3 class="text-base font-bold font-space text-white mb-2 group-hover:text-brand-coral transition-colors">Product Sprint</h3>
+        <p class="text-xs text-white/65 leading-relaxed m-0">Discovery, architecture, build, and production launch.</p>
+      </a>
+
+      <a href="/engagements/ai-implementation/" class="card reveal reveal-delay-3 block no-underline group p-6" style="text-decoration:none;">
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <span class="icon-box-coral">{{ partial "icon.html" (dict "name" "brain") }}</span>
+          <span class="text-xs font-semibold text-brand-coral">2-6 wks</span>
+        </div>
+        <h3 class="text-base font-bold font-space text-white mb-2 group-hover:text-brand-coral transition-colors">AI Implementation</h3>
+        <p class="text-xs text-white/65 leading-relaxed m-0">RAG, document workflows, evals, and deployment.</p>
+      </a>
+    </div>
+
+    <div class="reveal text-center">
+      <p class="text-xs text-white/55 mb-5">
+        Paid engagements scoped to complexity. Request a tailored proposal after a brief discovery call.
+      </p>
+      <div class="flex flex-wrap gap-3 justify-center">
+        <a href="/engagements/" class="btn-secondary text-sm">Compare Engagements</a>
+        <a href="/contact/" class="btn-outline text-sm">Request Proposal</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ENGAGEMENT MODEL ===== -->
+<section class="section border-t border-white/10" id="engagement-model">
+  <div class="container max-w-6xl">
+    <div class="reveal text-center max-w-2xl mx-auto mb-10">
+      <span class="badge mb-3">Process</span>
+      <h2 class="text-3xl sm:text-4xl font-extrabold font-space text-white m-0">How We Work</h2>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="card reveal p-6">
+        <div class="flex items-center justify-between mb-3">
+          <span class="icon-box">{{ partial "icon.html" (dict "name" "compass") }}</span>
+          <span class="text-xs font-bold text-brand-teal">01</span>
+        </div>
+        <h3 class="text-base font-bold text-white mb-1.5">Understand</h3>
+        <p class="text-xs text-white/65 leading-relaxed m-0">Align on business goals and system bottlenecks.</p>
+      </div>
+      <div class="card reveal reveal-delay-1 p-6">
+        <div class="flex items-center justify-between mb-3">
+          <span class="icon-box-coral">{{ partial "icon.html" (dict "name" "eye") }}</span>
+          <span class="text-xs font-bold text-brand-coral">02</span>
+        </div>
+        <h3 class="text-base font-bold text-white mb-1.5">Define Scope</h3>
+        <p class="text-xs text-white/65 leading-relaxed m-0">Lock architecture, milestones, and deliverables.</p>
+      </div>
+      <div class="card reveal reveal-delay-2 p-6">
+        <div class="flex items-center justify-between mb-3">
+          <span class="icon-box">{{ partial "icon.html" (dict "name" "zap") }}</span>
+          <span class="text-xs font-bold text-brand-teal">03</span>
+        </div>
+        <h3 class="text-base font-bold text-white mb-1.5">Build &amp; Ship</h3>
+        <p class="text-xs text-white/65 leading-relaxed m-0">Deliver incrementally inside your repositories.</p>
+      </div>
+      <div class="card reveal reveal-delay-3 p-6">
+        <div class="flex items-center justify-between mb-3">
+          <span class="icon-box-coral">{{ partial "icon.html" (dict "name" "check") }}</span>
+          <span class="text-xs font-bold text-brand-coral">04</span>
+        </div>
+        <h3 class="text-base font-bold text-white mb-1.5">Hand Over</h3>
+        <p class="text-xs text-white/65 leading-relaxed m-0">Deploy with runbooks, monitoring, and full ownership.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INSIGHTS ===== -->
+<section class="section border-t border-white/10 bg-black/15" id="insights">
+  <div class="container max-w-6xl">
+    <div class="reveal flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+      <div>
+        <span class="badge mb-3">Insights</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold font-space text-white m-0">Engineering Notes</h2>
+      </div>
+      <a href="/blog/" class="btn-outline text-sm self-start md:self-auto">Read All Articles</a>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      {{ range first 3 (where site.RegularPages "Section" "blog").ByDate.Reverse }}
+      <a href="{{ .RelPermalink }}" class="card card-flush reveal block no-underline group overflow-hidden" style="text-decoration:none;">
+        {{ if .Params.featuredImage }}
+        <div class="aspect-[16/9] w-full overflow-hidden bg-[#0a1c20] border-b border-white/10">
+          {{ partial "opt-img.html" (dict "src" .Params.featuredImage "alt" .Title "width" 640 "loading" "lazy" "class" "w-full h-full object-cover transition-transform duration-500 group-hover:scale-105") }}
+        </div>
+        {{ end }}
+        <div class="p-6">
+          <div class="text-xs text-brand-teal font-semibold mb-2">{{ .Date.Format "Jan 2, 2006" }}{{ with .Params.readTime }} · {{ . }}{{ end }}</div>
+          <h3 class="text-base font-bold font-space text-white mb-2 group-hover:text-brand-coral transition-colors line-clamp-2">{{ .Title }}</h3>
+          <p class="text-xs text-white/65 leading-relaxed m-0 line-clamp-2">{{ .Params.excerpt }}</p>
+        </div>
+      </a>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+{{ partial "cta-strip.html" (dict
+  "badge" "Get Started"
+  "heading" "Have an engineering challenge? Let's discuss it."
+  "body" "Share what you are building, stabilizing, or automating. We respond with practical next steps."
+  "primaryLabel" "Discuss Your Project"
+  "primaryUrl" "/contact/"
+  "secondaryLabel" "Cloud Assessment"
+  "secondaryUrl" "/engagements/cloud-assessment/"
+) }}
+
+<script>
+(function () {
+  var canvas = document.getElementById('hero-topology-canvas');
+  if (!canvas) return;
+  var ctx = canvas.getContext('2d');
+  var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var nodes = [
+    { rx: 0.08, ry: 0.24, coral: false },
+    { rx: 0.14, ry: 0.68, coral: true },
+    { rx: 0.26, ry: 0.42, coral: false },
+    { rx: 0.34, ry: 0.80, coral: false },
+    { rx: 0.50, ry: 0.18, coral: true },
+    { rx: 0.66, ry: 0.82, coral: false },
+    { rx: 0.74, ry: 0.34, coral: false },
+    { rx: 0.86, ry: 0.66, coral: true },
+    { rx: 0.92, ry: 0.26, coral: false }
+  ];
+
+  var edges = [
+    [0, 2], [1, 2], [1, 3], [2, 4], [2, 3],
+    [3, 5], [4, 6], [5, 7], [6, 7], [6, 8], [7, 8], [2, 6]
+  ];
+
+  var packets = edges.map(function (e, i) {
+    return { edge: e, t: (i * 0.19) % 1, speed: 0.0025 + (i % 3) * 0.001 };
+  });
+
+  var width = 0, height = 0, dpr = 1;
+
+  function resize() {
+    var rect = canvas.parentElement.getBoundingClientRect();
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    width = Math.max(320, rect.width);
+    height = Math.max(320, rect.height);
+    canvas.width = width * dpr;
+    canvas.height = height * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    nodes.forEach(function (n) {
+      n.bx = n.rx * width;
+      n.by = n.ry * height;
+      n.x = n.bx;
+      n.y = n.by;
+    });
+  }
+
+  var tick = 0;
+  function draw() {
+    ctx.clearRect(0, 0, width, height);
+    tick += 0.012;
+
+    nodes.forEach(function (n, idx) {
+      if (!reducedMotion) {
+        n.x = n.bx + Math.sin(tick + idx * 1.2) * 10;
+        n.y = n.by + Math.cos(tick * 0.85 + idx * 1.4) * 10;
+      }
+    });
+
+    edges.forEach(function (e) {
+      var a = nodes[e[0]], b = nodes[e[1]];
+      ctx.beginPath();
+      ctx.moveTo(a.x, a.y);
+      ctx.lineTo(b.x, b.y);
+      ctx.strokeStyle = 'rgba(20, 184, 166, 0.18)';
+      ctx.lineWidth = 1.2;
+      ctx.stroke();
+    });
+
+    if (!reducedMotion) {
+      packets.forEach(function (p, i) {
+        p.t = (p.t + p.speed) % 1;
+        var a = nodes[p.edge[0]], b = nodes[p.edge[1]];
+        var px = a.x + (b.x - a.x) * p.t;
+        var py = a.y + (b.y - a.y) * p.t;
+        ctx.beginPath();
+        ctx.arc(px, py, 2.5, 0, Math.PI * 2);
+        ctx.fillStyle = i % 2 === 0 ? 'rgba(20, 184, 166, 0.65)' : 'rgba(255, 127, 80, 0.6)';
+        ctx.fill();
+      });
+    }
+
+    nodes.forEach(function (n) {
+      ctx.beginPath();
+      ctx.arc(n.x, n.y, 10, 0, Math.PI * 2);
+      ctx.fillStyle = n.coral ? 'rgba(255, 127, 80, 0.12)' : 'rgba(20, 184, 166, 0.12)';
+      ctx.fill();
+
+      ctx.beginPath();
+      ctx.arc(n.x, n.y, 3.5, 0, Math.PI * 2);
+      ctx.fillStyle = n.coral ? 'rgba(255, 127, 80, 0.55)' : 'rgba(20, 184, 166, 0.6)';
+      ctx.fill();
+    });
+
+    if (!reducedMotion && width >= 640) {
+      requestAnimationFrame(draw);
+    }
+  }
+
+  resize();
+  window.addEventListener('resize', resize);
+  draw();
+})();
+</script>
+
 {{ end }}

@@ -1,6 +1,6 @@
 {{ $data := readFile "content/team.json" | transform.Unmarshal }}
 
-<div class="team-grid grid grid-cols-1 md:grid-cols-2 gap-8 my-12">
+<div class="team-grid grid grid-cols-1 md:grid-cols-2 gap-6 my-6">
   {{ range $data }}
   {{ $borderClass := "border-brand-teal/30 hover:border-brand-teal hover:shadow-brand-teal/10 hover:shadow-2xl" }}
   {{ $glowColor := "rgba(0, 128, 128, 0.15)" }}
@@ -89,9 +89,9 @@
             <span>Connect on LinkedIn</span>
           </a>
           {{ else }}
-          <a href="" class="inline-flex items-center gap-2 text-xs font-medium px-3 py-1.5 rounded-lg bg-white/[0.02] border border-white/5 text-white/35 pointer-events-none" aria-disabled="true" tabindex="-1">
-            <span>Plotkai Leadership</span>
-          </a>
+          <span class="inline-flex items-center gap-2 text-xs font-medium px-3 py-1.5 rounded-lg bg-white/[0.02] border border-white/5 text-white/45">
+            <span>PlotKai Leadership</span>
+          </span>
           {{ end }}
         </div>
       </div>

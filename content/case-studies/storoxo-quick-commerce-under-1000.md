@@ -7,10 +7,10 @@ date: 2025-12-12
 lastmod: 2025-12-12
 category: "Client Architecture"
 tags: ["Quick Commerce", "Performance Engineering", "Razorpay", "Full Stack"]
-excerpt: "Engineering Storoxo.com — a fast, resilient full-stack quick commerce platform with Razorpay checkout, real-time order workflows, and FinOps-grade infrastructure efficiency."
+excerpt: "Engineering Storoxo.com: a fast, resilient full-stack quick commerce platform with Razorpay checkout, real-time order workflows, and FinOps-grade infrastructure efficiency."
 featured: true
 featuredImage: "/img/case-studies/storoxo-logo-new-small.png"
-featuredImageCaption: "Storoxo — engineered for sub-second storefront speed and lean operational scale."
+featuredImageCaption: "Storoxo: engineered for sub-second storefront speed and lean operational scale."
 readTime: "2 min read"
 ---
 

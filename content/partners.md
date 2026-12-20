@@ -1,10 +1,11 @@
 ---
-title: "Our Partners"
+title: "Ecosystem & Verification"
 url: "/partners/"
 badge: "Company Info"
+description: "PlotKai's verified business registrations and global cloud infrastructure ecosystem including Google for Startups, Cloudflare, and Dun & Bradstreet."
 ---
 
-At **Plotkai Interactive**, our operations, products, and reliability are built upon enterprise-grade foundations. We are proud to partner with leading global programs, compliance authorities, and visionary initiatives to engineer digital products that scale.
+PlotKai's operations and production infrastructure rely on verified corporate registrations and established cloud platforms.
 
 <div class="partners-container">
 <style>
@@ -58,8 +59,8 @@ align-items: flex-start;
 width: 100%;
 }
 .partner-logo-box {
-background: rgba(0, 0, 0, 0.1);
-border: 1px solid rgba(0, 0, 0, 0.06);
+background: rgba(255, 255, 255, 0.94);
+border: 1px solid rgba(255, 255, 255, 0.2);
 border-radius: 12px;
 height: 76px;
 width: 150px;
@@ -237,32 +238,32 @@ gap: 10px !important;
 }
 </style>
 
-<div class="section-header">Global Infrastructure & Compliance Partners</div>
+<div class="section-header">Ecosystem &amp; Registrations</div>
 
 <div class="partners-grid">
 <!-- Google Cloud for Startups -->
 <div class="partner-card">
 <div class="partner-top-section">
 <div class="partner-logo-box">
-<img class="partner-logo" src="/img/Google_for_Startups_logo.png" alt="Google Cloud for Startups Logo" loading="lazy" decoding="async" />
+<img class="partner-logo" src="/img/Google_for_Startups_logo.png" alt="Google for Startups Logo" loading="lazy" decoding="async" />
 </div>
 <div class="partner-info">
 <div class="partner-header">
-<h4 class="partner-title">Google Cloud</h4>
-<span class="partner-role-badge">Infrastructure Partner</span>
+<h4 class="partner-title">Google for Startups</h4>
+<span class="partner-role-badge">Program Member (2025-27)</span>
 </div>
 <p class="partner-description">
-We deploy secure, scalable architectures leveraging enterprise-grade Google Cloud infrastructure.
+Active member of the Google for Startups program, building scalable architectures on Google Cloud infrastructure.
 </p>
 </div>
 </div>
 <div class="partner-bottom-section">
 <ul class="partner-features">
-<li>Scalable GKE & Kubernetes clusters</li>
-<li>Advanced BigQuery analytics tools</li>
-<li>Sub-second serverless cold starts</li>
+<li>GKE &amp; Cloud Run workloads</li>
+<li>BigQuery &amp; Cloud SQL data layers</li>
+<li>Automated CI/CD delivery</li>
 </ul>
-<a class="partner-action-link" href="https://cloud.google.com/" target="_blank">
+<a class="partner-action-link" href="https://cloud.google.com/" target="_blank" rel="noopener">
 Explore GCP Ecosystem <span>→</span>
 </a>
 </div>
@@ -277,20 +278,20 @@ Explore GCP Ecosystem <span>→</span>
 <div class="partner-info">
 <div class="partner-header">
 <h4 class="partner-title">Cloudflare</h4>
-<span class="partner-role-badge">Security & Edge Partner</span>
+<span class="partner-role-badge">Edge &amp; Security Stack</span>
 </div>
 <p class="partner-description">
-We orchestrate global low-latency content delivery and advanced security using Cloudflare's edge network.
+We deploy low-latency edge caching, Workers, Turnstile, and WAF protection on Cloudflare.
 </p>
 </div>
 </div>
 <div class="partner-bottom-section">
 <ul class="partner-features">
-<li>Global CDN content acceleration</li>
-<li>Enterprise DDoS & WAF mitigation</li>
-<li>Ultra-resilient edge DNS routing</li>
+<li>Global CDN &amp; edge caching</li>
+<li>DDoS &amp; WAF mitigation</li>
+<li>Serverless Cloudflare Workers</li>
 </ul>
-<a class="partner-action-link" href="https://www.cloudflare.com/" target="_blank">
+<a class="partner-action-link" href="https://www.cloudflare.com/" target="_blank" rel="noopener">
 Learn about Edge Security <span>→</span>
 </a>
 </div>
@@ -304,28 +305,28 @@ Learn about Edge Security <span>→</span>
 </div>
 <div class="partner-info">
 <div class="partner-header">
-<h4 class="partner-title">Dun & Bradstreet</h4>
-<span class="partner-role-badge">Corporate Identity Partner</span>
+<h4 class="partner-title">Dun &amp; Bradstreet</h4>
+<span class="partner-role-badge">Verified Business Registry</span>
 </div>
 <p class="partner-description">
-Our active D-U-N-S® registration verifies our corporate identity, financial credibility, and compliance.
+Active D-U-N-S® registration for Plotkai Interactive verifying our global B2B corporate identity.
 </p>
 </div>
 </div>
 <div class="partner-bottom-section">
 <ul class="partner-features">
-<li>Verified global B2B credibility</li>
-<li>Active D-U-N-S® identity status</li>
-<li>Enterprise trade compliance</li>
+<li>Verified B2B registry profile</li>
+<li>Active D-U-N-S® number</li>
+<li>Standard enterprise vendor onboarding</li>
 </ul>
-<a class="partner-action-link" href="https://www.dnb.com/business-directory/company-profiles.plotkai_interactive.af953e0df1f6fdd22b4dcf9b19754862.html" target="_blank">
+<a class="partner-action-link" href="https://www.dnb.com/business-directory/company-profiles.plotkai_interactive.af953e0df1f6fdd22b4dcf9b19754862.html" target="_blank" rel="noopener">
 Verify B2B Registry <span>→</span>
 </a>
 </div>
 </div>
 </div>
 
-<div class="section-header">Trusted by Visionaries</div>
+<div class="section-header">Documented Client Implementation</div>
 
 <div class="partners-grid">
 <!-- Yognishtha -->
@@ -337,18 +338,18 @@ Verify B2B Registry <span>→</span>
 <div class="partner-info">
 <div class="partner-header">
 <h4 class="partner-title">Yognishtha Trust</h4>
-<span class="partner-role-badge">Client & Platform Partner</span>
+<span class="partner-role-badge">Client Implementation</span>
 </div>
 <p class="partner-description">
-We architected a premium digital portal with zero-cost hosting to scale their wellness community.
+We architected a cloud-hosted web portal with automated CI/CD to scale their wellness community.
 </p>
 </div>
 </div>
 <div class="partner-bottom-section">
 <ul class="partner-features">
-<li>Zero-ops static &amp; serverless pipeline</li>
+<li>Static and serverless pipeline</li>
 <li>Automated GCP Cloud Run CI/CD</li>
-<li>Sub-second edge delivery &amp; lean compute</li>
+<li>Sub-second edge delivery and lean compute</li>
 </ul>
 <a class="partner-action-link" href="https://yognishtha.in/" target="_blank">
 Visit Yognishtha Platform <span>→</span>

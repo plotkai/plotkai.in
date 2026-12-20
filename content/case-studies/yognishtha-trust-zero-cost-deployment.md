@@ -11,7 +11,7 @@ featuredImageCaption: "Production serverless deployment pipeline for Yognishtha 
 readTime: "2 min read"
 ---
 
-Yognishtha Trust needed a fast, resilient digital platform to serve their growing wellness community—with zero ongoing ops burden for their team.
+Yognishtha Trust needed a fast, resilient digital platform to serve their growing wellness community with zero ongoing ops burden for their team.
 
 ## Automated CI/CD Pipeline on Google Cloud Run
 

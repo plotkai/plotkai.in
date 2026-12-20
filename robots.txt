@@ -1,9 +1,0 @@
-# Robots.txt for plotkai.github.io
-User-agent: *
-Disallow:
-
-# Allow crawling of all content
-Allow: /
-
-# Sitemap location
-Sitemap: https://plotkai.in/sitemap.xml

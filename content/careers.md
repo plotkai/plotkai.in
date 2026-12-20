@@ -1,7 +1,7 @@
 ---
 title: "Careers"
 url: "/careers/"
-description: "Join Plotkai Interactive — explore open roles and our culture."
+description: "Join Plotkai Interactive: explore open roles and our culture."
 ---
 
 <div class="login-container" id="login-gate">
@@ -16,7 +16,7 @@ description: "Join Plotkai Interactive — explore open roles and our culture."
   <div class="login-card sleep-card" id="sleep-message" style="display: none;">
     <div class="sleep-icon">💤</div>
     <h2 class="sleep-title">No Open Positions</h2>
-    <p class="sleep-subtitle">We're hiring slowly and thoughtfully — just like our products. <strong></strong></p>
+    <p class="sleep-subtitle">We're hiring slowly and thoughtfully: just like our products. <strong></strong></p>
     <div class="sleep-divider"></div>
     <p class="sleep-body">
       We'll be back soon. 
