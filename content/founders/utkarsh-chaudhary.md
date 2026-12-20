@@ -39,12 +39,6 @@ focusAreas:
   - icon: "gauge"
     title: "FinOps & Reliability"
     description: "Balancing performance, resilience, and cloud spend so engineering investments support business growth."
-peerProfile:
-  name: "Abhilasha Chaudhary"
-  shortName: "Abhilasha"
-  role: "Co-Founder & Head of Product"
-  meta: "B.Tech in Computer Science · 10+ Years Experience in Cloud & Platform Engineering"
-  url: "/about-us/abhilasha-chaudhary/"
 ---
 
 ## Engineering Background & Approach
