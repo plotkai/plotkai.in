@@ -12,9 +12,11 @@
     {{- $parentHref := $ctx.Parent.RelPermalink -}}
     {{- if or (eq $ctx.Section "case-studies") (eq $ctx.Section "products") -}}
       {{- $parentHref = "/work/" -}}
+    {{- else if eq $ctx.Section "founders" -}}
+      {{- $parentHref = "/about-us/" -}}
     {{- end -}}
     <a href="{{ $parentHref }}" class="hover:text-brand-teal transition-colors">
-      {{- if or (eq $ctx.Section "case-studies") (eq $ctx.Section "products") -}}Work{{- else -}}{{ $ctx.Parent.Title }}{{- end -}}
+      {{- if or (eq $ctx.Section "case-studies") (eq $ctx.Section "products") -}}Work{{- else if eq $ctx.Section "founders" -}}About Plotkai{{- else -}}{{ $ctx.Parent.Title }}{{- end -}}
     </a>
     {{- end -}}
     <span aria-hidden="true">/</span>
@@ -26,6 +28,11 @@
   {{- if or (eq $ctx.Section "case-studies") (eq $ctx.Section "products") -}}
     {{- $resolvedBackUrl = "/work/" -}}
     {{- $resolvedBackLabel = "Back to Work" -}}
+  {{- else if eq $ctx.Section "founders" -}}
+    {{- if $ctx.IsPage -}}
+      {{- $resolvedBackUrl = "/about-us/" -}}
+      {{- $resolvedBackLabel = "Back to About Plotkai" -}}
+    {{- end -}}
   {{- else if eq $ctx.Section "blog" -}}
     {{- if $ctx.IsPage -}}
       {{- $resolvedBackUrl = "/blog/" -}}

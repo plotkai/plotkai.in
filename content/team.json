@@ -5,12 +5,31 @@
         "photo": "/img/team/utkarsh_11.jpg",
         "name": "Utkarsh Chaudhary",
         "position": "Founder & Head of Engineering",
+        "education": "B.Tech in Computer Science",
+        "experience": "12+ Years IT Experience",
+        "profileUrl": "/about-us/utkarsh-chaudhary/",
+        "summary": "Hands-on engineering leader specializing in cloud architecture, applied AI, data science & analytics, and product engineering across Pharma, Fintech, and Automotive systems.",
         "philosophy": "Simplicity is the ultimate sophistication in system design.",
         "linkedin": "https://www.linkedin.com/in/devutkarsh/",
+        "industries": [
+            "Pharma",
+            "Fintech",
+            "Automotive"
+        ],
+        "companies": [
+            "Bristol Myers Squibb",
+            "GE",
+            "Philips Lighting",
+            "Daimler Trucks",
+            "Credit Saison",
+            "Mercedes-Benz",
+            "Eugenie.ai"
+        ],
         "skills": [
-            "System Architecture",
-            "FinOps",
-            "AI/ML"
+            "Cloud Architecture",
+            "AI & Data Science",
+            "Product Engineering",
+            "FinOps"
         ]
     },
     {
@@ -19,12 +38,25 @@
         "photo": "/img/team/abhilasha_27.jpg",
         "name": "Abhilasha Chaudhary",
         "position": "Co-Founder & Head of Product",
+        "education": "B.Tech in Computer Science",
+        "experience": "10+ Years Experience",
+        "profileUrl": "/about-us/abhilasha-chaudhary/",
+        "summary": "Cloud and platform engineering leader with over a decade of experience leading delivery teams across Banking and Retail environments.",
         "philosophy": "Great products are simple and user-centric.",
         "linkedin": "",
+        "industries": [
+            "Banking",
+            "Retail"
+        ],
+        "companies": [
+            "Accenture",
+            "Infosys"
+        ],
         "skills": [
+            "Cloud Technology",
+            "Platform Engineering",
             "Product Strategy",
-            "UI/UX Design",
-            "Growth"
+            "Team Leadership"
         ]
     }
 ]
