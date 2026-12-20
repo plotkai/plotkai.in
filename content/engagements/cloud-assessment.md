@@ -3,7 +3,7 @@ title: "Cloud Assessment"
 url: "/engagements/cloud-assessment/"
 type: "engagements"
 icon: "eye"
-weight: 10
+weight: 20
 isLead: true
 offerBadge: "Lead Entry Engagement"
 duration: "1–2 weeks"

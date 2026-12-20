@@ -3,7 +3,7 @@ title: "Product Sprint"
 url: "/engagements/product-sprint/"
 type: "engagements"
 icon: "code"
-weight: 30
+weight: 10
 offerBadge: "Product Delivery"
 duration: "4–8 weeks"
 description: "A 4–8 week paid product engineering sprint covering technical discovery, architecture, full-stack implementation, and production deployment."

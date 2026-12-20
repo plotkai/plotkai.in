@@ -289,7 +289,7 @@
         </p>
         <div class="flex flex-wrap gap-3">
           <a href="/about-us/" class="btn-outline text-sm">About PlotKai</a>
-          <a href="/capability-statement/" class="btn-outline text-sm">Capability Sheet</a>
+          <a href="/engagements/" class="btn-outline text-sm">Explore Engagements</a>
         </div>
       </div>
 
@@ -344,7 +344,16 @@
     </div>
 
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mb-8">
-      <a href="/engagements/cloud-assessment/" class="card reveal block no-underline group border-brand-coral/40 p-6" style="text-decoration:none;">
+      <a href="/engagements/product-sprint/" class="card reveal block no-underline group p-6" style="text-decoration:none;">
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <span class="icon-box">{{ partial "icon.html" (dict "name" "code") }}</span>
+          <span class="text-xs font-semibold text-brand-teal">4-8 wks</span>
+        </div>
+        <h3 class="text-base font-bold font-space text-white mb-2 group-hover:text-brand-coral transition-colors">Product Sprint</h3>
+        <p class="text-xs text-white/65 leading-relaxed m-0">Discovery, architecture, build, and production launch.</p>
+      </a>
+
+      <a href="/engagements/cloud-assessment/" class="card reveal reveal-delay-1 block no-underline group border-brand-coral/40 p-6" style="text-decoration:none;">
         <div class="flex items-center justify-between gap-2 mb-3">
           <span class="icon-box-coral">{{ partial "icon.html" (dict "name" "eye") }}</span>
           <span class="text-xs font-semibold text-brand-coral">1-2 wks</span>
@@ -353,22 +362,13 @@
         <p class="text-xs text-white/65 leading-relaxed m-0">Architecture, cost, security, and reliability roadmap.</p>
       </a>
 
-      <a href="/engagements/platform-accelerator/" class="card reveal reveal-delay-1 block no-underline group p-6" style="text-decoration:none;">
+      <a href="/engagements/platform-accelerator/" class="card reveal reveal-delay-2 block no-underline group p-6" style="text-decoration:none;">
         <div class="flex items-center justify-between gap-2 mb-3">
           <span class="icon-box">{{ partial "icon.html" (dict "name" "layers") }}</span>
           <span class="text-xs font-semibold text-brand-teal">3-6 wks</span>
         </div>
         <h3 class="text-base font-bold font-space text-white mb-2 group-hover:text-brand-coral transition-colors">Platform Accelerator</h3>
         <p class="text-xs text-white/65 leading-relaxed m-0">CI/CD, Terraform IaC, Kubernetes, and telemetry.</p>
-      </a>
-
-      <a href="/engagements/product-sprint/" class="card reveal reveal-delay-2 block no-underline group p-6" style="text-decoration:none;">
-        <div class="flex items-center justify-between gap-2 mb-3">
-          <span class="icon-box">{{ partial "icon.html" (dict "name" "code") }}</span>
-          <span class="text-xs font-semibold text-brand-teal">4-8 wks</span>
-        </div>
-        <h3 class="text-base font-bold font-space text-white mb-2 group-hover:text-brand-coral transition-colors">Product Sprint</h3>
-        <p class="text-xs text-white/65 leading-relaxed m-0">Discovery, architecture, build, and production launch.</p>
       </a>
 
       <a href="/engagements/ai-implementation/" class="card reveal reveal-delay-3 block no-underline group p-6" style="text-decoration:none;">
@@ -383,7 +383,7 @@
 
     <div class="reveal text-center">
       <p class="text-xs text-white/55 mb-5">
-        Paid engagements scoped to complexity. Request a tailored proposal after a brief discovery call.
+        Fixed-scope engagements · Tailored proposal shared after a brief scoping call.
       </p>
       <div class="flex flex-wrap gap-3 justify-center">
         <a href="/engagements/" class="btn-secondary text-sm">Compare Engagements</a>

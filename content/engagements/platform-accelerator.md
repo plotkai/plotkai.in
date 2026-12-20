@@ -3,7 +3,7 @@ title: "Platform Accelerator"
 url: "/engagements/platform-accelerator/"
 type: "engagements"
 icon: "layers"
-weight: 20
+weight: 30
 offerBadge: "DevOps & Platform"
 duration: "3–6 weeks"
 description: "A 3–6 week paid engineering engagement to automate CI/CD, codify infrastructure in Terraform, optimize Kubernetes, and establish production observability."

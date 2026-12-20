@@ -112,24 +112,24 @@ enableGitInfo = true
   weight = 30
 
 [[menu.main]]
+  name = "Product Engineering Sprint"
+  url = "/engagements/product-sprint/"
+  parent = "engagements"
+  pre = "code"
+  weight = 10
+
+[[menu.main]]
   name = "Cloud & Infrastructure Assessment"
   url = "/engagements/cloud-assessment/"
   parent = "engagements"
   pre = "eye"
-  weight = 10
+  weight = 20
 
 [[menu.main]]
   name = "Platform Engineering Accelerator"
   url = "/engagements/platform-accelerator/"
   parent = "engagements"
   pre = "git-branch"
-  weight = 20
-
-[[menu.main]]
-  name = "Product Engineering Sprint"
-  url = "/engagements/product-sprint/"
-  parent = "engagements"
-  pre = "code"
   weight = 30
 
 [[menu.main]]
@@ -171,18 +171,11 @@ enableGitInfo = true
   weight = 20
 
 [[menu.main]]
-  name = "Capability Statement"
-  url = "/capability-statement/"
-  parent = "company"
-  pre = "book-open"
-  weight = 30
-
-[[menu.main]]
   name = "Ecosystem & Verification"
   url = "/partners/"
   parent = "company"
   pre = "handshake"
-  weight = 40
+  weight = 30
 
 # ==================== Footer Menus ====================
 
@@ -200,11 +193,6 @@ enableGitInfo = true
   name = "For Growing Businesses"
   url = "/for-growing-businesses/"
   weight = 30
-
-[[menu.footer_solutions]]
-  name = "Capability Statement"
-  url = "/capability-statement/"
-  weight = 40
 
 [[menu.footer_services]]
   name = "Product Engineering"
@@ -232,18 +220,18 @@ enableGitInfo = true
   weight = 5
 
 [[menu.footer_engagements]]
+  name = "Product Sprint"
+  url = "/engagements/product-sprint/"
+  weight = 10
+
+[[menu.footer_engagements]]
   name = "Cloud Assessment"
   url = "/engagements/cloud-assessment/"
-  weight = 10
+  weight = 20
 
 [[menu.footer_engagements]]
   name = "Platform Accelerator"
   url = "/engagements/platform-accelerator/"
-  weight = 20
-
-[[menu.footer_engagements]]
-  name = "Product Sprint"
-  url = "/engagements/product-sprint/"
   weight = 30
 
 [[menu.footer_engagements]]
