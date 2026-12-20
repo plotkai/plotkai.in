@@ -38,5 +38,5 @@ faqs:
   - q: "Do you require write access to our production systems?"
     a: "No. Assessments are conducted using read-only cloud/monitoring access and architecture sessions with your team."
   - q: "What happens after the assessment?"
-    a: "You keep the full roadmap and can execute it with your own team, or engage PlotKai for a Platform Engineering Accelerator or Growth Retainer to implement the highest-priority improvements."
+    a: "You keep the full roadmap and can execute it with your own team, or engage Plotkai for a Platform Engineering Accelerator or Growth Retainer to implement the highest-priority improvements."
 ---

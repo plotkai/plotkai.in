@@ -1,7 +1,7 @@
 {{- $org := dict
   "@context" "https://schema.org"
   "@type" "Organization"
-  "name" "PlotKai"
+  "name" "Plotkai"
   "legalName" (site.Params.legalName | default "Plotkai Interactive")
   "url" site.BaseURL
   "logo" ("/img/plotkai-logo-square.png" | absURL)
@@ -26,7 +26,7 @@
   {{- $profService := dict
     "@context" "https://schema.org"
     "@type" "ProfessionalService"
-    "name" "PlotKai"
+    "name" "Plotkai"
     "url" site.BaseURL
     "description" site.Params.description
     "email" (site.Params.email | default "contact@plotkai.in")
@@ -45,7 +45,7 @@
     "url" .Permalink
     "provider" (dict
       "@type" "Organization"
-      "name" "PlotKai"
+      "name" "Plotkai"
       "url" site.BaseURL
     )
     "areaServed" "IN"
@@ -64,10 +64,10 @@
     "dateModified" ((.Lastmod | default .Date).Format "2006-01-02T15:04:05Z07:00")
     "image" $img
     "mainEntityOfPage" .Permalink
-    "author" (dict "@type" "Organization" "name" "PlotKai")
+    "author" (dict "@type" "Organization" "name" "Plotkai")
     "publisher" (dict
       "@type" "Organization"
-      "name" "PlotKai"
+      "name" "Plotkai"
       "logo" (dict "@type" "ImageObject" "url" ("/img/plotkai-logo-square.png" | absURL))
     )
   -}}

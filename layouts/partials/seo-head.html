@@ -4,7 +4,7 @@
 {{- end -}}
 {{- $desc := .Description | default .Params.excerpt | default site.Params.description -}}
 {{- if eq .Kind "404" -}}
-  {{- $desc = "Page not found on PlotKai. Explore our product, cloud, platform, and applied AI engineering services." -}}
+  {{- $desc = "Page not found on Plotkai. Explore our product, cloud, platform, and applied AI engineering services." -}}
 {{- end -}}
 {{- $canonical := .Permalink -}}
 {{- $ogRel := .Params.ogImage | default .Params.featuredImage | default site.Params.ogImage | default "/img/og-plotkai.png" -}}

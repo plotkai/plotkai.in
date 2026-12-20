@@ -1,14 +1,14 @@
 baseURL = "https://plotkai.in/"
 locale = "en-us"
-title = "PlotKai: Product, Cloud, Platform & Applied AI Engineering Studio"
+title = "Plotkai: Product, Cloud, Platform & Applied AI Engineering Studio"
 disableKinds = ["taxonomy", "term"]
 enableGitInfo = true
 
 [params]
-  brandName = "PlotKai"
+  brandName = "Plotkai"
   legalName = "Plotkai Interactive"
   description = "Founder-led remote-first Indian engineering studio helping startups, technology companies, and growing businesses build reliable software, modernize cloud infrastructure, and ship practical AI."
-  author = "PlotKai"
+  author = "Plotkai"
   email = "contact@plotkai.in"
   phone = "+91 90443 99422"
   linkedin = "https://www.linkedin.com/company/plotkai-interactive/"
@@ -157,7 +157,7 @@ enableGitInfo = true
   weight = 60
 
 [[menu.main]]
-  name = "About PlotKai"
+  name = "About Plotkai"
   url = "/about-us/"
   parent = "company"
   pre = "users"
@@ -240,7 +240,7 @@ enableGitInfo = true
   weight = 40
 
 [[menu.footer_company]]
-  name = "About PlotKai"
+  name = "About Plotkai"
   url = "/about-us/"
   weight = 10
 

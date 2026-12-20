@@ -2,10 +2,10 @@
 title: "Ecosystem & Verification"
 url: "/partners/"
 badge: "Company Info"
-description: "PlotKai's verified business registrations and global cloud infrastructure ecosystem including Google for Startups, Cloudflare, and Dun & Bradstreet."
+description: "Plotkai's verified business registrations and global cloud infrastructure ecosystem including Google for Startups, Cloudflare, and Dun & Bradstreet."
 ---
 
-PlotKai's operations and production infrastructure rely on verified corporate registrations and established cloud platforms.
+Plotkai's operations and production infrastructure rely on verified corporate registrations and established cloud platforms.
 
 <div class="partners-container">
 <style>

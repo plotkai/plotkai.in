@@ -31,7 +31,7 @@ challenges:
     title: "Moving AI features to production"
     detail: "Internal teams need repeatable inference routing, evaluation harnesses, latency monitoring, and data governance around LLM workloads."
 howWeHelp:
-  summary: "PlotKai works alongside your internal engineering and DevOps leads to standardize infrastructure, automate delivery pipelines, and raise system reliability without disrupting active product sprints."
+  summary: "Plotkai works alongside your internal engineering and DevOps leads to standardize infrastructure, automate delivery pipelines, and raise system reliability without disrupting active product sprints."
   points:
     - title: "Infrastructure as Code & GitOps"
       detail: "Consolidate console-managed cloud resources into modular Terraform/OpenTofu and declarative GitOps workflows with ArgoCD or Flux."

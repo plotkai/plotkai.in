@@ -8,7 +8,7 @@ date: 2026-05-22
 lastmod: 2026-12-20
 category: "Services"
 tags: ["Observability", "OpenTelemetry", "Prometheus", "Grafana", "Logging", "Alerting"]
-description: "Unified telemetry, OpenTelemetry tracing, structured logging, and actionable SLO alerting engineered by PlotKai."
+description: "Unified telemetry, OpenTelemetry tracing, structured logging, and actionable SLO alerting engineered by Plotkai."
 excerpt: "Establish unified telemetry across logs, metrics, and traces so engineering teams diagnose production issues quickly."
 subhead: "We design and implement OpenTelemetry-based observability foundations that connect application behavior, database performance, and infrastructure health without runaway tooling spend."
 ctaLabel: "Discuss Observability"

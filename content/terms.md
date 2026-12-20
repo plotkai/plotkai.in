@@ -2,7 +2,7 @@
 title: "Terms & Conditions"
 url: "/terms/"
 badge: "Legal"
-description: "Terms and Conditions governing the use of PlotKai's website and engineering engagement inquiries."
+description: "Terms and Conditions governing the use of Plotkai's website and engineering engagement inquiries."
 ---
 
 ## The Basics

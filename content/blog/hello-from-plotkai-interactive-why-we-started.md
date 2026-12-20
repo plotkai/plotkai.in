@@ -1,17 +1,17 @@
 ---
-title: "Why We Started PlotKai"
+title: "Why We Started Plotkai"
 date: 2025-10-23
 lastmod: 2026-12-20
 category: "Engineering"
-tags: ["Introduction", "Engineering Studio", "PlotKai"]
+tags: ["Introduction", "Engineering Studio", "Plotkai"]
 excerpt: "Why we built a remote-first, founder-led engineering studio focused on practical software, cloud reliability, and maintainable systems."
 featured: false
 featuredImage: "/img/blog/business-card-back.jpg"
-featuredImageCaption: "PlotKai engineering studio"
+featuredImageCaption: "Plotkai engineering studio"
 readTime: "2 min read"
 ---
 
-We started PlotKai because growing businesses and startup founders consistently run into the same engineering bottleneck: software delivery becomes slow, cloud infrastructure becomes harder to operate, and teams end up stuck choosing between hiring large specialist teams too early or working with generic IT vendors.
+We started Plotkai because growing businesses and startup founders consistently run into the same engineering bottleneck: software delivery becomes slow, cloud infrastructure becomes harder to operate, and teams end up stuck choosing between hiring large specialist teams too early or working with generic IT vendors.
 
 ## What We Set Out to Do Differently
 

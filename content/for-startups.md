@@ -31,7 +31,7 @@ challenges:
     title: "Hiring overhead before product-market fit"
     detail: "Committing to full-time specialist hires in DevOps or AI before proving ROI locks in fixed payroll too early."
 howWeHelp:
-  summary: "PlotKai embeds directly with founders and CTOs as a senior engineering partner, designing architecture and shipping production code in your repositories from week one."
+  summary: "Plotkai embeds directly with founders and CTOs as a senior engineering partner, designing architecture and shipping production code in your repositories from week one."
   points:
     - title: "Zero-to-one & v2 product sprints"
       detail: "Scope and build customer-facing web SaaS, backend APIs, billing, and multi-tenant architecture in 4–8 week sprints."
@@ -68,7 +68,7 @@ examples:
     detail: "Auditing AWS/GCP workloads, eliminating unused compute, codifying environments in Terraform, and automating CI/CD releases."
     outcome: "Clear cost reduction roadmap and repeatable deployment pipeline."
 faqs:
-  - q: "Will PlotKai work inside our existing GitHub/GitLab repositories?"
+  - q: "Will Plotkai work inside our existing GitHub/GitLab repositories?"
     a: "Yes. All architecture, application code, Infrastructure as Code, and CI/CD workflows are committed directly to your repositories so your team retains 100% ownership from day one."
   - q: "How do we start without committing to a multi-month contract?"
     a: "Most startups begin with either a 1–2 week Cloud & Infrastructure Assessment or a scoped 4–8 week Product Engineering Sprint. Both have defined deliverables and clear completion criteria."

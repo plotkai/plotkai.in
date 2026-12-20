@@ -1,8 +1,8 @@
 ---
 title: "Discuss Your Project"
 url: "/contact/"
-badge: "Contact PlotKai"
-description: "Start an engineering conversation with PlotKai. Reach our leadership directly for product engineering, cloud assessments, platform engineering, or applied AI."
+badge: "Contact Plotkai"
+description: "Start an engineering conversation with Plotkai. Reach our leadership directly for product engineering, cloud assessments, platform engineering, or applied AI."
 ---
 
 Tell us what you are building, stabilizing, or automating. Whether you are evaluating a **Cloud & Infrastructure Assessment**, unblocking a product roadmap, or exploring practical AI workflows, your inquiry goes directly to our engineering leadership.

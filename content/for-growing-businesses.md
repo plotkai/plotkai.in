@@ -28,7 +28,7 @@ challenges:
     title: "No in-house engineering leadership"
     detail: "Hiring a full software team feels risky when you need practical internal systems rather than a large IT department."
 howWeHelp:
-  summary: "PlotKai translates your operational bottlenecks into dependable, easy-to-use internal software, automated system integrations, and practical AI tools without requiring you to manage an engineering team."
+  summary: "Plotkai translates your operational bottlenecks into dependable, easy-to-use internal software, automated system integrations, and practical AI tools without requiring you to manage an engineering team."
   points:
     - title: "Custom business applications & portals"
       detail: "Build focused web applications for order management, vendor coordination, field operations, or customer self-service."
@@ -61,7 +61,7 @@ examples:
     detail: "Integrating e-commerce storefronts, payment gateways, and fulfillment status into a single operational portal with role-based access."
     outcome: "Real-time operational visibility across teams without spreadsheet reconciliation."
 faqs:
-  - q: "Do we need an internal IT or engineering team to work with PlotKai?"
+  - q: "Do we need an internal IT or engineering team to work with Plotkai?"
     a: "No. We handle technical discovery, architecture, development, cloud setup, and documentation, and we train your operations team on how to use and manage the system."
   - q: "Can you integrate with the software we already use?"
     a: "Yes. Wherever your existing CRM, accounting, payment, or logistics tools expose APIs or webhooks, we integrate directly rather than forcing you to replace working systems."
