@@ -2,6 +2,7 @@
 title: "Platform Engineering"
 url: "/services/platform-engineering/"
 coreService: true
+weight: 30
 icon: "layers"
 pillarTag: "03 · Platform Engineering"
 heroHeadline: "Faster Pipelines. Reliable Ops."

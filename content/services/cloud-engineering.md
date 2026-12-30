@@ -4,6 +4,7 @@ url: "/services/cloud-engineering/"
 aliases:
   - "/services/cloud-services/"
 coreService: true
+weight: 20
 icon: "cloud"
 pillarTag: "02 · Cloud Engineering"
 heroHeadline: "Resilient Cloud. Controlled Spend."

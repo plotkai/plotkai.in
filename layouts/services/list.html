@@ -16,7 +16,7 @@
   <!-- Primary 4 Services -->
   <section class="mb-12">
     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-      {{ range where .Pages "Params.coreService" true }}
+      {{ range (where .Pages "Params.coreService" true).ByWeight }}
       <a href="{{ .RelPermalink }}" class="card reveal block no-underline group flex flex-col justify-between" style="text-decoration:none;">
         <div>
           <div class="flex items-center gap-3 mb-4">

@@ -4,6 +4,7 @@ url: "/services/ai-automation/"
 aliases:
   - "/services/artificial-intelligence-ai-ml/"
 coreService: true
+weight: 40
 icon: "brain"
 pillarTag: "04 · Applied AI & Automation"
 heroHeadline: "Put Practical AI to Work"

@@ -2,6 +2,7 @@
 title: "Product Engineering"
 url: "/services/product-engineering/"
 coreService: true
+weight: 10
 icon: "code"
 pillarTag: "01 · Product Engineering"
 heroHeadline: "Ship Reliable Software Products"
