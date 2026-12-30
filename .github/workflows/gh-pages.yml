@@ -30,7 +30,7 @@ jobs:
 
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v4
-        if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/b2b')
+        if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/b2b' || github.ref == 'refs/heads/crayons')
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./public
