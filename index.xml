@@ -133,34 +133,25 @@
  
  
  
- 
- 
- 
- 
 
  &lt;div 
- class="relative group rounded-2xl border bg-brand-dark/40 backdrop-blur-md transition-all duration-500 hover:-translate-y-2 border-brand-coral/40 hover:border-brand-coral hover:shadow-brand-coral/15 hover:shadow-2xl flex flex-col justify-between overflow-hidden"
+ class="relative group rounded-2xl border bg-white shadow-xs hover:shadow-md transition-all duration-300 hover:-translate-y-1 border-[#dc4c1f]/35 hover:border-[#dc4c1f] flex flex-col justify-between overflow-hidden"
  data-member-id="utkarsh_11"
  &gt;
- 
- &lt;div class="absolute inset-0 -z-10 bg-gradient-to-br from-white/[0.02] to-transparent opacity-100 transition-opacity duration-300"&gt;&lt;/div&gt;
- &lt;div class="absolute -right-20 -top-20 w-40 h-40 rounded-full blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" style="background-color: ZgotmplZ;"&gt;&lt;/div&gt;
-
  &lt;div&gt;
  
- &lt;div class="relative w-full h-80 md:h-[380px] overflow-hidden bg-gradient-to-br from-brand-dark to-black flex items-center justify-center border-b border-white/5"&gt;
+ &lt;div class="relative w-full h-80 md:h-[380px] overflow-hidden bg-[#f2f0ea] flex items-center justify-center border-b border-[#e4e1d8]"&gt;
  
  &lt;img src="https://plotkai.in/img/team/utkarsh_11_hu_3d3f2efb825207fe.webp" alt="Utkarsh Chaudhary" width="800" height="876" class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105 z-10"loading="lazy" decoding="async" onerror="this.style.display=&amp;#39;none&amp;#39;;"&gt;
  
  
- &lt;span class="absolute top-3 left-3 z-20 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-black/60 backdrop-blur-md border border-white/15 text-brand-coral"&gt;
+ &lt;span class="absolute top-3 left-3 z-20 font-mono text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-white/95 border border-[#dc4c1f]/30 text-[#c43f16] shadow-2xs"&gt;
  Leadership
  &lt;/span&gt;
  
  
- 
  &lt;div class="w-full h-full flex flex-col items-center justify-center z-0"&gt;
- &lt;div class="w-16 h-16 rounded-full bg-white/10 flex items-center justify-center text-2xl font-bold font-space text-white/90 border border-white/20"&gt;
+ &lt;div class="w-16 h-16 rounded-full bg-white flex items-center justify-center text-2xl font-bold font-display text-[#112a2f] border border-[#e4e1d8]"&gt;
  
  
  
@@ -169,21 +160,20 @@
  
  UC
  &lt;/div&gt;
- &lt;span class="text-[10px] uppercase tracking-widest text-white/40 font-bold mt-2"&gt;Plotkai Member&lt;/span&gt;
+ &lt;span class="font-mono text-[10px] uppercase tracking-widest text-[#5c6b6e] font-bold mt-2"&gt;Plotkai Member&lt;/span&gt;
  &lt;/div&gt;
  &lt;/div&gt;
 
  
- &lt;div class="px-6 pb-6 pt-4 flex flex-col flex-1 justify-between"&gt;
+ &lt;div class="px-6 pb-6 pt-5 flex flex-col flex-1 justify-between"&gt;
  &lt;div&gt;
- 
  &lt;div class="mb-3"&gt;
- &lt;h3 class="text-2xl font-bold font-space text-white transition-colors duration-300 group-hover:text-white/90"&gt;
+ &lt;h3 class="text-2xl font-bold font-display text-[#112a2f]"&gt;
  
- &lt;a href="https://plotkai.in/about-us/utkarsh-chaudhary/" class="hover:text-brand-teal transition-colors"&gt;Utkarsh Chaudhary&lt;/a&gt;
+ &lt;a href="https://plotkai.in/about-us/utkarsh-chaudhary/" class="hover:text-[#0f766e] transition-colors"&gt;Utkarsh Chaudhary&lt;/a&gt;
  
  &lt;/h3&gt;
- &lt;p class="text-xs font-semibold mt-0.5 text-brand-coral"&gt;Founder &amp;amp; Head of Engineering&lt;/p&gt;</description></item><item><title>Automate Work. Ditch Spreadsheets.</title><link>https://plotkai.in/for-growing-businesses/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://plotkai.in/for-growing-businesses/</guid><description/></item><item><title>Book a Discovery Call</title><link>https://plotkai.in/free-consultation/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://plotkai.in/free-consultation/</guid><description>&lt;p&gt;Book a focused 30-minute discovery session with engineering leadership to review your product roadmap, cloud architecture, or AI workflow scope.&lt;/p&gt;
+ &lt;p class="text-xs font-mono font-semibold mt-0.5 text-[#dc4c1f]"&gt;Founder &amp;amp; Head of Engineering&lt;/p&gt;</description></item><item><title>Automate Work. Ditch Spreadsheets.</title><link>https://plotkai.in/for-growing-businesses/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://plotkai.in/for-growing-businesses/</guid><description/></item><item><title>Book a Discovery Call</title><link>https://plotkai.in/free-consultation/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://plotkai.in/free-consultation/</guid><description>&lt;p&gt;Book a focused 30-minute discovery session with engineering leadership to review your product roadmap, cloud architecture, or AI workflow scope.&lt;/p&gt;
 &lt;div class="consultation-shell" id="consultation-wrapper"
  data-worker-url="https://plotkai-contact-worker.dev-utkarsh.workers.dev"
  data-turnstile-sitekey="0x4AAAAAAGmRFOwX4jASvJ47"&gt;
@@ -283,18 +273,18 @@
  &lt;line x1="3" y1="10" x2="21" y2="10"&gt;&lt;/line&gt;
  &lt;/svg&gt;
  &lt;/button&gt;
- &lt;span class="text-xs text-white/50"&gt;30-min engineering discovery call · Calendar request sent directly&lt;/span&gt;
+ &lt;span class="text-xs font-mono text-[#5c6b6e]"&gt;30-min engineering discovery call · Calendar request sent directly&lt;/span&gt;
  &lt;/div&gt;
  &lt;/form&gt;
 
  &lt;div id="consult-form-success" class="hidden text-center py-8"&gt;
- &lt;div class="w-14 h-14 mx-auto mb-4 rounded-full bg-emerald-500/15 border border-emerald-400/30 flex items-center justify-center text-emerald-400"&gt;
+ &lt;div class="w-14 h-14 mx-auto mb-4 rounded-full bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-700"&gt;
  &lt;svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"&gt;
  &lt;polyline points="20 6 9 17 4 12"&gt;&lt;/polyline&gt;
  &lt;/svg&gt;
  &lt;/div&gt;
- &lt;h3 class="text-2xl font-bold text-white mb-2"&gt;Consultation Request Submitted&lt;/h3&gt;
- &lt;p id="consult-success-summary" class="text-sm text-white/70 max-w-md mx-auto mb-6"&gt;&lt;/p&gt;</description></item><item><title>Careers</title><link>https://plotkai.in/careers/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://plotkai.in/careers/</guid><description>&lt;div class="login-container" id="login-gate"&gt;
+ &lt;h3 class="text-2xl font-bold font-display text-[#112a2f] mb-2"&gt;Consultation Request Submitted&lt;/h3&gt;
+ &lt;p id="consult-success-summary" class="text-sm text-[#3b4f54] max-w-md mx-auto mb-6"&gt;&lt;/p&gt;</description></item><item><title>Careers</title><link>https://plotkai.in/careers/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://plotkai.in/careers/</guid><description>&lt;div class="login-container" id="login-gate"&gt;
  &lt;div id="check-loader" style="text-align: center;"&gt;
  &lt;div class="spinner"&gt;&lt;/div&gt;
  &lt;p style="margin-top: 15px; color: #666; font-size: 14px;"&gt;Connecting to Plotkai Careers...&lt;/p&gt;
@@ -327,21 +317,19 @@
 .sleep-card {
  width: 100%;
  max-width: 480px;
- border: 1.5px solid rgba(255, 255, 255, 0.1);
+ border: 1px solid #e4e1d8;
  border-radius: 16px;
- padding: 50px 40px;
- background: rgba(255, 255, 255, 0.04);
- backdrop-filter: blur(12px);
- -webkit-backdrop-filter: blur(12px);
- box-shadow: 0 8px 40px rgba(0, 0, 0, 0.35);
+ padding: 44px 36px;
+ background: #ffffff;
+ box-shadow: 0 12px 32px rgba(17, 42, 47, 0.08);
  text-align: center;
- animation: fadeInUp 0.6s ease-out;
+ animation: fadeInUp 0.5s ease-out;
 }
 
 @keyframes fadeInUp {
  from {
  opacity: 0;
- transform: translateY(20px);
+ transform: translateY(14px);
  }
  to {
  opacity: 1;
@@ -350,85 +338,73 @@
 }
 
 .sleep-icon {
- font-size: 64px;
+ font-size: 52px;
  margin-bottom: 10px;
- animation: float 3s ease-in-out infinite;
-}
-
-@keyframes float {
- 0%, 100% { transform: translateY(0); }
- 50% { transform: translateY(-10px); }
 }
 
 .sleep-title {
- font-family: 'PT Serif Caption', serif !important;
- font-size: 28px !important;
- color: #ffffff !important;
+ font-family: var(--cr-font-display) !important;
+ font-size: 26px !important;
+ color: #112a2f !important;
  margin: 10px 0 8px 0 !important;
 }
 
 .sleep-subtitle {
  font-size: 15px !important;
- color: rgba(255, 255, 255, 0.6) !important;
+ color: #3b4f54 !important;
  margin: 0 0 20px 0 !important;
 }
 
 .sleep-subtitle strong {
- color: #daa520;
- font-weight: 900;
+ color: #0f766e;
+ font-weight: 700;
 }
 
 .sleep-divider {
- width: 60px;
+ width: 56px;
  height: 3px;
- background: linear-gradient(90deg, #daa520, #ff7f50);
+ background: linear-gradient(90deg, #0f766e, #dc4c1f);
  border-radius: 3px;
  margin: 0 auto 20px auto;
 }
 
 .sleep-body {
- font-size: 16px !important;
+ font-size: 15.5px !important;
  line-height: 1.7 !important;
- color: rgba(255, 255, 255, 0.65) !important;
- margin: 0 0 25px 0 !important;
+ color: #3b4f54 !important;
+ margin: 0 0 24px 0 !important;
 }
 
 .sleep-clock {
- font-family: 'Courier New', monospace;
- font-size: 22px;
- font-weight: bold;
- color: #daa520;
- background: rgba(218, 165, 32, 0.08);
+ font-family: var(--cr-font-mono);
+ font-size: 20px;
+ font-weight: 700;
+ color: #112a2f;
+ background: #f2f0ea;
  display: inline-block;
- padding: 10px 22px;
+ padding: 10px 20px;
  border-radius: 8px;
  margin-bottom: 20px;
- letter-spacing: 2px;
- border: 1px solid rgba(218, 165, 32, 0.25);
+ letter-spacing: 1.5px;
+ border: 1px solid #e4e1d8;
 }
 
 .sleep-hint {
  font-size: 13px !important;
- color: rgba(255, 255, 255, 0.4) !important;
+ color: #5c6b6e !important;
  margin: 0 !important;
 }
 
 .sleep-hint a {
- color: #ff7f50 !important;
- font-weight: 700;
- border: none !important;
-}
-
-.sleep-hint a:hover {
- background: none !important;
- opacity: 0.8;
+ color: #dc4c1f !important;
+ font-weight: 600;
 }
 
 .spinner {
- width: 40px;
- height: 40px;
- border: 3px solid rgba(255, 255, 255, 0.1);
- border-top: 3px solid #daa520;
+ width: 38px;
+ height: 38px;
+ border: 3px solid #e4e1d8;
+ border-top: 3px solid #0f766e;
  border-radius: 50%;
  animation: spin 1s linear infinite;
  margin: 0 auto;
@@ -595,18 +571,18 @@
  &lt;polygon points="22 2 15 22 11 13 2 9 22 2"&gt;&lt;/polygon&gt;
  &lt;/svg&gt;
  &lt;/button&gt;
- &lt;span class="text-xs text-white/55"&gt;Direct to engineering leadership &amp;middot; Aim to reply within 1 business day&lt;/span&gt;
+ &lt;span class="text-xs font-mono text-[#5c6b6e]"&gt;Direct to engineering leadership &amp;middot; Aim to reply within 1 business day&lt;/span&gt;
  &lt;/div&gt;
  &lt;/form&gt;
 
  &lt;div id="contact-form-success" class="hidden text-center py-8"&gt;
- &lt;div class="w-14 h-14 mx-auto mb-4 rounded-full bg-emerald-500/15 border border-emerald-400/30 flex items-center justify-center text-emerald-400"&gt;
+ &lt;div class="w-14 h-14 mx-auto mb-4 rounded-full bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-700"&gt;
  &lt;svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;
  &lt;polyline points="20 6 9 17 4 12"&gt;&lt;/polyline&gt;
  &lt;/svg&gt;
  &lt;/div&gt;
- &lt;h3 class="text-2xl font-bold text-white mb-2"&gt;Inquiry Received&lt;/h3&gt;
- &lt;p class="text-sm text-white/75 max-w-md mx-auto mb-6"&gt;
+ &lt;h3 class="text-2xl font-bold font-display text-[#112a2f] mb-2"&gt;Inquiry Received&lt;/h3&gt;
+ &lt;p class="text-sm text-[#3b4f54] max-w-md mx-auto mb-6"&gt;
  Thank you. Your inquiry has been logged directly with our engineering desk. We will reply to your work email within 1 business day.
  &lt;/p&gt;</description></item><item><title>Ecosystem &amp; Verification</title><link>https://plotkai.in/partners/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://plotkai.in/partners/</guid><description>&lt;p&gt;Plotkai&amp;rsquo;s operations and production infrastructure rely on verified corporate registrations and established cloud platforms.&lt;/p&gt;
 &lt;div class="partners-container"&gt;
@@ -614,23 +590,22 @@
 .partners-grid {
 display: flex;
 flex-direction: column;
-gap: 28px;
-margin-top: 32px;
-margin-bottom: 48px;
+gap: 24px;
+margin-top: 24px;
+margin-bottom: 40px;
 width: 100%;
 }
 .partner-card {
-background: rgba(255, 255, 255, 0.02);
-border: 1px solid rgba(255, 255, 255, 0.06);
+background: #ffffff;
+border: 1px solid #e4e1d8;
 border-radius: 16px;
-padding: 32px;
-transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+padding: 28px;
+transition: all 0.25s ease;
 display: flex;
 flex-direction: column;
 position: relative;
 overflow: hidden;
-box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
-backdrop-filter: blur(10px);
+box-shadow: 0 2px 10px rgba(17, 42, 47, 0.04);
 width: 100%;
 }
 .partner-card::before {
@@ -640,15 +615,14 @@ top: 0;
 left: 0;
 height: 100%;
 width: 4px;
-background: linear-gradient(180deg, var(--teal, #14b8a6), var(--coral, #ff7f50));
+background: linear-gradient(180deg, #0f766e, #dc4c1f);
 opacity: 0;
-transition: opacity 0.3s ease;
+transition: opacity 0.25s ease;
 }
 .partner-card:hover {
-transform: translateX(6px);
-border-color: rgba(20, 184, 166, 0.4);
-box-shadow: 0 12px 30px rgba(0, 128, 128, 0.12);
-background: rgba(255, 255, 255, 0.04);
+transform: translateY(-2px);
+border-color: #cfcbc0;
+box-shadow: 0 12px 28px rgba(17, 42, 47, 0.08);
 }
 .partner-card:hover::before {
 opacity: 1;
@@ -656,13 +630,13 @@ opacity: 1;
 .partner-top-section {
 display: flex;
 flex-direction: row;
-gap: 32px;
+gap: 28px;
 align-items: flex-start;
 width: 100%;
 }
 .partner-logo-box {
-background: rgba(255, 255, 255, 0.94);
-border: 1px solid rgba(255, 255, 255, 0.2);
+background: #fbfaf7;
+border: 1px solid #e4e1d8;
 border-radius: 12px;
 height: 76px;
 width: 150px;
@@ -671,14 +645,9 @@ display: flex;
 align-items: center;
 justify-content: center;
 padding: 12px;
-transition: all 0.3s ease;
-box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+transition: all 0.25s ease;
 vertical-align: middle;
-margin-top: 12px;
-}
-.partner-card:hover .partner-logo-box {
-transform: scale(1.02);
-box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+margin-top: 4px;
 }
 .partner-logo {
 max-height: 52px;
@@ -702,38 +671,39 @@ width: 100%;
 .partner-role-badge {
 display: inline-flex;
 padding: 4px 10px;
+font-family: var(--cr-font-mono);
 font-size: 11px;
-font-weight: 700;
+font-weight: 600;
 text-transform: uppercase;
-letter-spacing: 0.06em;
-color: var(--teal, #14b8a6);
-background: rgba(20, 184, 166, 0.1);
-border: 1px solid rgba(20, 184, 166, 0.25);
+letter-spacing: 0.05em;
+color: #0f766e;
+background: rgba(15, 118, 110, 0.09);
+border: 1px solid rgba(15, 118, 110, 0.22);
 border-radius: 50px;
 line-height: 1;
 }
 .partner-title {
-font-family: 'Space Grotesk', sans-serif;
+font-family: var(--cr-font-display);
 font-size: 22px;
 font-weight: 700;
-color: #ffffff;
+color: #112a2f;
 margin: 0;
 line-height: 1.3;
 letter-spacing: -0.01em;
 }
 .partner-description {
-font-size: 13px;
+font-size: 14px;
 line-height: 1.6;
-color: rgba(255, 255, 255, 0.65);
+color: #3b4f54;
 margin: 0;
 }
 .partner-bottom-section {
-margin-top: 0px;
-border-top: 1px dashed rgba(255, 255, 255, 0.08);
-padding-top: 20px;
+margin-top: 16px;
+border-top: 1px dashed #e4e1d8;
+padding-top: 18px;
 display: flex;
 flex-direction: column;
-gap: 20px;
+gap: 16px;
 width: 100%;
 }
 .partner-features {
@@ -742,47 +712,39 @@ padding: 0 !important;
 margin: 0 !important;
 display: grid;
 grid-template-columns: 1fr 1fr;
-gap: 12px 32px;
+gap: 10px 28px;
 width: 100%;
 }
 .partner-features li {
-font-size: 13px;
-color: rgba(255, 255, 255, 0.7) !important;
+font-size: 13.5px;
+color: #3b4f54 !important;
 margin-bottom: 0 !important;
-padding-left: 24px !important;
+padding-left: 22px !important;
 position: relative;
 line-height: 1.5;
-transition: color 0.3s ease;
-}
-.partner-card:hover .partner-features li {
-color: rgba(255, 255, 255, 0.9) !important;
 }
 .partner-features li::before {
 content: '✓';
 position: absolute;
 left: 0;
-color: var(--coral, #ff7f50);
+color: #0f766e;
 font-weight: bold;
-transition: transform 0.3s ease;
-}
-.partner-card:hover .partner-features li::before {
-transform: scale(1.1);
 }
 .partner-action-link {
 display: inline-flex;
 align-items: center;
 gap: 6px;
-font-size: 13.5px;
+font-family: var(--cr-font-mono);
+font-size: 13px;
 font-weight: 600;
-color: var(--coral, #ff7f50) !important;
-text-decoration: none;
+color: #dc4c1f !important;
+text-decoration: none !important;
 transition: color 0.2s ease;
 align-self: flex-start;
-border-bottom: none !important;
-margin-top: 8px;
+margin-top: 4px;
 }
 .partner-action-link:hover {
-color: #ff9a78 !important;
+color: #c43f16 !important;
 }
 .partner-action-link span {
 transition: transform 0.2s ease;
@@ -791,29 +753,26 @@ transition: transform 0.2s ease;
 transform: translateX(4px);
 }
 .section-header {
-font-family: 'Space Grotesk', sans-serif;
-font-size: 18px;
+font-family: var(--cr-font-mono);
+font-size: 13px;
 font-weight: 700;
-color: #ffffff;
-margin: 48px 0 24px;
+color: #0f766e;
+margin: 40px 0 20px;
 display: flex;
 align-items: center;
 gap: 12px;
 text-transform: uppercase;
-letter-spacing: 0.05em;
+letter-spacing: 0.06em;
 }
 .section-header::after {
 content: '';
 flex-grow: 1;
 height: 1px;
-background: linear-gradient(90deg, rgba(255, 255, 255, 0.1), transparent);
+background: #e4e1d8;
 }
 @media (max-width: 768px) {
 .partner-card {
-padding: 24px;
-}
-.partner-card:hover {
-transform: translateY(-4px) !important;
+padding: 22px;
 }
 .partner-card::before {
 width: 100% !important;
@@ -822,7 +781,7 @@ height: 3px !important;
 .partner-top-section {
 flex-direction: column !important;
 align-items: flex-start !important;
-gap: 20px !important;
+gap: 16px !important;
 }
 .partner-logo-box {
 width: 100% !important;
@@ -871,33 +830,31 @@ Active member of the Google for Startups program, building scalable architecture
  &lt;p class="sleep-body"&gt;
  Please connect to the company VPN or an authorized Plotkai network and refresh this page to continue.
  &lt;/p&gt;</description></item><item><title>Our Methodology</title><link>https://plotkai.in/our-methodology/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://plotkai.in/our-methodology/</guid><description>&lt;style&gt;
- /* Override global reveal animations on this page for instant loading */
  .reveal {
  opacity: 1 !important;
-
  }
 
  .timeline-container {
  position: relative;
- padding: 32px 0;
- margin-top: 24px;
+ padding: 24px 0;
+ margin-top: 20px;
  }
- 
+
  .timeline-line {
  position: absolute;
  left: 24px;
  top: 0;
  bottom: 0;
  width: 2px;
- background: linear-gradient(to bottom, #3b82f6 0%, #00e5a0 16%, #f59e0b 33%, var(--coral) 50%, #8b5cf6 66%, #f43f5e 83%, #00c853 100%);
+ background: linear-gradient(to bottom, #2563eb 0%, #0f766e 16%, #d97706 33%, #dc4c1f 50%, #7c3aed 66%, #e11d48 83%, #059669 100%);
  opacity: 0.25;
  }
 
  .timeline-item {
  position: relative;
  display: flex;
- gap: 32px;
- margin-bottom: 56px;
+ gap: 28px;
+ margin-bottom: 40px;
  }
 
  .timeline-item:last-child {
@@ -905,33 +862,34 @@ Active member of the Google for Startups program, building scalable architecture
  }
 
  .timeline-node {
- width: 50px;
- height: 50px;
+ width: 48px;
+ height: 48px;
  border-radius: 50%;
- background: var(--dark-surface);
- border: 2px solid var(--border);
+ background: #ffffff;
+ border: 2px solid #e4e1d8;
  display: flex;
  align-items: center;
  justify-content: center;
- font-weight: 800;
- font-size: 18px;
- color: white;
+ font-family: var(--cr-font-mono);
+ font-weight: 700;
+ font-size: 15px;
+ color: #112a2f;
  z-index: 2;
  flex-shrink: 0;
- transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
- box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+ transition: all 0.25s ease;
+ box-shadow: 0 2px 8px rgba(17, 42, 47, 0.06);
  }
 
  .timeline-card {
  flex-grow: 1;
- background: var(--dark-card);
- border: 1px solid var(--border);
- border-radius: 20px;
- padding: 32px;
- transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+ background: #ffffff;
+ border: 1px solid #e4e1d8;
+ border-radius: 16px;
+ padding: 28px;
+ transition: all 0.25s ease;
  position: relative;
  overflow: hidden;
- backdrop-filter: blur(12px);
+ box-shadow: 0 2px 8px rgba(17, 42, 47, 0.04);
  }
 
  .timeline-card::before {
@@ -940,241 +898,119 @@ Active member of the Google for Startups program, building scalable architecture
  top: 0;
  left: 0;
  width: 100%;
- height: 4px;
+ height: 3px;
  background: transparent;
- transition: background 0.3s ease;
  }
 
- /* Phase 01: Blue Glow */
- .item-blue .timeline-node {
- border-color: #3b82f6;
- box-shadow: 0 0 15px rgba(59, 130, 246, 0.15);
- color: #3b82f6;
- }
- .item-blue .timeline-card::before {
- background: linear-gradient(90deg, #3b82f6, transparent);
- }
- .item-blue:hover .timeline-card {
- border-color: rgba(59, 130, 246, 0.35);
- box-shadow: 0 12px 40px rgba(59, 130, 246, 0.08);
- transform: translateX(6px);
- }
- .item-blue:hover .timeline-node {
- box-shadow: 0 0 25px rgba(59, 130, 246, 0.5);
- background: #3b82f6;
- color: var(--dark-surface);
- }
+ .item-blue .timeline-node { border-color: #2563eb; color: #2563eb; }
+ .item-blue .timeline-card::before { background: linear-gradient(90deg, #2563eb, transparent); }
+ .item-blue:hover .timeline-card { border-color: #93c5fd; box-shadow: 0 10px 26px rgba(37, 99, 235, 0.08); }
+ .item-blue:hover .timeline-node { background: #2563eb; color: #ffffff; }
 
- /* Phase 02: Teal Glow */
- .item-teal .timeline-node {
- border-color: #00e5a0;
- box-shadow: 0 0 15px rgba(0, 229, 160, 0.15);
- color: #00e5a0;
- }
- .item-teal .timeline-card::before {
- background: linear-gradient(90deg, #00e5a0, transparent);
- }
- .item-teal:hover .timeline-card {
- border-color: rgba(0, 229, 160, 0.35);
- box-shadow: 0 12px 40px rgba(0, 229, 160, 0.08);
- transform: translateX(6px);
- }
- .item-teal:hover .timeline-node {
- box-shadow: 0 0 25px rgba(0, 229, 160, 0.5);
- background: #00e5a0;
- color: var(--dark-surface);
- }
+ .item-teal .timeline-node { border-color: #0f766e; color: #0f766e; }
+ .item-teal .timeline-card::before { background: linear-gradient(90deg, #0f766e, transparent); }
+ .item-teal:hover .timeline-card { border-color: #5eead4; box-shadow: 0 10px 26px rgba(15, 118, 110, 0.08); }
+ .item-teal:hover .timeline-node { background: #0f766e; color: #ffffff; }
 
- /* Phase 03: Amber Glow */
- .item-amber .timeline-node {
- border-color: #f59e0b;
- box-shadow: 0 0 15px rgba(245, 158, 11, 0.15);
- color: #f59e0b;
- }
- .item-amber .timeline-card::before {
- background: linear-gradient(90deg, #f59e0b, transparent);
- }
- .item-amber:hover .timeline-card {
- border-color: rgba(245, 158, 11, 0.35);
- box-shadow: 0 12px 40px rgba(245, 158, 11, 0.08);
- transform: translateX(6px);
- }
- .item-amber:hover .timeline-node {
- box-shadow: 0 0 25px rgba(245, 158, 11, 0.5);
- background: #f59e0b;
- color: var(--dark-surface);
- }
+ .item-amber .timeline-node { border-color: #d97706; color: #d97706; }
+ .item-amber .timeline-card::before { background: linear-gradient(90deg, #d97706, transparent); }
+ .item-amber:hover .timeline-card { border-color: #fcd34d; box-shadow: 0 10px 26px rgba(217, 119, 6, 0.08); }
+ .item-amber:hover .timeline-node { background: #d97706; color: #ffffff; }
 
- /* Phase 04: Coral Glow */
- .item-coral .timeline-node {
- border-color: var(--coral);
- box-shadow: 0 0 15px rgba(255, 127, 80, 0.15);
- color: var(--coral);
- }
- .item-coral .timeline-card::before {
- background: linear-gradient(90deg, var(--coral), transparent);
- }
- .item-coral:hover .timeline-card {
- border-color: rgba(255, 127, 80, 0.35);
- box-shadow: 0 12px 40px rgba(255, 127, 80, 0.08);
- transform: translateX(6px);
- }
- .item-coral:hover .timeline-node {
- box-shadow: 0 0 25px rgba(255, 127, 80, 0.5);
- background: var(--coral);
- color: var(--dark-surface);
- }
+ .item-coral .timeline-node { border-color: #dc4c1f; color: #dc4c1f; }
+ .item-coral .timeline-card::before { background: linear-gradient(90deg, #dc4c1f, transparent); }
+ .item-coral:hover .timeline-card { border-color: #fdba74; box-shadow: 0 10px 26px rgba(220, 76, 31, 0.08); }
+ .item-coral:hover .timeline-node { background: #dc4c1f; color: #ffffff; }
 
- /* Phase 05: Purple Glow */
- .item-purple .timeline-node {
- border-color: #8b5cf6;
- box-shadow: 0 0 15px rgba(139, 92, 246, 0.15);
- color: #8b5cf6;
- }
- .item-purple .timeline-card::before {
- background: linear-gradient(90deg, #8b5cf6, transparent);
- }
- .item-purple:hover .timeline-card {
- border-color: rgba(139, 92, 246, 0.35);
- box-shadow: 0 12px 40px rgba(139, 92, 246, 0.08);
- transform: translateX(6px);
- }
- .item-purple:hover .timeline-node {
- box-shadow: 0 0 25px rgba(139, 92, 246, 0.5);
- background: #8b5cf6;
- color: var(--dark-surface);
- }
+ .item-purple .timeline-node { border-color: #7c3aed; color: #7c3aed; }
+ .item-purple .timeline-card::before { background: linear-gradient(90deg, #7c3aed, transparent); }
+ .item-purple:hover .timeline-card { border-color: #c4b5fd; box-shadow: 0 10px 26px rgba(124, 58, 237, 0.08); }
+ .item-purple:hover .timeline-node { background: #7c3aed; color: #ffffff; }
 
- /* Phase 06: Rose Glow */
- .item-rose .timeline-node {
- border-color: #f43f5e;
- box-shadow: 0 0 15px rgba(244, 63, 94, 0.15);
- color: #f43f5e;
- }
- .item-rose .timeline-card::before {
- background: linear-gradient(90deg, #f43f5e, transparent);
- }
- .item-rose:hover .timeline-card {
- border-color: rgba(244, 63, 94, 0.35);
- box-shadow: 0 12px 40px rgba(244, 63, 94, 0.08);
- transform: translateX(6px);
- }
- .item-rose:hover .timeline-node {
- box-shadow: 0 0 25px rgba(244, 63, 94, 0.5);
- background: #f43f5e;
- color: var(--dark-surface);
- }
+ .item-rose .timeline-node { border-color: #e11d48; color: #e11d48; }
+ .item-rose .timeline-card::before { background: linear-gradient(90deg, #e11d48, transparent); }
+ .item-rose:hover .timeline-card { border-color: #fda4af; box-shadow: 0 10px 26px rgba(225, 29, 72, 0.08); }
+ .item-rose:hover .timeline-node { background: #e11d48; color: #ffffff; }
 
- /* Phase 07: Emerald Glow */
- .item-emerald .timeline-node {
- border-color: #00c853;
- box-shadow: 0 0 15px rgba(0, 200, 83, 0.15);
- color: #00c853;
- }
- .item-emerald .timeline-card::before {
- background: linear-gradient(90deg, #00c853, transparent);
- }
- .item-emerald:hover .timeline-card {
- border-color: rgba(0, 200, 83, 0.35);
- box-shadow: 0 12px 40px rgba(0, 200, 83, 0.08);
- transform: translateX(6px);
- }
- .item-emerald:hover .timeline-node {
- box-shadow: 0 0 25px rgba(0, 200, 83, 0.5);
- background: #00c853;
- color: var(--dark-surface);
- }
+ .item-emerald .timeline-node { border-color: #059669; color: #059669; }
+ .item-emerald .timeline-card::before { background: linear-gradient(90deg, #059669, transparent); }
+ .item-emerald:hover .timeline-card { border-color: #6ee7b7; box-shadow: 0 10px 26px rgba(5, 150, 105, 0.08); }
+ .item-emerald:hover .timeline-node { background: #059669; color: #ffffff; }
 
  .timeline-badge {
  display: inline-block;
- padding: 5px 12px;
- background: rgba(255, 255, 255, 0.03);
- border: 1px solid rgba(255, 255, 255, 0.08);
+ padding: 4px 11px;
+ background: #f2f0ea;
+ border: 1px solid #e4e1d8;
  border-radius: 50px;
+ font-family: var(--cr-font-mono);
  font-size: 11px;
- font-weight: 700;
- letter-spacing: 0.1em;
+ font-weight: 600;
+ letter-spacing: 0.06em;
  text-transform: uppercase;
- color: rgba(255, 255, 255, 0.55);
- margin-bottom: 14px;
+ color: #3b4f54;
+ margin-bottom: 12px;
  }
 
  .timeline-card h3 {
- font-size: 24px;
+ font-size: 22px;
  font-weight: 800;
- color: white;
- margin: 0 0 12px 0 !important;
- font-family: 'Space Grotesk', sans-serif;
+ color: #112a2f;
+ margin: 0 0 10px 0 !important;
+ font-family: var(--cr-font-display);
  }
 
  .timeline-card p {
- font-size: 16px !important;
+ font-size: 15.5px !important;
  line-height: 1.7 !important;
- color: rgba(255, 255, 255, 0.65) !important;
- margin-bottom: 24px !important;
+ color: #3b4f54 !important;
+ margin-bottom: 20px !important;
  }
 
  .timeline-grid {
  display: grid;
- grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
- gap: 14px;
- margin-top: 20px;
+ grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+ gap: 12px;
+ margin-top: 16px;
  }
 
  .timeline-grid-item {
- background: rgba(255, 255, 255, 0.02);
- border: 1px solid rgba(255, 255, 255, 0.05);
+ background: #fbfaf7;
+ border: 1px solid #e4e1d8;
  border-radius: 10px;
- padding: 14px 18px;
- font-size: 14.5px;
- color: rgba(255, 255, 255, 0.85);
+ padding: 12px 16px;
+ font-size: 14px;
+ font-weight: 500;
+ color: #112a2f;
  display: flex;
  align-items: center;
- gap: 12px;
- transition: all 0.2s ease;
+ gap: 10px;
+ transition: all 0.18s ease;
  }
 
  .timeline-grid-item:hover {
- background: rgba(255, 255, 255, 0.05);
- border-color: rgba(255, 255, 255, 0.1);
+ background: #f2f0ea;
+ border-color: #cfcbc0;
  }
 
  .timeline-grid-item svg {
  flex-shrink: 0;
- transition: transform 0.2s ease;
  }
 
- .timeline-grid-item:hover svg {
- transform: scale(1.15);
- }
-
- /* Specific color SVG icons in grid items */
- .item-blue .timeline-grid-item svg { color: #3b82f6; }
- .item-teal .timeline-grid-item svg { color: #00e5a0; }
- .item-amber .timeline-grid-item svg { color: #f59e0b; }
- .item-coral .timeline-grid-item svg { color: var(--coral); }
- .item-purple .timeline-grid-item svg { color: #8b5cf6; }
- .item-rose .timeline-grid-item svg { color: #f43f5e; }
- .item-emerald .timeline-grid-item svg { color: #00c853; }
+ .item-blue .timeline-grid-item svg { color: #2563eb; }
+ .item-teal .timeline-grid-item svg { color: #0f766e; }
+ .item-amber .timeline-grid-item svg { color: #d97706; }
+ .item-coral .timeline-grid-item svg { color: #dc4c1f; }
+ .item-purple .timeline-grid-item svg { color: #7c3aed; }
+ .item-rose .timeline-grid-item svg { color: #e11d48; }
+ .item-emerald .timeline-grid-item svg { color: #059669; }
 
  @media (max-width: 680px) {
- .timeline-line {
- left: 18px;
- }
- .timeline-item {
- gap: 20px;
- }
- .timeline-node {
- width: 38px;
- height: 38px;
- font-size: 15px;
- }
- .timeline-card {
- padding: 24px;
- }
- .timeline-grid {
- grid-template-columns: 1fr;
- }
+ .timeline-line { left: 18px; }
+ .timeline-item { gap: 18px; }
+ .timeline-node { width: 38px; height: 38px; font-size: 13px; }
+ .timeline-card { padding: 22px; }
+ .timeline-grid { grid-template-columns: 1fr; }
  }
 &lt;/style&gt;
 &lt;div class="timeline-container"&gt;
@@ -1494,8 +1330,8 @@ Active member of the Google for Startups program, building scalable architecture
 &lt;style&gt;
  
 .spa-container.card {
- background: rgba(255, 255, 255, 0.02);
- border: 1px solid var(--border);
+ background: #ffffff;
+ border: 1px solid #e4e1d8;
  border-radius: 16px;
  padding: 32px;
  min-height: 480px;
@@ -1503,18 +1339,8 @@ Active member of the Google for Startups program, building scalable architecture
  flex-direction: column;
  position: relative;
  overflow: hidden;
- box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+ box-shadow: 0 8px 28px rgba(17, 42, 47, 0.06);
  margin-top: 20px;
- backdrop-filter: blur(10px);
- -webkit-backdrop-filter: blur(10px);
-}
-
-.spa-container.card::before {
- content: '';
- position: absolute;
- inset: 0;
- background: linear-gradient(135deg, rgba(0, 128, 128, 0.04) 0%, transparent 60%);
- pointer-events: none;
 }
 
  
@@ -1524,7 +1350,7 @@ Active member of the Google for Startups program, building scalable architecture
 
 .progress-bar-container {
  height: 5px;
- background: rgba(255, 255, 255, 0.08);
+ background: #e8e5dc;
  border-radius: 10px;
  overflow: hidden;
  position: relative;
@@ -1534,10 +1360,9 @@ Active member of the Google for Startups program, building scalable architecture
 .progress-bar-fill {
  height: 100%;
  width: 0%;
- background: linear-gradient(90deg, var(--teal), var(--coral));
+ background: linear-gradient(90deg, var(--cr-teal), var(--cr-accent));
  border-radius: 10px;
  transition: width 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
- box-shadow: 0 0 10px rgba(255, 127, 80, 0.4);
 }
 
 .header-nav {
@@ -1549,7 +1374,7 @@ Active member of the Google for Startups program, building scalable architecture
 .back-btn {
  background: transparent;
  border: none;
- color: rgba(255, 255, 255, 0.6);
+ color: #5c6b6e;
  font-size: 14px;
  font-weight: 600;
  cursor: pointer;
@@ -1562,14 +1387,15 @@ Active member of the Google for Startups program, building scalable architecture
 }
 
 .back-btn:hover {
- color: white;
- background: rgba(255, 255, 255, 0.05);
+ color: #112a2f;
+ background: #f2f0ea;
 }
 
 .progress-text {
- font-size: 13px;
+ font-family: var(--cr-font-mono);
+ font-size: 12px;
  font-weight: 600;
- color: var(--teal);
+ color: var(--cr-teal);
  letter-spacing: 0.05em;
  text-transform: uppercase;
 }
@@ -1605,11 +1431,11 @@ Active member of the Google for Startups program, building scalable architecture
  font-size: 28px;
  font-weight: 800;
  margin-bottom: 8px;
- color: #ffffff;
+ color: #112a2f;
 }
 
 .spa-welcome-header p {
- color: rgba(255, 255, 255, 0.65) !important;
+ color: #3b4f54 !important;
  font-size: 15px;
  margin: 0 auto;
  max-width: 520px;
@@ -1623,12 +1449,12 @@ Active member of the Google for Startups program, building scalable architecture
 }
 
 .offering-select-card {
- background: rgba(255, 255, 255, 0.03);
- border: 1px solid var(--border);
+ background: #fbfaf7;
+ border: 1px solid #e4e1d8;
  border-radius: 12px;
  padding: 24px;
  cursor: pointer;
- transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+ transition: all 0.22s ease;
  text-align: left;
  position: relative;
  display: flex;
@@ -1639,7 +1465,7 @@ Active member of the Google for Startups program, building scalable architecture
 .offering-select-card h3 {
  font-size: 18px;
  font-weight: 700;
- color: #ffffff;
+ color: #112a2f;
  margin: 0 0 10px 0;
  transition: color 0.2s;
 }
@@ -1647,7 +1473,7 @@ Active member of the Google for Startups program, building scalable architecture
 .offering-select-card p {
  font-size: 14px;
  line-height: 1.6;
- color: rgba(255, 255, 255, 0.6) !important;
+ color: #3b4f54 !important;
  margin: 0 0 16px 0;
  flex-grow: 1;
 }
@@ -1655,9 +1481,10 @@ Active member of the Google for Startups program, building scalable architecture
 .offering-card-footer {
  display: flex;
  align-items: center;
- font-size: 13px;
- font-weight: 700;
- color: var(--teal);
+ font-family: var(--cr-font-mono);
+ font-size: 12px;
+ font-weight: 600;
+ color: var(--cr-teal);
  gap: 6px;
  margin-top: auto;
 }
@@ -1667,14 +1494,14 @@ Active member of the Google for Startups program, building scalable architecture
 }
 
 .offering-select-card:hover {
- border-color: rgba(20, 184, 166, 0.45);
- background: rgba(255, 255, 255, 0.06);
- transform: translateY(-4px);
- box-shadow: 0 10px 25px rgba(0, 128, 128, 0.14);
+ border-color: var(--cr-teal);
+ background: #ffffff;
+ transform: translateY(-2px);
+ box-shadow: 0 10px 24px rgba(17, 42, 47, 0.08);
 }
 
 .offering-select-card:hover h3 {
- color: var(--teal);
+ color: var(--cr-teal);
 }
 
 .offering-select-card:hover .offering-card-footer svg {
@@ -1690,7 +1517,7 @@ Active member of the Google for Startups program, building scalable architecture
 .question-text {
  font-size: 22px;
  font-weight: 700;
- color: #ffffff;
+ color: #112a2f;
  line-height: 1.4;
  margin-bottom: 24px;
 }
@@ -1698,18 +1525,18 @@ Active member of the Google for Startups program, building scalable architecture
 .options-stack {
  display: flex;
  flex-direction: column;
- gap: 12px;
+ gap: 10px;
 }
 
 .option-pill {
  display: flex;
  align-items: center;
- background: rgba(255, 255, 255, 0.03);
- border: 1px solid var(--border);
+ background: #fbfaf7;
+ border: 1px solid #e4e1d8;
  border-radius: 10px;
- padding: 16px 20px;
+ padding: 15px 18px;
  cursor: pointer;
- transition: all 0.2s ease;
+ transition: all 0.18s ease;
  position: relative;
 }
 
@@ -1719,62 +1546,51 @@ Active member of the Google for Startups program, building scalable architecture
  justify-content: center;
  width: 24px;
  height: 24px;
- background: rgba(255, 255, 255, 0.06);
- border: 1px solid rgba(255, 255, 255, 0.15);
+ background: #ffffff;
+ border: 1px solid #cfcbc0;
  border-radius: 6px;
+ font-family: var(--cr-font-mono);
  font-size: 11px;
  font-weight: 700;
- color: rgba(255, 255, 255, 0.7);
+ color: #3b4f54;
  margin-right: 14px;
  flex-shrink: 0;
- transition: all 0.2s ease;
+ transition: all 0.18s ease;
 }
 
 .option-label {
  font-size: 15px;
  font-weight: 600;
- color: rgba(255, 255, 255, 0.85);
- transition: color 0.2s;
+ color: #112a2f;
+ transition: color 0.18s;
 }
 
- 
 .option-pill:hover {
- border-color: rgba(20, 184, 166, 0.4);
- background: rgba(255, 255, 255, 0.06);
+ border-color: var(--cr-teal);
+ background: #ffffff;
  transform: translateY(-1px);
 }
 
 .option-pill:hover .option-badge {
- border-color: var(--teal);
- color: var(--teal);
- background: rgba(20, 184, 166, 0.12);
+ border-color: var(--cr-teal);
+ color: var(--cr-teal);
+ background: var(--cr-teal-soft);
 }
 
-.option-pill:hover .option-label {
- color: #ffffff;
-}
-
- 
 .option-pill.active {
- border-color: var(--coral) !important;
- background: rgba(255, 127, 80, 0.1) !important;
- box-shadow: 0 0 15px rgba(255, 127, 80, 0.2);
+ border-color: var(--cr-accent) !important;
+ background: rgba(220, 76, 31, 0.06) !important;
 }
 
 .option-pill.active .option-badge {
- border-color: var(--coral) !important;
- background: var(--coral) !important;
+ border-color: var(--cr-accent) !important;
+ background: var(--cr-accent) !important;
  color: #ffffff !important;
 }
 
-.option-pill.active .option-label {
- color: #ffffff !important;
-}
-
- 
 .keyboard-hint {
  font-size: 12px;
- color: rgba(255, 255, 255, 0.4);
+ color: #5c6b6e;
  margin-top: 20px;
  display: flex;
  align-items: center;
@@ -1782,14 +1598,14 @@ Active member of the Google for Startups program, building scalable architecture
 }
 
 .keyboard-hint kbd {
- background: rgba(255, 255, 255, 0.08);
- border: 1px solid rgba(255, 255, 255, 0.15);
+ background: #f2f0ea;
+ border: 1px solid #cfcbc0;
  border-radius: 4px;
  padding: 1px 5px;
  font-size: 10px;
- font-family: inherit;
+ font-family: var(--cr-font-mono);
  font-weight: 700;
- color: rgba(255, 255, 255, 0.6);
+ color: #112a2f;
 }
 
  
@@ -1806,20 +1622,21 @@ Active member of the Google for Startups program, building scalable architecture
 .summary-header h2 {
  font-size: 24px;
  font-weight: 800;
+ color: #112a2f;
  margin-bottom: 6px;
 }
 
 .summary-header p {
  font-size: 14px;
- color: rgba(255, 255, 255, 0.6) !important;
+ color: #3b4f54 !important;
 }
 
 .summary-grid {
  display: grid;
  grid-template-columns: 1fr;
  gap: 12px;
- background: rgba(255, 255, 255, 0.02);
- border: 1px solid var(--border);
+ background: #fbfaf7;
+ border: 1px solid #e4e1d8;
  border-radius: 12px;
  padding: 20px;
  margin-bottom: 24px;
@@ -1830,7 +1647,7 @@ Active member of the Google for Startups program, building scalable architecture
  justify-content: space-between;
  align-items: flex-start;
  padding-bottom: 10px;
- border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+ border-bottom: 1px solid #e4e1d8;
 }
 
 .summary-row:last-child {
@@ -1841,7 +1658,7 @@ Active member of the Google for Startups program, building scalable architecture
 .summary-q {
  font-size: 13.5px;
  font-weight: 600;
- color: rgba(255, 255, 255, 0.5);
+ color: #5c6b6e;
  max-width: 50%;
  line-height: 1.4;
 }
@@ -1849,7 +1666,7 @@ Active member of the Google for Startups program, building scalable architecture
 .summary-a {
  font-size: 14px;
  font-weight: 700;
- color: var(--teal);
+ color: var(--cr-teal);
  text-align: right;
  max-width: 48%;
  line-height: 1.4;
@@ -1884,20 +1701,21 @@ Active member of the Google for Startups program, building scalable architecture
 }
 
 .form-label {
- font-size: 12px;
- font-weight: 700;
- color: rgba(255, 255, 255, 0.65);
+ font-family: var(--cr-font-mono);
+ font-size: 11px;
+ font-weight: 600;
+ color: #3b4f54;
  text-transform: uppercase;
  letter-spacing: 0.06em;
  margin-bottom: 6px;
 }
 
 .form-input {
- background: rgba(255, 255, 255, 0.03);
- border: 1px solid var(--border);
- border-radius: 8px;
+ background: #fbfaf7;
+ border: 1px solid #cfcbc0;
+ border-radius: 10px;
  padding: 10px 14px;
- color: #ffffff;
+ color: #112a2f;
  font-size: 14px;
  font-family: inherit;
  transition: all 0.2s ease;
@@ -1905,14 +1723,14 @@ Active member of the Google for Startups program, building scalable architecture
 }
 
 .form-input::placeholder {
- color: rgba(255, 255, 255, 0.25);
+ color: #748285;
 }
 
 .form-input:focus {
  outline: none;
- border-color: var(--teal);
- background: rgba(255, 255, 255, 0.06);
- box-shadow: 0 0 10px rgba(20, 184, 166, 0.2);
+ border-color: var(--cr-teal);
+ background: #ffffff;
+ box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);
 }
 
 .action-btn-container {
@@ -1928,26 +1746,24 @@ Active member of the Google for Startups program, building scalable architecture
  gap: 10px;
  width: 100%;
  max-width: 320px;
- padding: 16px 28px;
- background: var(--coral);
- color: white;
- font-weight: 700;
- font-size: 16px;
- border-radius: 50px;
- border: none;
+ padding: 14px 26px;
+ background: var(--cr-ink);
+ color: #ffffff;
+ font-weight: 600;
+ font-size: 15px;
+ border-radius: 10px;
+ border: 1px solid var(--cr-ink);
  cursor: pointer;
- transition: all 0.2s ease;
+ transition: all 0.18s ease;
  text-decoration: none;
- box-shadow: 0 8px 24px rgba(255, 127, 80, 0.25);
 }
 
 .cta-large-btn:hover {
- background: #ff6a35;
- transform: translateY(-2px);
- box-shadow: 0 12px 30px rgba(255, 127, 80, 0.45);
+ background: #1b3f47;
+ transform: translateY(-1px);
+ box-shadow: 0 10px 24px rgba(17, 42, 47, 0.18);
 }
 
- 
 @media (max-width: 768px) {
  .spa-container.card {
  padding: 24px 20px;
