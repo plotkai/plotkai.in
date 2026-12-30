@@ -32,10 +32,10 @@
 </div>
 
 <style>
-/* ===== SPA GLASSMORPHIC CONTAINER ===== */
+/* ===== SPA LIGHT PAPER CONTAINER ===== */
 .spa-container.card {
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid var(--border);
+  background: #ffffff;
+  border: 1px solid #e4e1d8;
   border-radius: 16px;
   padding: 32px;
   min-height: 480px;
@@ -43,18 +43,8 @@
   flex-direction: column;
   position: relative;
   overflow: hidden;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 8px 28px rgba(17, 42, 47, 0.06);
   margin-top: 20px;
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-}
-
-.spa-container.card::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(135deg, rgba(0, 128, 128, 0.04) 0%, transparent 60%);
-  pointer-events: none;
 }
 
 /* ===== PROGRESS HEADER ===== */
@@ -64,7 +54,7 @@
 
 .progress-bar-container {
   height: 5px;
-  background: rgba(255, 255, 255, 0.08);
+  background: #e8e5dc;
   border-radius: 10px;
   overflow: hidden;
   position: relative;
@@ -74,10 +64,9 @@
 .progress-bar-fill {
   height: 100%;
   width: 0%;
-  background: linear-gradient(90deg, var(--teal), var(--coral));
+  background: linear-gradient(90deg, var(--cr-teal), var(--cr-accent));
   border-radius: 10px;
   transition: width 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
-  box-shadow: 0 0 10px rgba(255, 127, 80, 0.4);
 }
 
 .header-nav {
@@ -89,7 +78,7 @@
 .back-btn {
   background: transparent;
   border: none;
-  color: rgba(255, 255, 255, 0.6);
+  color: #5c6b6e;
   font-size: 14px;
   font-weight: 600;
   cursor: pointer;
@@ -102,14 +91,15 @@
 }
 
 .back-btn:hover {
-  color: white;
-  background: rgba(255, 255, 255, 0.05);
+  color: #112a2f;
+  background: #f2f0ea;
 }
 
 .progress-text {
-  font-size: 13px;
+  font-family: var(--cr-font-mono);
+  font-size: 12px;
   font-weight: 600;
-  color: var(--teal);
+  color: var(--cr-teal);
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
@@ -145,11 +135,11 @@
   font-size: 28px;
   font-weight: 800;
   margin-bottom: 8px;
-  color: #ffffff;
+  color: #112a2f;
 }
 
 .spa-welcome-header p {
-  color: rgba(255, 255, 255, 0.65) !important;
+  color: #3b4f54 !important;
   font-size: 15px;
   margin: 0 auto;
   max-width: 520px;
@@ -163,12 +153,12 @@
 }
 
 .offering-select-card {
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid var(--border);
+  background: #fbfaf7;
+  border: 1px solid #e4e1d8;
   border-radius: 12px;
   padding: 24px;
   cursor: pointer;
-  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  transition: all 0.22s ease;
   text-align: left;
   position: relative;
   display: flex;
@@ -179,7 +169,7 @@
 .offering-select-card h3 {
   font-size: 18px;
   font-weight: 700;
-  color: #ffffff;
+  color: #112a2f;
   margin: 0 0 10px 0;
   transition: color 0.2s;
 }
@@ -187,7 +177,7 @@
 .offering-select-card p {
   font-size: 14px;
   line-height: 1.6;
-  color: rgba(255, 255, 255, 0.6) !important;
+  color: #3b4f54 !important;
   margin: 0 0 16px 0;
   flex-grow: 1;
 }
@@ -195,9 +185,10 @@
 .offering-card-footer {
   display: flex;
   align-items: center;
-  font-size: 13px;
-  font-weight: 700;
-  color: var(--teal);
+  font-family: var(--cr-font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--cr-teal);
   gap: 6px;
   margin-top: auto;
 }
@@ -207,14 +198,14 @@
 }
 
 .offering-select-card:hover {
-  border-color: rgba(20, 184, 166, 0.45);
-  background: rgba(255, 255, 255, 0.06);
-  transform: translateY(-4px);
-  box-shadow: 0 10px 25px rgba(0, 128, 128, 0.14);
+  border-color: var(--cr-teal);
+  background: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(17, 42, 47, 0.08);
 }
 
 .offering-select-card:hover h3 {
-  color: var(--teal);
+  color: var(--cr-teal);
 }
 
 .offering-select-card:hover .offering-card-footer svg {
@@ -230,7 +221,7 @@
 .question-text {
   font-size: 22px;
   font-weight: 700;
-  color: #ffffff;
+  color: #112a2f;
   line-height: 1.4;
   margin-bottom: 24px;
 }
@@ -238,18 +229,18 @@
 .options-stack {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
 }
 
 .option-pill {
   display: flex;
   align-items: center;
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid var(--border);
+  background: #fbfaf7;
+  border: 1px solid #e4e1d8;
   border-radius: 10px;
-  padding: 16px 20px;
+  padding: 15px 18px;
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: all 0.18s ease;
   position: relative;
 }
 
@@ -259,62 +250,51 @@
   justify-content: center;
   width: 24px;
   height: 24px;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: #ffffff;
+  border: 1px solid #cfcbc0;
   border-radius: 6px;
+  font-family: var(--cr-font-mono);
   font-size: 11px;
   font-weight: 700;
-  color: rgba(255, 255, 255, 0.7);
+  color: #3b4f54;
   margin-right: 14px;
   flex-shrink: 0;
-  transition: all 0.2s ease;
+  transition: all 0.18s ease;
 }
 
 .option-label {
   font-size: 15px;
   font-weight: 600;
-  color: rgba(255, 255, 255, 0.85);
-  transition: color 0.2s;
+  color: #112a2f;
+  transition: color 0.18s;
 }
 
-/* Hover & Active States */
 .option-pill:hover {
-  border-color: rgba(20, 184, 166, 0.4);
-  background: rgba(255, 255, 255, 0.06);
+  border-color: var(--cr-teal);
+  background: #ffffff;
   transform: translateY(-1px);
 }
 
 .option-pill:hover .option-badge {
-  border-color: var(--teal);
-  color: var(--teal);
-  background: rgba(20, 184, 166, 0.12);
+  border-color: var(--cr-teal);
+  color: var(--cr-teal);
+  background: var(--cr-teal-soft);
 }
 
-.option-pill:hover .option-label {
-  color: #ffffff;
-}
-
-/* Selected state (briefly flashes) */
 .option-pill.active {
-  border-color: var(--coral) !important;
-  background: rgba(255, 127, 80, 0.1) !important;
-  box-shadow: 0 0 15px rgba(255, 127, 80, 0.2);
+  border-color: var(--cr-accent) !important;
+  background: rgba(220, 76, 31, 0.06) !important;
 }
 
 .option-pill.active .option-badge {
-  border-color: var(--coral) !important;
-  background: var(--coral) !important;
+  border-color: var(--cr-accent) !important;
+  background: var(--cr-accent) !important;
   color: #ffffff !important;
 }
 
-.option-pill.active .option-label {
-  color: #ffffff !important;
-}
-
-/* Keyboard hint in bottom */
 .keyboard-hint {
   font-size: 12px;
-  color: rgba(255, 255, 255, 0.4);
+  color: #5c6b6e;
   margin-top: 20px;
   display: flex;
   align-items: center;
@@ -322,14 +302,14 @@
 }
 
 .keyboard-hint kbd {
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: #f2f0ea;
+  border: 1px solid #cfcbc0;
   border-radius: 4px;
   padding: 1px 5px;
   font-size: 10px;
-  font-family: inherit;
+  font-family: var(--cr-font-mono);
   font-weight: 700;
-  color: rgba(255, 255, 255, 0.6);
+  color: #112a2f;
 }
 
 /* ===== SCREEN 3: SUMMARY & INTAKE ===== */
@@ -346,20 +326,21 @@
 .summary-header h2 {
   font-size: 24px;
   font-weight: 800;
+  color: #112a2f;
   margin-bottom: 6px;
 }
 
 .summary-header p {
   font-size: 14px;
-  color: rgba(255, 255, 255, 0.6) !important;
+  color: #3b4f54 !important;
 }
 
 .summary-grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 12px;
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid var(--border);
+  background: #fbfaf7;
+  border: 1px solid #e4e1d8;
   border-radius: 12px;
   padding: 20px;
   margin-bottom: 24px;
@@ -370,7 +351,7 @@
   justify-content: space-between;
   align-items: flex-start;
   padding-bottom: 10px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid #e4e1d8;
 }
 
 .summary-row:last-child {
@@ -381,7 +362,7 @@
 .summary-q {
   font-size: 13.5px;
   font-weight: 600;
-  color: rgba(255, 255, 255, 0.5);
+  color: #5c6b6e;
   max-width: 50%;
   line-height: 1.4;
 }
@@ -389,7 +370,7 @@
 .summary-a {
   font-size: 14px;
   font-weight: 700;
-  color: var(--teal);
+  color: var(--cr-teal);
   text-align: right;
   max-width: 48%;
   line-height: 1.4;
@@ -424,20 +405,21 @@
 }
 
 .form-label {
-  font-size: 12px;
-  font-weight: 700;
-  color: rgba(255, 255, 255, 0.65);
+  font-family: var(--cr-font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: #3b4f54;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   margin-bottom: 6px;
 }
 
 .form-input {
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid var(--border);
-  border-radius: 8px;
+  background: #fbfaf7;
+  border: 1px solid #cfcbc0;
+  border-radius: 10px;
   padding: 10px 14px;
-  color: #ffffff;
+  color: #112a2f;
   font-size: 14px;
   font-family: inherit;
   transition: all 0.2s ease;
@@ -445,14 +427,14 @@
 }
 
 .form-input::placeholder {
-  color: rgba(255, 255, 255, 0.25);
+  color: #748285;
 }
 
 .form-input:focus {
   outline: none;
-  border-color: var(--teal);
-  background: rgba(255, 255, 255, 0.06);
-  box-shadow: 0 0 10px rgba(20, 184, 166, 0.2);
+  border-color: var(--cr-teal);
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);
 }
 
 .action-btn-container {
@@ -468,26 +450,24 @@
   gap: 10px;
   width: 100%;
   max-width: 320px;
-  padding: 16px 28px;
-  background: var(--coral);
-  color: white;
-  font-weight: 700;
-  font-size: 16px;
-  border-radius: 50px;
-  border: none;
+  padding: 14px 26px;
+  background: var(--cr-ink);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 1px solid var(--cr-ink);
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: all 0.18s ease;
   text-decoration: none;
-  box-shadow: 0 8px 24px rgba(255, 127, 80, 0.25);
 }
 
 .cta-large-btn:hover {
-  background: #ff6a35;
-  transform: translateY(-2px);
-  box-shadow: 0 12px 30px rgba(255, 127, 80, 0.45);
+  background: #1b3f47;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(17, 42, 47, 0.18);
 }
 
-/* Responsive adjustments */
 @media (max-width: 768px) {
   .spa-container.card {
     padding: 24px 20px;
@@ -697,7 +677,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (window.turnstile) {
       turnstileWidgetId = window.turnstile.render(target, {
         sitekey: turnstileSiteKey,
-        theme: "dark",
+        theme: "light",
         callback: (token) => { turnstileToken = token; },
         "expired-callback": () => { turnstileToken = ""; },
         "error-callback": () => { turnstileToken = ""; }
@@ -772,14 +752,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
           ${turnstileBlock}
 
-          <div id="roadmap-error-box" style="display:none;margin-bottom:16px;padding:12px 16px;border-radius:10px;background:rgba(220,38,38,0.14);border:1px solid rgba(248,113,113,0.35);color:#fecaca;font-size:13.5px;text-align:center;"></div>
+          <div id="roadmap-error-box" style="display:none;margin-bottom:16px;padding:12px 16px;border-radius:10px;background:rgba(220,38,38,0.08);border:1px solid rgba(220,38,38,0.3);color:#991b1b;font-size:13.5px;text-align:center;"></div>
 
           <div class="action-btn-container" style="flex-direction:column;align-items:center;gap:12px;">
             <button type="submit" class="cta-large-btn" id="submit-form-btn">
               <span id="submit-btn-text">Build My Growth Roadmap</span>
               <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
             </button>
-            <a href="/contact/" style="font-size:13px;color:rgba(255,255,255,0.55);text-decoration:underline;">Or contact us directly</a>
+            <a href="/contact/" style="font-size:13px;color:#5c6b6e;text-decoration:underline;">Or contact us directly</a>
           </div>
         </form>
       </div>
@@ -804,12 +784,12 @@ document.addEventListener("DOMContentLoaded", () => {
     header.style.display = "none";
     stepContainer.innerHTML = `
       <div style="text-align:center;padding:24px 8px;">
-        <div style="width:58px;height:58px;margin:0 auto 18px;border-radius:50%;background:rgba(16,185,129,0.14);border:1px solid rgba(52,211,153,0.35);display:flex;align-items:center;justify-content:center;color:#34d399;">
+        <div style="width:58px;height:58px;margin:0 auto 18px;border-radius:50%;background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.3);display:flex;align-items:center;justify-content:center;color:#047857;">
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
         </div>
-        <h2 style="font-size:26px;font-weight:800;color:#ffffff;margin-bottom:10px;">Growth Roadmap Request Received</h2>
-        <p style="font-size:15px;color:rgba(255,255,255,0.7);max-width:500px;margin:0 auto 24px;line-height:1.65;">
-          Thanks, <strong style="color:#fff;">${nameVal}</strong>! Your configuration for <strong style="color:var(--coral);">${offeringTitle}</strong> has been logged with our engineering team. Expect a tailored architecture &amp; delivery roadmap in your inbox within 24 hours.
+        <h2 style="font-size:26px;font-weight:800;color:#112a2f;margin-bottom:10px;">Growth Roadmap Request Received</h2>
+        <p style="font-size:15px;color:#3b4f54;max-width:500px;margin:0 auto 24px;line-height:1.65;">
+          Thanks, <strong style="color:#112a2f;">${nameVal}</strong>! Your configuration for <strong style="color:var(--cr-accent);">${offeringTitle}</strong> has been logged with our engineering team. Expect a tailored architecture &amp; delivery roadmap in your inbox within 24 hours.
         </p>
         <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
           <a href="/free-consultation/" class="btn-primary">Schedule a Free Consultation</a>

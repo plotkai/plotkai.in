@@ -1,111 +1,111 @@
 {{ define "bodyclass" }}inner-page{{ end }}
 {{ define "main" }}
-<div class="max-w-6xl mx-auto px-6 py-8 md:py-10">
+<div class="max-w-6xl mx-auto px-6 py-8 md:py-12">
   {{ partial "breadcrumbs.html" . }}
 
   <!-- Hero -->
-  <section class="mb-8 reveal">
+  <section class="mb-10 reveal">
     <span class="badge mb-4">{{ .Params.badge | default "About Plotkai" }}</span>
-    <h1 class="text-3xl sm:text-5xl font-extrabold font-space text-white leading-tight mb-4 max-w-3xl">
+    <h1 class="text-3xl sm:text-5xl font-extrabold font-display text-[#112a2f] leading-tight mb-4 max-w-3xl">
       {{ .Title }}
     </h1>
-    <p class="text-base sm:text-lg text-white/75 max-w-3xl leading-relaxed mb-7">
+    <p class="text-base sm:text-lg text-[#3b4f54] max-w-3xl leading-relaxed mb-7">
       {{ .Params.subhead | default .Description }}
     </p>
     <div class="flex flex-wrap gap-3.5">
-      <a href="/contact/" class="btn-primary">
+      <a href="/contact/" class="cr-btn-primary">
         Discuss Your Project
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" /></svg>
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" /></svg>
       </a>
-      <a href="/engagements/" class="btn-outline">Explore Engagements</a>
+      <a href="/engagements/" class="cr-btn-outline">Explore Engagements</a>
     </div>
   </section>
 
   <!-- Why Plotkai Exists -->
-  <section class="mb-8 reveal">
-    <div class="card border-brand-teal/30 bg-brand-teal/5">
+  <section class="mb-10 reveal">
+    <div class="card bg-[#f2f0ea] border-[#0f766e]/30">
       <div class="flex items-center gap-3 mb-3">
         <span class="icon-box">{{ partial "icon.html" (dict "name" "compass") }}</span>
-        <h2 class="text-2xl font-bold font-space text-white m-0">Why Plotkai Exists</h2>
+        <h2 class="text-2xl font-bold font-display text-[#112a2f] m-0">Why Plotkai Exists</h2>
       </div>
-      <p class="text-sm sm:text-base text-white/80 leading-relaxed m-0 max-w-4xl">
-        Growing companies often get stuck between two poor options: hiring large specialist teams before they are ready, or working with generic IT vendors that optimize for headcount over architectural quality. Plotkai (registered as <strong class="text-white">Plotkai Interactive</strong>) operates as a remote-first, founder-led engineering studio that delivers senior architecture and hands-on execution together.
+      <p class="text-sm sm:text-base text-[#3b4f54] leading-relaxed m-0 max-w-4xl">
+        Growing companies often get stuck between two poor options: hiring large specialist teams before they are ready, or working with generic IT vendors that optimize for headcount over architectural quality. Plotkai (registered as <strong class="text-[#112a2f]">Plotkai Interactive</strong>) operates as a remote-first, founder-led engineering studio that delivers senior architecture and hands-on execution together.
       </p>
     </div>
   </section>
 
   <!-- Engineering Philosophy -->
-  <section class="mb-8 reveal">
-    <h2 class="text-2xl sm:text-3xl font-bold font-space text-white mb-6">Engineering Philosophy</h2>
+  <section class="mb-10 reveal">
+    <h2 class="text-2xl sm:text-3xl font-bold font-display text-[#112a2f] mb-6">Engineering Philosophy</h2>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
       <div class="card p-6">
         <div class="flex items-center gap-3 mb-2.5">
           <span class="icon-box">{{ partial "icon.html" (dict "name" "zap") }}</span>
-          <h3 class="text-base font-bold text-white m-0">Simplicity Over Complexity</h3>
+          <h3 class="text-base font-bold text-[#112a2f] m-0">Simplicity Over Complexity</h3>
         </div>
-        <p class="text-sm text-white/65 leading-relaxed m-0">Every extra service or cluster carries ongoing operational cost. We design the cleanest system that fits today and evolves smoothly.</p>
+        <p class="text-sm text-[#3b4f54] leading-relaxed m-0">Every extra service or cluster carries ongoing operational cost. We design the cleanest system that fits today and evolves smoothly.</p>
       </div>
 
       <div class="card p-6">
         <div class="flex items-center gap-3 mb-2.5">
           <span class="icon-box-coral">{{ partial "icon.html" (dict "name" "code") }}</span>
-          <h3 class="text-base font-bold text-white m-0">Architecture + Execution Together</h3>
+          <h3 class="text-base font-bold text-[#112a2f] m-0">Architecture + Execution Together</h3>
         </div>
-        <p class="text-sm text-white/65 leading-relaxed m-0">The engineers designing your system stay accountable for building, testing, and operating it in production.</p>
+        <p class="text-sm text-[#3b4f54] leading-relaxed m-0">The engineers designing your system stay accountable for building, testing, and operating it in production.</p>
       </div>
 
       <div class="card p-6">
         <div class="flex items-center gap-3 mb-2.5">
           <span class="icon-box">{{ partial "icon.html" (dict "name" "gauge") }}</span>
-          <h3 class="text-base font-bold text-white m-0">Business Outcomes First</h3>
+          <h3 class="text-base font-bold text-[#112a2f] m-0">Business Outcomes First</h3>
         </div>
-        <p class="text-sm text-white/65 leading-relaxed m-0">Reliability, release velocity, controlled cloud spend, and reduced manual work matter more than technology buzzwords.</p>
+        <p class="text-sm text-[#3b4f54] leading-relaxed m-0">Reliability, release velocity, controlled cloud spend, and reduced manual work matter more than technology buzzwords.</p>
       </div>
 
       <div class="card p-6">
         <div class="flex items-center gap-3 mb-2.5">
           <span class="icon-box-coral">{{ partial "icon.html" (dict "name" "shield") }}</span>
-          <h3 class="text-base font-bold text-white m-0">100% Client Ownership</h3>
+          <h3 class="text-base font-bold text-[#112a2f] m-0">100% Client Ownership</h3>
         </div>
-        <p class="text-sm text-white/65 leading-relaxed m-0">All source code, Terraform/IaC, CI/CD pipelines, and runbooks live inside your repositories with zero vendor lock-in.</p>
+        <p class="text-sm text-[#3b4f54] leading-relaxed m-0">All source code, Terraform/IaC, CI/CD pipelines, and runbooks live inside your repositories with zero vendor lock-in.</p>
       </div>
     </div>
   </section>
 
   <!-- How We Work With Customers -->
-  <section class="mb-8 reveal">
-    <h2 class="text-2xl sm:text-3xl font-bold font-space text-white mb-6">How We Work</h2>
+  <section class="mb-10 reveal">
+    <h2 class="text-2xl sm:text-3xl font-bold font-display text-[#112a2f] mb-6">How We Work</h2>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
       <div class="card p-6">
         <div class="flex items-center gap-3 mb-2.5">
           <span class="icon-box-coral" style="width:36px;height:36px;">{{ partial "icon.html" (dict "name" "users" "class" "w-4 h-4") }}</span>
-          <h3 class="text-base font-bold text-white m-0">Direct Leadership</h3>
+          <h3 class="text-base font-bold text-[#112a2f] m-0">Direct Leadership</h3>
         </div>
-        <p class="text-sm text-white/65 leading-relaxed m-0">Collaborate directly with engineering and product leads without account-management layers.</p>
+        <p class="text-sm text-[#3b4f54] leading-relaxed m-0">Collaborate directly with engineering and product leads without account-management layers.</p>
       </div>
 
       <div class="card p-6">
         <div class="flex items-center gap-3 mb-2.5">
           <span class="icon-box" style="width:36px;height:36px;">{{ partial "icon.html" (dict "name" "eye" "class" "w-4 h-4") }}</span>
-          <h3 class="text-base font-bold text-white m-0">Scoped Entry Offers</h3>
+          <h3 class="text-base font-bold text-[#112a2f] m-0">Scoped Entry Offers</h3>
         </div>
-        <p class="text-sm text-white/65 leading-relaxed m-0">Start with a 1-2 week Cloud Assessment or focused sprint before any long-term commitment.</p>
+        <p class="text-sm text-[#3b4f54] leading-relaxed m-0">Start with a 1–2 week Cloud Assessment or focused sprint before any long-term commitment.</p>
       </div>
 
       <div class="card p-6">
         <div class="flex items-center gap-3 mb-2.5">
           <span class="icon-box-coral" style="width:36px;height:36px;">{{ partial "icon.html" (dict "name" "terminal" "class" "w-4 h-4") }}</span>
-          <h3 class="text-base font-bold text-white m-0">Remote-First Clarity</h3>
+          <h3 class="text-base font-bold text-[#112a2f] m-0">Remote-First Clarity</h3>
         </div>
-        <p class="text-sm text-white/65 leading-relaxed m-0">Built around written architecture decisions, pull requests, and async-friendly engineering.</p>
+        <p class="text-sm text-[#3b4f54] leading-relaxed m-0">Built around written architecture decisions, pull requests, and async-friendly engineering.</p>
       </div>
     </div>
   </section>
 
   <!-- Leadership -->
   <section class="mb-10 reveal" id="leadership">
-    <h2 class="text-2xl sm:text-3xl font-bold font-space text-white mb-2">Leadership</h2>
-    <p class="text-sm text-white/65 mb-4">Both founders hold B.Tech degrees in Computer Science and bring combined 22+ years of hands-on enterprise software, cloud, platform, and AI engineering background directly to client architectures and delivery.</p>
+    <h2 class="text-2xl sm:text-3xl font-bold font-display text-[#112a2f] mb-2">Leadership</h2>
+    <p class="text-sm text-[#3b4f54] mb-4 max-w-3xl">Both founders hold B.Tech degrees in Computer Science and bring combined 22+ years of hands-on enterprise software, cloud, platform, and AI engineering background directly to client architectures and delivery.</p>
     {{ .Content }}
   </section>
 </div>

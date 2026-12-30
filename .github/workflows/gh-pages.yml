@@ -5,6 +5,7 @@ on:
     branches:
       - main  # Set a branch to deploy
       - b2b
+      - crayons
   pull_request:
 
 jobs:

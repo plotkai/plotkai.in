@@ -78,66 +78,69 @@
           <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
         </svg>
       </button>
-      <span class="text-xs text-white/55">Direct to engineering leadership &middot; Aim to reply within 1 business day</span>
+      <span class="text-xs font-mono text-[#5c6b6e]">Direct to engineering leadership &middot; Aim to reply within 1 business day</span>
     </div>
   </form>
 
   <div id="contact-form-success" class="hidden text-center py-8">
-    <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-emerald-500/15 border border-emerald-400/30 flex items-center justify-center text-emerald-400">
+    <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-700">
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <polyline points="20 6 9 17 4 12"></polyline>
       </svg>
     </div>
-    <h3 class="text-2xl font-bold text-white mb-2">Inquiry Received</h3>
-    <p class="text-sm text-white/75 max-w-md mx-auto mb-6">
+    <h3 class="text-2xl font-bold font-display text-[#112a2f] mb-2">Inquiry Received</h3>
+    <p class="text-sm text-[#3b4f54] max-w-md mx-auto mb-6">
       Thank you. Your inquiry has been logged directly with our engineering desk. We will reply to your work email within 1 business day.
     </p>
     <div class="flex flex-wrap gap-3 justify-center">
-      <a href="/engagements/" class="btn-outline">Review Focused Engagements</a>
-      <button type="button" id="contact-reset-btn" class="btn-outline">Send Another Inquiry</button>
+      <a href="/engagements/" class="cr-btn-outline">Review Focused Engagements</a>
+      <button type="button" id="contact-reset-btn" class="cr-btn-outline">Send Another Inquiry</button>
     </div>
   </div>
 </div>
 
 <style>
 .contact-form-card {
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #ffffff;
+  border: 1px solid #e4e1d8;
   border-radius: 16px;
   padding: 28px;
   margin: 20px 0 36px;
+  box-shadow: 0 2px 10px rgba(17, 42, 47, 0.04);
 }
 .cf-label {
   display: block;
-  font-size: 12px;
-  font-weight: 700;
-  color: rgba(255, 255, 255, 0.72);
+  font-family: var(--cr-font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: #3b4f54;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   margin-bottom: 6px;
 }
 .cf-input {
   width: 100%;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: #fbfaf7;
+  border: 1px solid #cfcbc0;
   border-radius: 10px;
   padding: 11px 14px;
-  color: #ffffff;
+  color: #112a2f;
   font-size: 14px;
   font-family: inherit;
-  transition: border-color 0.2s ease, background-color 0.2s ease;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
 }
 .cf-input option {
-  background: #0e262b;
-  color: #ffffff;
+  background: #ffffff;
+  color: #112a2f;
 }
 .cf-input::placeholder {
-  color: rgba(255, 255, 255, 0.35);
+  color: #748285;
 }
 .cf-input:focus {
   outline: none;
-  border-color: #14b8a6;
-  background: rgba(255, 255, 255, 0.07);
+  border-color: #0f766e;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);
 }
 </style>
 
@@ -185,8 +188,8 @@ document.addEventListener("DOMContentLoaded", function () {
     statusBox.textContent = msg;
     statusBox.className = "rounded-xl p-3.5 text-sm font-medium " + (
       isError
-        ? "bg-red-500/15 border border-red-400/30 text-red-200"
-        : "bg-emerald-500/15 border border-emerald-400/30 text-emerald-200"
+        ? "bg-red-500/10 border border-red-500/30 text-red-700"
+        : "bg-emerald-500/10 border border-emerald-500/30 text-emerald-800"
     );
   }
 
@@ -202,7 +205,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (window.turnstile) {
       widgetId = window.turnstile.render(el, {
         sitekey: siteKey,
-        theme: "dark",
+        theme: "light",
         callback: function (token) { turnstileToken = token; },
         "expired-callback": function () { turnstileToken = ""; },
         "error-callback": function () { turnstileToken = ""; }

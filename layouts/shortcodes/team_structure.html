@@ -2,118 +2,99 @@
 
 <div class="team-grid grid grid-cols-1 md:grid-cols-2 gap-6 my-6">
   {{ range $data }}
-  {{ $borderClass := "border-brand-teal/30 hover:border-brand-teal hover:shadow-brand-teal/10 hover:shadow-2xl" }}
-  {{ $glowColor := "rgba(0, 128, 128, 0.15)" }}
-  {{ $accentColorClass := "text-brand-teal" }}
-  {{ $badgeClass := "bg-brand-teal/10 border-brand-teal/30 text-brand-teal" }}
+  {{ $borderClass := "border-[#e4e1d8] hover:border-[#0f766e]" }}
+  {{ $accentColorClass := "text-[#0f766e]" }}
   
   {{ if .isFounder }}
-    {{ $borderClass = "border-brand-coral/40 hover:border-brand-coral hover:shadow-brand-coral/15 hover:shadow-2xl" }}
-    {{ $glowColor = "rgba(255, 127, 80, 0.2)" }}
-    {{ $accentColorClass = "text-brand-coral" }}
-    {{ $badgeClass = "bg-brand-coral/10 border-brand-coral/30 text-brand-coral" }}
+    {{ $borderClass = "border-[#dc4c1f]/35 hover:border-[#dc4c1f]" }}
+    {{ $accentColorClass = "text-[#dc4c1f]" }}
   {{ end }}
 
   <div 
-    class="relative group rounded-2xl border bg-brand-dark/40 backdrop-blur-md transition-all duration-500 hover:-translate-y-2 {{ $borderClass }} flex flex-col justify-between overflow-hidden"
+    class="relative group rounded-2xl border bg-white shadow-xs hover:shadow-md transition-all duration-300 hover:-translate-y-1 {{ $borderClass }} flex flex-col justify-between overflow-hidden"
     data-member-id="{{ .id }}"
   >
-    <!-- Background subtle gradient glow on hover -->
-    <div class="absolute inset-0 -z-10 bg-gradient-to-br from-white/[0.02] to-transparent opacity-100 transition-opacity duration-300"></div>
-    <div class="absolute -right-20 -top-20 w-40 h-40 rounded-full blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" style="background-color: {{ $glowColor }};"></div>
-
     <div>
-      <!-- Top Half: Wide centered photo / banner -->
-      <div class="relative w-full h-80 md:h-[380px] overflow-hidden bg-gradient-to-br from-brand-dark to-black flex items-center justify-center border-b border-white/5">
+      <!-- Top Half: Photo -->
+      <div class="relative w-full h-80 md:h-[380px] overflow-hidden bg-[#f2f0ea] flex items-center justify-center border-b border-[#e4e1d8]">
         {{ if .photo }}
         {{ partial "opt-img.html" (dict "src" .photo "alt" .name "width" 800 "loading" "lazy" "class" "absolute inset-0 w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105 z-10" "onerror" "this.style.display='none';") }}
         {{ end }}
         {{ if .isFounder }}
-        <span class="absolute top-3 left-3 z-20 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-black/60 backdrop-blur-md border border-white/15 text-brand-coral">
+        <span class="absolute top-3 left-3 z-20 font-mono text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-white/95 border border-[#dc4c1f]/30 text-[#c43f16] shadow-2xs">
           Leadership
         </span>
         {{ end }}
         
-        <!-- Initials fallback inside wide centered banner -->
         <div class="w-full h-full flex flex-col items-center justify-center z-0">
-          <div class="w-16 h-16 rounded-full bg-white/10 flex items-center justify-center text-2xl font-bold font-space text-white/90 border border-white/20">
+          <div class="w-16 h-16 rounded-full bg-white flex items-center justify-center text-2xl font-bold font-display text-[#112a2f] border border-[#e4e1d8]">
             {{ $initials := "" }}
             {{ range (split .name " ") }}
               {{ $initials = print $initials (substr . 0 1) }}
             {{ end }}
             {{ $initials }}
           </div>
-          <span class="text-[10px] uppercase tracking-widest text-white/40 font-bold mt-2">Plotkai Member</span>
+          <span class="font-mono text-[10px] uppercase tracking-widest text-[#5c6b6e] font-bold mt-2">Plotkai Member</span>
         </div>
       </div>
 
       <!-- Bottom Half: Content details -->
-      <div class="px-6 pb-6 pt-4 flex flex-col flex-1 justify-between">
+      <div class="px-6 pb-6 pt-5 flex flex-col flex-1 justify-between">
         <div>
-          <!-- Name & Position on Left -->
           <div class="mb-3">
-            <h3 class="text-2xl font-bold font-space text-white transition-colors duration-300 group-hover:text-white/90">
+            <h3 class="text-2xl font-bold font-display text-[#112a2f]">
               {{ if .profileUrl }}
-              <a href="{{ .profileUrl }}" class="hover:text-brand-teal transition-colors">{{ .name }}</a>
+              <a href="{{ .profileUrl }}" class="hover:text-[#0f766e] transition-colors">{{ .name }}</a>
               {{ else }}
               {{ .name }}
               {{ end }}
             </h3>
-            <p class="text-xs font-semibold mt-0.5 {{ $accentColorClass }}">{{ .position }}</p>
+            <p class="text-xs font-mono font-semibold mt-0.5 {{ $accentColorClass }}">{{ .position }}</p>
             {{ if or .education .experience }}
             <div class="flex flex-wrap gap-1.5 mt-2.5">
               {{ with .education }}
-              <span class="inline-flex items-center gap-1 text-[10px] font-semibold px-2.5 py-0.5 rounded-full bg-brand-teal/10 border border-brand-teal/25 text-brand-teal">
-                {{ . }}
-              </span>
+              <span class="tag">{{ . }}</span>
               {{ end }}
               {{ with .experience }}
-              <span class="inline-flex items-center gap-1 text-[10px] font-semibold px-2.5 py-0.5 rounded-full bg-brand-coral/10 border border-brand-coral/25 text-brand-coral">
-                {{ . }}
-              </span>
+              <span class="tag" style="background:rgba(220,76,31,0.09);border-color:rgba(220,76,31,0.25);color:#c43f16;">{{ . }}</span>
               {{ end }}
             </div>
             {{ end }}
           </div>
 
           {{ with .summary }}
-          <p class="text-xs leading-relaxed text-white/75 mb-3">{{ . }}</p>
+          <p class="text-xs leading-relaxed text-[#3b4f54] mb-3">{{ . }}</p>
           {{ end }}
 
-          <!-- Tech philosophy (One line/small text quote) -->
           <div class="relative">
-            <p class="text-xs leading-relaxed text-white/60 italic border-l-2 pl-3 border-white/15 line-clamp-2" title="{{ .philosophy }}">
+            <p class="text-xs leading-relaxed text-[#5c6b6e] italic border-l-2 pl-3 border-[#e4e1d8] line-clamp-2" title="{{ .philosophy }}">
               “{{ .philosophy }}”
             </p>
           </div>
 
           {{ if .companies }}
-          <div class="mt-4 pt-3 border-t border-white/5">
-            <p class="text-[10px] uppercase tracking-wider font-semibold text-white/45 mb-1.5">Prior Background{{ with .industries }} ({{ delimit . " · " }}){{ end }}</p>
+          <div class="mt-4 pt-3 border-t border-[#e4e1d8]">
+            <p class="font-mono text-[10px] uppercase tracking-wider font-semibold text-[#5c6b6e] mb-1.5">Prior Background{{ with .industries }} ({{ delimit . " · " }}){{ end }}</p>
             <div class="flex flex-wrap gap-1.5">
               {{ range .companies }}
-              <span class="text-[10px] font-medium px-2 py-0.5 rounded bg-white/[0.03] border border-white/10 text-white/70">
-                {{ . }}
-              </span>
+              <span class="tag">{{ . }}</span>
               {{ end }}
             </div>
           </div>
           {{ end }}
 
-          <!-- Skills tags -->
           <div class="flex flex-wrap gap-1.5 mt-3">
             {{ range .skills }}
-            <span class="text-[10px] font-semibold tracking-wide px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/10 text-white/65 hover:text-white hover:bg-white/[0.08] transition-all duration-300">
+            <span class="text-[10.5px] font-mono font-medium px-2 py-0.5 rounded bg-[#f2f0ea] border border-[#e4e1d8] text-[#3b4f54]">
               {{ . }}
             </span>
             {{ end }}
           </div>
         </div>
 
-        <!-- Profile & LinkedIn links -->
-        <div class="mt-4 pt-3 border-t border-white/5 flex flex-wrap items-center justify-between gap-2">
+        <div class="mt-5 pt-4 border-t border-[#e4e1d8] flex flex-wrap items-center justify-between gap-2">
           {{ if .profileUrl }}
-          <a href="{{ .profileUrl }}" class="inline-flex items-center gap-1.5 text-xs font-semibold px-4 py-2 rounded-lg bg-brand-teal/15 hover:bg-brand-teal/25 border border-brand-teal/35 text-brand-teal transition-all duration-300">
+          <a href="{{ .profileUrl }}" class="cr-btn-secondary text-xs py-2 px-4">
             <span>View Full Profile</span>
             <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </a>
@@ -123,18 +104,16 @@
             href="{{ .linkedin }}" 
             target="_blank" 
             rel="noopener noreferrer" 
-            class="inline-flex items-center gap-2 text-xs font-semibold px-4 py-2 rounded-lg bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 {{ if .isFounder }}hover:border-brand-coral/50 hover:text-brand-coral{{ else }}hover:border-brand-teal/50 hover:text-brand-teal{{ end }} text-white/75 transition-all duration-300 group/link"
+            class="cr-btn-outline text-xs py-2 px-4"
             aria-label="{{ .name }}'s LinkedIn Profile"
           >
-            <svg class="w-4 h-4 transition-transform duration-300 group-hover/link:scale-110" viewBox="0 0 24 24" fill="currentColor">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
               <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
             </svg>
             <span>LinkedIn</span>
           </a>
           {{ else }}
-          <span class="inline-flex items-center gap-2 text-xs font-medium px-3 py-1.5 rounded-lg bg-white/[0.02] border border-white/5 text-white/45">
-            <span>Plotkai Leadership</span>
-          </span>
+          <span class="tag">Plotkai Leadership</span>
           {{ end }}
         </div>
       </div>

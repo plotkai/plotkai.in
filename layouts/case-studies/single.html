@@ -1,21 +1,21 @@
 {{ define "bodyclass" }}inner-page{{ end }}
 {{ define "main" }}
-<div class="max-w-6xl mx-auto px-6 py-8 md:py-10">
+<div class="max-w-6xl mx-auto px-6 py-8 md:py-12">
   {{ partial "breadcrumbs.html" . }}
 
   <div class="max-w-4xl">
     <div class="flex flex-wrap gap-2.5 mb-4 reveal">
-      <span class="badge" style="background:rgba(255,127,80,0.15);border-color:rgba(255,127,80,0.35);color:#ff7f50;">Client Implementation</span>
+      <span class="badge" style="background:rgba(220,76,31,0.09);border-color:rgba(220,76,31,0.25);color:#c43f16;">Client Implementation</span>
       <span class="tag">{{ .Date.Format "Jan 2, 2006" }}</span>
       {{ with .Params.readTime }}<span class="tag">{{ . }}</span>{{ end }}
     </div>
 
-    <h1 class="reveal text-3xl sm:text-5xl font-extrabold font-space text-white leading-tight mb-6">{{ .Title }}</h1>
+    <h1 class="reveal text-3xl sm:text-5xl font-extrabold font-display text-[#112a2f] leading-tight mb-6">{{ .Title }}</h1>
 
     {{ if .Params.featuredImage }}
-    <div class="rounded-2xl overflow-hidden mb-8 border border-white/10 reveal {{ if strings.Contains (lower .Params.featuredImage) "logo" }}bg-white/95 p-8 max-w-xl{{ end }}">
+    <div class="rounded-2xl overflow-hidden mb-8 border border-[#e4e1d8] reveal {{ if strings.Contains (lower .Params.featuredImage) "logo" }}bg-[#f2f0ea] p-8 max-w-xl{{ else }}bg-[#0e2226]{{ end }}">
       {{ partial "opt-img.html" (dict "src" .Params.featuredImage "alt" .Title "width" 1080 "loading" "eager" "class" "w-full h-auto block") }}
-      {{ with .Params.featuredImageCaption }}<div class="text-xs text-white/50 text-center py-2.5">{{ . }}</div>{{ end }}
+      {{ with .Params.featuredImageCaption }}<div class="text-xs text-[#5c6b6e] text-center py-2.5">{{ . }}</div>{{ end }}
     </div>
     {{ end }}
 

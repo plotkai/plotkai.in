@@ -1,46 +1,46 @@
 {{ define "bodyclass" }}inner-page{{ end }}
 {{ define "main" }}
-<div class="max-w-6xl mx-auto px-6 py-8 md:py-10">
+<div class="max-w-6xl mx-auto px-6 py-8 md:py-12">
   {{ partial "breadcrumbs.html" . }}
 
-  <section class="mb-8 reveal max-w-3xl">
+  <section class="mb-10 reveal max-w-3xl">
     <span class="badge mb-4">{{ .Params.badge | default "Engagements" }}</span>
-    <h1 class="text-3xl sm:text-5xl font-extrabold font-space text-white leading-tight mb-4">
+    <h1 class="text-3xl sm:text-5xl font-extrabold font-display text-[#112a2f] leading-tight mb-4">
       {{ .Title }}
     </h1>
-    <p class="text-base sm:text-lg text-white/75 leading-relaxed mb-3">
+    <p class="text-base sm:text-lg text-[#3b4f54] leading-relaxed mb-3">
       {{ .Params.excerpt | default .Description }}
     </p>
-    <p class="text-xs text-white/55 m-0">
+    <p class="font-mono text-xs text-[#5c6b6e] m-0">
       Fixed-scope engagements · Tailored proposal shared after a brief scoping call.
     </p>
   </section>
 
   <!-- 4 Packaged Entry Engagements -->
-  <section class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-9">
+  <section class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
     {{ range .Pages.ByWeight }}
-    <a href="{{ .RelPermalink }}" class="card reveal block no-underline group flex flex-col justify-between {{ if .Params.isLead }}border-brand-coral/40{{ end }}" style="text-decoration:none;">
+    <a href="{{ .RelPermalink }}" class="card reveal block no-underline group flex flex-col justify-between {{ if .Params.isLead }}border-[#dc4c1f]/50 ring-1 ring-[#dc4c1f]/15{{ end }}" style="text-decoration:none;">
       <div>
         <div class="flex items-center justify-between gap-2 mb-4">
           <div class="flex items-center gap-3">
             <span class="{{ if .Params.isLead }}icon-box-coral{{ else }}icon-box{{ end }}">{{ partial "icon.html" (dict "name" (.Params.icon | default "eye")) }}</span>
-            <span class="tag" {{ if .Params.isLead }}style="background:rgba(255,127,80,0.15);border-color:rgba(255,127,80,0.35);color:#ff7f50;"{{ end }}>{{ .Params.offerBadge | default "Engagement" }}</span>
+            <span class="tag" {{ if .Params.isLead }}style="background:rgba(220,76,31,0.09);border-color:rgba(220,76,31,0.25);color:#c43f16;"{{ end }}>{{ .Params.offerBadge | default "Engagement" }}</span>
           </div>
-          <span class="text-xs font-semibold text-white/65">{{ .Params.duration }}</span>
+          <span class="font-mono text-xs font-semibold text-[#5c6b6e]">{{ .Params.duration }}</span>
         </div>
-        <h2 class="text-2xl font-bold font-space text-white mb-2 group-hover:text-brand-coral transition-colors">{{ .Title }}</h2>
-        <p class="text-sm text-white/65 leading-relaxed mb-4">{{ .Params.excerpt }}</p>
+        <h2 class="text-2xl font-bold font-display text-[#112a2f] mb-2 group-hover:text-[#dc4c1f] transition-colors">{{ .Title }}</h2>
+        <p class="text-sm text-[#3b4f54] leading-relaxed mb-4">{{ .Params.excerpt }}</p>
         {{- with .Params.deliverables }}
-        <ul class="text-xs text-white/75 space-y-1.5 mb-5">
+        <ul class="text-xs text-[#3b4f54] space-y-2 mb-5 pt-3 border-t border-[#e4e1d8]">
           {{- range first 4 . }}
-          <li>• {{ . }}</li>
+          <li class="flex items-start gap-2"><span class="text-[#0f766e] font-bold">✓</span><span>{{ . }}</span></li>
           {{- end }}
         </ul>
         {{- end }}
       </div>
-      <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs font-semibold">
-        <span class="text-white/55">Fixed-scope engagement</span>
-        <span class="text-brand-teal group-hover:text-brand-coral">View Deliverables →</span>
+      <div class="pt-3 border-t border-[#e4e1d8] flex items-center justify-between text-xs font-mono font-semibold">
+        <span class="text-[#5c6b6e]">Fixed-scope engagement</span>
+        <span class="text-[#0f766e] group-hover:text-[#dc4c1f]">View Deliverables →</span>
       </div>
     </a>
     {{ end }}
@@ -48,32 +48,32 @@
 
   <!-- Ongoing Engineering Retainer Continuity -->
   <section class="mb-8 reveal">
-    <div class="card border-brand-teal/30 bg-brand-teal/5">
+    <div class="card bg-[#f2f0ea] border-[#0f766e]/30">
       <div class="flex items-center gap-3 mb-3">
         <span class="icon-box">{{ partial "icon.html" (dict "name" "shield") }}</span>
         <div>
-          <span class="text-[11px] font-bold uppercase tracking-wider text-brand-teal">Post-Sprint Continuity</span>
-          <h2 class="text-2xl font-bold font-space text-white m-0">Engineering Retainers</h2>
+          <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#0f766e]">Post-Sprint Continuity</span>
+          <h2 class="text-2xl font-bold font-display text-[#112a2f] m-0">Engineering Retainers</h2>
         </div>
       </div>
-      <p class="text-sm text-white/75 max-w-3xl leading-relaxed mb-6">
+      <p class="text-sm text-[#3b4f54] max-w-3xl leading-relaxed mb-6">
         After completing an assessment or implementation sprint, convert into a structured monthly retainer with defined hours and response SLAs.
       </p>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-        <div class="p-5 rounded-xl bg-black/25 border border-white/10">
-          <div class="text-xs font-bold uppercase tracking-wider text-brand-teal mb-1">Starter</div>
-          <h3 class="text-base font-bold text-white mb-1.5">Advisory &amp; Support</h3>
-          <p class="text-xs text-white/65 m-0">Defined monthly hours for architecture reviews and targeted fixes.</p>
+        <div class="p-5 rounded-xl bg-white border border-[#e4e1d8]">
+          <div class="font-mono text-xs font-bold uppercase tracking-wider text-[#0f766e] mb-1">Starter</div>
+          <h3 class="text-base font-bold text-[#112a2f] mb-1.5">Advisory &amp; Support</h3>
+          <p class="text-xs text-[#3b4f54] m-0">Defined monthly hours for architecture reviews and targeted fixes.</p>
         </div>
-        <div class="p-5 rounded-xl bg-black/25 border border-white/10">
-          <div class="text-xs font-bold uppercase tracking-wider text-brand-coral mb-1">Growth</div>
-          <h3 class="text-base font-bold text-white mb-1.5">Cloud &amp; Platform Ops</h3>
-          <p class="text-xs text-white/65 m-0">Ongoing CI/CD maintenance, Kubernetes reliability, and FinOps.</p>
+        <div class="p-5 rounded-xl bg-white border border-[#e4e1d8]">
+          <div class="font-mono text-xs font-bold uppercase tracking-wider text-[#dc4c1f] mb-1">Growth</div>
+          <h3 class="text-base font-bold text-[#112a2f] mb-1.5">Cloud &amp; Platform Ops</h3>
+          <p class="text-xs text-[#3b4f54] m-0">Ongoing CI/CD maintenance, Kubernetes reliability, and FinOps.</p>
         </div>
-        <div class="p-5 rounded-xl bg-black/25 border border-white/10">
-          <div class="text-xs font-bold uppercase tracking-wider text-brand-teal mb-1">Partner</div>
-          <h3 class="text-base font-bold text-white mb-1.5">Dedicated Capacity</h3>
-          <p class="text-xs text-white/65 m-0">Embedded architecture leadership and continuous engineering delivery.</p>
+        <div class="p-5 rounded-xl bg-white border border-[#e4e1d8]">
+          <div class="font-mono text-xs font-bold uppercase tracking-wider text-[#0f766e] mb-1">Partner</div>
+          <h3 class="text-base font-bold text-[#112a2f] mb-1.5">Dedicated Capacity</h3>
+          <p class="text-xs text-[#3b4f54] m-0">Embedded architecture leadership and continuous engineering delivery.</p>
         </div>
       </div>
     </div>
@@ -83,7 +83,7 @@
 {{ partial "cta-strip.html" (dict
   "badge" "Tailored Proposal"
   "heading" "Not sure where to start?"
-  "body" "Share your bottleneck and we will recommend either a 1-2 week assessment or a direct sprint."
+  "body" "Share your bottleneck and we will recommend either a 1–2 week assessment or a direct sprint."
   "primaryLabel" "Request a Proposal"
   "primaryUrl" "/contact/"
   "secondaryLabel" "Start With Cloud Assessment"

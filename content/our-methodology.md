@@ -7,33 +7,31 @@ excerpt: "High level overview of the plotkai methodology"
 ---
 
 <style>
-  /* Override global reveal animations on this page for instant loading */
   .reveal {
     opacity: 1 !important;
-
   }
 
   .timeline-container {
     position: relative;
-    padding: 32px 0;
-    margin-top: 24px;
+    padding: 24px 0;
+    margin-top: 20px;
   }
-  
+
   .timeline-line {
     position: absolute;
     left: 24px;
     top: 0;
     bottom: 0;
     width: 2px;
-    background: linear-gradient(to bottom, #3b82f6 0%, #00e5a0 16%, #f59e0b 33%, var(--coral) 50%, #8b5cf6 66%, #f43f5e 83%, #00c853 100%);
+    background: linear-gradient(to bottom, #2563eb 0%, #0f766e 16%, #d97706 33%, #dc4c1f 50%, #7c3aed 66%, #e11d48 83%, #059669 100%);
     opacity: 0.25;
   }
 
   .timeline-item {
     position: relative;
     display: flex;
-    gap: 32px;
-    margin-bottom: 56px;
+    gap: 28px;
+    margin-bottom: 40px;
   }
 
   .timeline-item:last-child {
@@ -41,33 +39,34 @@ excerpt: "High level overview of the plotkai methodology"
   }
 
   .timeline-node {
-    width: 50px;
-    height: 50px;
+    width: 48px;
+    height: 48px;
     border-radius: 50%;
-    background: var(--dark-surface);
-    border: 2px solid var(--border);
+    background: #ffffff;
+    border: 2px solid #e4e1d8;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-weight: 800;
-    font-size: 18px;
-    color: white;
+    font-family: var(--cr-font-mono);
+    font-weight: 700;
+    font-size: 15px;
+    color: #112a2f;
     z-index: 2;
     flex-shrink: 0;
-    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
-    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    transition: all 0.25s ease;
+    box-shadow: 0 2px 8px rgba(17, 42, 47, 0.06);
   }
 
   .timeline-card {
     flex-grow: 1;
-    background: var(--dark-card);
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    padding: 32px;
-    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    background: #ffffff;
+    border: 1px solid #e4e1d8;
+    border-radius: 16px;
+    padding: 28px;
+    transition: all 0.25s ease;
     position: relative;
     overflow: hidden;
-    backdrop-filter: blur(12px);
+    box-shadow: 0 2px 8px rgba(17, 42, 47, 0.04);
   }
 
   .timeline-card::before {
@@ -76,241 +75,119 @@ excerpt: "High level overview of the plotkai methodology"
     top: 0;
     left: 0;
     width: 100%;
-    height: 4px;
+    height: 3px;
     background: transparent;
-    transition: background 0.3s ease;
   }
 
-  /* Phase 01: Blue Glow */
-  .item-blue .timeline-node {
-    border-color: #3b82f6;
-    box-shadow: 0 0 15px rgba(59, 130, 246, 0.15);
-    color: #3b82f6;
-  }
-  .item-blue .timeline-card::before {
-    background: linear-gradient(90deg, #3b82f6, transparent);
-  }
-  .item-blue:hover .timeline-card {
-    border-color: rgba(59, 130, 246, 0.35);
-    box-shadow: 0 12px 40px rgba(59, 130, 246, 0.08);
-    transform: translateX(6px);
-  }
-  .item-blue:hover .timeline-node {
-    box-shadow: 0 0 25px rgba(59, 130, 246, 0.5);
-    background: #3b82f6;
-    color: var(--dark-surface);
-  }
+  .item-blue .timeline-node { border-color: #2563eb; color: #2563eb; }
+  .item-blue .timeline-card::before { background: linear-gradient(90deg, #2563eb, transparent); }
+  .item-blue:hover .timeline-card { border-color: #93c5fd; box-shadow: 0 10px 26px rgba(37, 99, 235, 0.08); }
+  .item-blue:hover .timeline-node { background: #2563eb; color: #ffffff; }
 
-  /* Phase 02: Teal Glow */
-  .item-teal .timeline-node {
-    border-color: #00e5a0;
-    box-shadow: 0 0 15px rgba(0, 229, 160, 0.15);
-    color: #00e5a0;
-  }
-  .item-teal .timeline-card::before {
-    background: linear-gradient(90deg, #00e5a0, transparent);
-  }
-  .item-teal:hover .timeline-card {
-    border-color: rgba(0, 229, 160, 0.35);
-    box-shadow: 0 12px 40px rgba(0, 229, 160, 0.08);
-    transform: translateX(6px);
-  }
-  .item-teal:hover .timeline-node {
-    box-shadow: 0 0 25px rgba(0, 229, 160, 0.5);
-    background: #00e5a0;
-    color: var(--dark-surface);
-  }
+  .item-teal .timeline-node { border-color: #0f766e; color: #0f766e; }
+  .item-teal .timeline-card::before { background: linear-gradient(90deg, #0f766e, transparent); }
+  .item-teal:hover .timeline-card { border-color: #5eead4; box-shadow: 0 10px 26px rgba(15, 118, 110, 0.08); }
+  .item-teal:hover .timeline-node { background: #0f766e; color: #ffffff; }
 
-  /* Phase 03: Amber Glow */
-  .item-amber .timeline-node {
-    border-color: #f59e0b;
-    box-shadow: 0 0 15px rgba(245, 158, 11, 0.15);
-    color: #f59e0b;
-  }
-  .item-amber .timeline-card::before {
-    background: linear-gradient(90deg, #f59e0b, transparent);
-  }
-  .item-amber:hover .timeline-card {
-    border-color: rgba(245, 158, 11, 0.35);
-    box-shadow: 0 12px 40px rgba(245, 158, 11, 0.08);
-    transform: translateX(6px);
-  }
-  .item-amber:hover .timeline-node {
-    box-shadow: 0 0 25px rgba(245, 158, 11, 0.5);
-    background: #f59e0b;
-    color: var(--dark-surface);
-  }
+  .item-amber .timeline-node { border-color: #d97706; color: #d97706; }
+  .item-amber .timeline-card::before { background: linear-gradient(90deg, #d97706, transparent); }
+  .item-amber:hover .timeline-card { border-color: #fcd34d; box-shadow: 0 10px 26px rgba(217, 119, 6, 0.08); }
+  .item-amber:hover .timeline-node { background: #d97706; color: #ffffff; }
 
-  /* Phase 04: Coral Glow */
-  .item-coral .timeline-node {
-    border-color: var(--coral);
-    box-shadow: 0 0 15px rgba(255, 127, 80, 0.15);
-    color: var(--coral);
-  }
-  .item-coral .timeline-card::before {
-    background: linear-gradient(90deg, var(--coral), transparent);
-  }
-  .item-coral:hover .timeline-card {
-    border-color: rgba(255, 127, 80, 0.35);
-    box-shadow: 0 12px 40px rgba(255, 127, 80, 0.08);
-    transform: translateX(6px);
-  }
-  .item-coral:hover .timeline-node {
-    box-shadow: 0 0 25px rgba(255, 127, 80, 0.5);
-    background: var(--coral);
-    color: var(--dark-surface);
-  }
+  .item-coral .timeline-node { border-color: #dc4c1f; color: #dc4c1f; }
+  .item-coral .timeline-card::before { background: linear-gradient(90deg, #dc4c1f, transparent); }
+  .item-coral:hover .timeline-card { border-color: #fdba74; box-shadow: 0 10px 26px rgba(220, 76, 31, 0.08); }
+  .item-coral:hover .timeline-node { background: #dc4c1f; color: #ffffff; }
 
-  /* Phase 05: Purple Glow */
-  .item-purple .timeline-node {
-    border-color: #8b5cf6;
-    box-shadow: 0 0 15px rgba(139, 92, 246, 0.15);
-    color: #8b5cf6;
-  }
-  .item-purple .timeline-card::before {
-    background: linear-gradient(90deg, #8b5cf6, transparent);
-  }
-  .item-purple:hover .timeline-card {
-    border-color: rgba(139, 92, 246, 0.35);
-    box-shadow: 0 12px 40px rgba(139, 92, 246, 0.08);
-    transform: translateX(6px);
-  }
-  .item-purple:hover .timeline-node {
-    box-shadow: 0 0 25px rgba(139, 92, 246, 0.5);
-    background: #8b5cf6;
-    color: var(--dark-surface);
-  }
+  .item-purple .timeline-node { border-color: #7c3aed; color: #7c3aed; }
+  .item-purple .timeline-card::before { background: linear-gradient(90deg, #7c3aed, transparent); }
+  .item-purple:hover .timeline-card { border-color: #c4b5fd; box-shadow: 0 10px 26px rgba(124, 58, 237, 0.08); }
+  .item-purple:hover .timeline-node { background: #7c3aed; color: #ffffff; }
 
-  /* Phase 06: Rose Glow */
-  .item-rose .timeline-node {
-    border-color: #f43f5e;
-    box-shadow: 0 0 15px rgba(244, 63, 94, 0.15);
-    color: #f43f5e;
-  }
-  .item-rose .timeline-card::before {
-    background: linear-gradient(90deg, #f43f5e, transparent);
-  }
-  .item-rose:hover .timeline-card {
-    border-color: rgba(244, 63, 94, 0.35);
-    box-shadow: 0 12px 40px rgba(244, 63, 94, 0.08);
-    transform: translateX(6px);
-  }
-  .item-rose:hover .timeline-node {
-    box-shadow: 0 0 25px rgba(244, 63, 94, 0.5);
-    background: #f43f5e;
-    color: var(--dark-surface);
-  }
+  .item-rose .timeline-node { border-color: #e11d48; color: #e11d48; }
+  .item-rose .timeline-card::before { background: linear-gradient(90deg, #e11d48, transparent); }
+  .item-rose:hover .timeline-card { border-color: #fda4af; box-shadow: 0 10px 26px rgba(225, 29, 72, 0.08); }
+  .item-rose:hover .timeline-node { background: #e11d48; color: #ffffff; }
 
-  /* Phase 07: Emerald Glow */
-  .item-emerald .timeline-node {
-    border-color: #00c853;
-    box-shadow: 0 0 15px rgba(0, 200, 83, 0.15);
-    color: #00c853;
-  }
-  .item-emerald .timeline-card::before {
-    background: linear-gradient(90deg, #00c853, transparent);
-  }
-  .item-emerald:hover .timeline-card {
-    border-color: rgba(0, 200, 83, 0.35);
-    box-shadow: 0 12px 40px rgba(0, 200, 83, 0.08);
-    transform: translateX(6px);
-  }
-  .item-emerald:hover .timeline-node {
-    box-shadow: 0 0 25px rgba(0, 200, 83, 0.5);
-    background: #00c853;
-    color: var(--dark-surface);
-  }
+  .item-emerald .timeline-node { border-color: #059669; color: #059669; }
+  .item-emerald .timeline-card::before { background: linear-gradient(90deg, #059669, transparent); }
+  .item-emerald:hover .timeline-card { border-color: #6ee7b7; box-shadow: 0 10px 26px rgba(5, 150, 105, 0.08); }
+  .item-emerald:hover .timeline-node { background: #059669; color: #ffffff; }
 
   .timeline-badge {
     display: inline-block;
-    padding: 5px 12px;
-    background: rgba(255, 255, 255, 0.03);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 4px 11px;
+    background: #f2f0ea;
+    border: 1px solid #e4e1d8;
     border-radius: 50px;
+    font-family: var(--cr-font-mono);
     font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.1em;
+    font-weight: 600;
+    letter-spacing: 0.06em;
     text-transform: uppercase;
-    color: rgba(255, 255, 255, 0.55);
-    margin-bottom: 14px;
+    color: #3b4f54;
+    margin-bottom: 12px;
   }
 
   .timeline-card h3 {
-    font-size: 24px;
+    font-size: 22px;
     font-weight: 800;
-    color: white;
-    margin: 0 0 12px 0 !important;
-    font-family: 'Space Grotesk', sans-serif;
+    color: #112a2f;
+    margin: 0 0 10px 0 !important;
+    font-family: var(--cr-font-display);
   }
 
   .timeline-card p {
-    font-size: 16px !important;
+    font-size: 15.5px !important;
     line-height: 1.7 !important;
-    color: rgba(255, 255, 255, 0.65) !important;
-    margin-bottom: 24px !important;
+    color: #3b4f54 !important;
+    margin-bottom: 20px !important;
   }
 
   .timeline-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 14px;
-    margin-top: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+    margin-top: 16px;
   }
 
   .timeline-grid-item {
-    background: rgba(255, 255, 255, 0.02);
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    background: #fbfaf7;
+    border: 1px solid #e4e1d8;
     border-radius: 10px;
-    padding: 14px 18px;
-    font-size: 14.5px;
-    color: rgba(255, 255, 255, 0.85);
+    padding: 12px 16px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #112a2f;
     display: flex;
     align-items: center;
-    gap: 12px;
-    transition: all 0.2s ease;
+    gap: 10px;
+    transition: all 0.18s ease;
   }
 
   .timeline-grid-item:hover {
-    background: rgba(255, 255, 255, 0.05);
-    border-color: rgba(255, 255, 255, 0.1);
+    background: #f2f0ea;
+    border-color: #cfcbc0;
   }
 
   .timeline-grid-item svg {
     flex-shrink: 0;
-    transition: transform 0.2s ease;
   }
 
-  .timeline-grid-item:hover svg {
-    transform: scale(1.15);
-  }
-
-  /* Specific color SVG icons in grid items */
-  .item-blue .timeline-grid-item svg { color: #3b82f6; }
-  .item-teal .timeline-grid-item svg { color: #00e5a0; }
-  .item-amber .timeline-grid-item svg { color: #f59e0b; }
-  .item-coral .timeline-grid-item svg { color: var(--coral); }
-  .item-purple .timeline-grid-item svg { color: #8b5cf6; }
-  .item-rose .timeline-grid-item svg { color: #f43f5e; }
-  .item-emerald .timeline-grid-item svg { color: #00c853; }
+  .item-blue .timeline-grid-item svg { color: #2563eb; }
+  .item-teal .timeline-grid-item svg { color: #0f766e; }
+  .item-amber .timeline-grid-item svg { color: #d97706; }
+  .item-coral .timeline-grid-item svg { color: #dc4c1f; }
+  .item-purple .timeline-grid-item svg { color: #7c3aed; }
+  .item-rose .timeline-grid-item svg { color: #e11d48; }
+  .item-emerald .timeline-grid-item svg { color: #059669; }
 
   @media (max-width: 680px) {
-    .timeline-line {
-      left: 18px;
-    }
-    .timeline-item {
-      gap: 20px;
-    }
-    .timeline-node {
-      width: 38px;
-      height: 38px;
-      font-size: 15px;
-    }
-    .timeline-card {
-      padding: 24px;
-    }
-    .timeline-grid {
-      grid-template-columns: 1fr;
-    }
+    .timeline-line { left: 18px; }
+    .timeline-item { gap: 18px; }
+    .timeline-node { width: 38px; height: 38px; font-size: 13px; }
+    .timeline-card { padding: 22px; }
+    .timeline-grid { grid-template-columns: 1fr; }
   }
 </style>
 

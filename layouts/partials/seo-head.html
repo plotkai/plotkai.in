@@ -48,13 +48,15 @@
 {{- end }}
 
 <!-- Fonts -->
+<meta name="theme-color" content="#fbfaf7">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;700;800&family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 {{- $tw := resources.Get "css/tailwind.css" -}}
+{{- $crayons := resources.Get "css/crayons-ui.css" -}}
 {{- $theme := resources.Get "css/theme.css" -}}
-{{- $cssBundle := slice $tw $theme | resources.Concat "css/bundle.css" | minify | fingerprint -}}
+{{- $cssBundle := slice $tw $crayons $theme | resources.Concat "css/bundle.css" | minify | fingerprint -}}
 <link rel="stylesheet" href="{{ $cssBundle.RelPermalink }}" integrity="{{ $cssBundle.Data.Integrity }}">
 
 {{ partial "jsonld.html" . }}

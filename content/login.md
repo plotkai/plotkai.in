@@ -39,21 +39,19 @@ description: "Employee access portal for Plotkai Interactive."
 .sleep-card {
   width: 100%;
   max-width: 480px;
-  border: 1.5px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid #e4e1d8;
   border-radius: 16px;
-  padding: 50px 40px;
-  background: rgba(255, 255, 255, 0.04);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.35);
+  padding: 44px 36px;
+  background: #ffffff;
+  box-shadow: 0 12px 32px rgba(17, 42, 47, 0.08);
   text-align: center;
-  animation: fadeInUp 0.6s ease-out;
+  animation: fadeInUp 0.5s ease-out;
 }
 
 @keyframes fadeInUp {
   from {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(14px);
   }
   to {
     opacity: 1;
@@ -62,85 +60,73 @@ description: "Employee access portal for Plotkai Interactive."
 }
 
 .sleep-icon {
-  font-size: 64px;
+  font-size: 52px;
   margin-bottom: 10px;
-  animation: float 3s ease-in-out infinite;
-}
-
-@keyframes float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-10px); }
 }
 
 .sleep-title {
-  font-family: 'PT Serif Caption', serif !important;
-  font-size: 28px !important;
-  color: #ffffff !important;
+  font-family: var(--cr-font-display) !important;
+  font-size: 26px !important;
+  color: #112a2f !important;
   margin: 10px 0 8px 0 !important;
 }
 
 .sleep-subtitle {
   font-size: 15px !important;
-  color: rgba(255, 255, 255, 0.6) !important;
+  color: #3b4f54 !important;
   margin: 0 0 20px 0 !important;
 }
 
 .sleep-subtitle strong {
-  color: #daa520;
-  font-weight: 900;
+  color: #0f766e;
+  font-weight: 700;
 }
 
 .sleep-divider {
-  width: 60px;
+  width: 56px;
   height: 3px;
-  background: linear-gradient(90deg, #daa520, #ff7f50);
+  background: linear-gradient(90deg, #0f766e, #dc4c1f);
   border-radius: 3px;
   margin: 0 auto 20px auto;
 }
 
 .sleep-body {
-  font-size: 16px !important;
+  font-size: 15.5px !important;
   line-height: 1.7 !important;
-  color: rgba(255, 255, 255, 0.65) !important;
-  margin: 0 0 25px 0 !important;
+  color: #3b4f54 !important;
+  margin: 0 0 24px 0 !important;
 }
 
 .sleep-clock {
-  font-family: 'Courier New', monospace;
-  font-size: 22px;
-  font-weight: bold;
-  color: #daa520;
-  background: rgba(218, 165, 32, 0.08);
+  font-family: var(--cr-font-mono);
+  font-size: 20px;
+  font-weight: 700;
+  color: #112a2f;
+  background: #f2f0ea;
   display: inline-block;
-  padding: 10px 22px;
+  padding: 10px 20px;
   border-radius: 8px;
   margin-bottom: 20px;
-  letter-spacing: 2px;
-  border: 1px solid rgba(218, 165, 32, 0.25);
+  letter-spacing: 1.5px;
+  border: 1px solid #e4e1d8;
 }
 
 .sleep-hint {
   font-size: 13px !important;
-  color: rgba(255, 255, 255, 0.4) !important;
+  color: #5c6b6e !important;
   margin: 0 !important;
 }
 
 .sleep-hint a {
-  color: #ff7f50 !important;
-  font-weight: 700;
-  border: none !important;
-}
-
-.sleep-hint a:hover {
-  background: none !important;
-  opacity: 0.8;
+  color: #dc4c1f !important;
+  font-weight: 600;
 }
 
 .spinner {
-  width: 40px;
-  height: 40px;
-  border: 3px solid rgba(255, 255, 255, 0.1);
-  border-top: 3px solid #daa520;
+  width: 38px;
+  height: 38px;
+  border: 3px solid #e4e1d8;
+  border-top: 3px solid #0f766e;
   border-radius: 50%;
   animation: spin 1s linear infinite;
   margin: 0 auto;
