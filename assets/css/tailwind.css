@@ -1631,6 +1631,11 @@
       align-items: center;
     }
   }
+  .sm\:gap-3 {
+    @media (width >= 40rem) {
+      gap: calc(var(--spacing) * 3);
+    }
+  }
   .sm\:gap-6 {
     @media (width >= 40rem) {
       gap: calc(var(--spacing) * 6);
@@ -1724,6 +1729,11 @@
       align-items: flex-end;
     }
   }
+  .md\:justify-end {
+    @media (width >= 48rem) {
+      justify-content: flex-end;
+    }
+  }
   .md\:self-auto {
     @media (width >= 48rem) {
       align-self: auto;
@@ -1747,6 +1757,11 @@
   .md\:pb-22 {
     @media (width >= 48rem) {
       padding-bottom: calc(var(--spacing) * 22);
+    }
+  }
+  .md\:text-left {
+    @media (width >= 48rem) {
+      text-align: left;
     }
   }
   .md\:text-3xl {
